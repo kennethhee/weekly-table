@@ -3,13 +3,14 @@
 verify_system.py
 Graph Engineering Verification Engine & Invariant Gate for Weekly Table Meal Planner.
 
-Enforces 6 strict invariants:
+Enforces 7 strict invariants:
   Invariant 1: Macro Ground Truth Parity (Sum of atomic FSANZ/NIP ingredients == per-serving == card == modal)
   Invariant 2: Batch Portion Multiplier Integrity (Batch total == N * single serving within rounding)
   Invariant 3: Bidirectional Ingredient <-> Method Lexical Parity (Every method item is in ingredients; every ingredient is used in method)
   Invariant 4: Daily Meal & Protein Diversity (Mon-Sun: breakfast != lunch != dinner in protein source and style)
   Invariant 5: Clinical Endo & Anti-Inflammatory Defenses (100% Gluten-Free, 0 A1 Cow Dairy, Soluble Fiber >= 5.0g on deficit)
   Invariant 6: Consolidated Shopping Checklist Completeness (All recipe ingredients map to shopping checklist aisles)
+  Invariant 7: Retail Pack-Size Quantization & Packaging Divisibility (Zero partial tray waste; batch quantities divide by discrete SKU pack units)
 """
 
 import sys
@@ -29,27 +30,37 @@ FOOD_DATABASE = {
     "turkey_mince_raw": {
         "name": "Turkey Breast Mince, raw (Ingham's / Woolworths)",
         "protein": 21.8, "carbs": 0.0, "fiber": 0.0, "fat": 2.5, "cals": 110,
-        "source": "Ingham's NIP / FSANZ F008901"
+        "source": "Ingham's NIP / FSANZ F008901",
+        "retail_pack_size_g": 400,
+        "retail_unit": "tray"
     },
     "beef_chuck_raw": {
         "name": "Grass-Fed Beef Chuck / Diced Steak, raw lean (Coles/Woolies)",
         "protein": 21.5, "carbs": 0.0, "fiber": 0.0, "fat": 4.5, "cals": 127,
-        "source": "FSANZ AFCD F000965"
+        "source": "FSANZ AFCD F000965",
+        "retail_pack_size_g": 500,
+        "retail_unit": "pack"
     },
     "beef_mince_lean": {
         "name": "Grass-Fed Beef Mince 5-Star / Lean 90% (Coles/Woolies)",
         "protein": 21.2, "carbs": 0.0, "fiber": 0.0, "fat": 5.0, "cals": 130,
-        "source": "FSANZ AFCD F001015 / Pack NIP"
+        "source": "FSANZ AFCD F001015 / Pack NIP",
+        "retail_pack_size_g": 400,
+        "retail_unit": "tray"
     },
     "atlantic_salmon_raw": {
         "name": "Atlantic Salmon, raw skin-on fillet (Woolworths/Tassal)",
         "protein": 20.4, "carbs": 0.0, "fiber": 0.0, "fat": 13.0, "cals": 202,
-        "source": "FSANZ AFCD F007551 / Tassal NIP"
+        "source": "FSANZ AFCD F007551 / Tassal NIP",
+        "retail_pack_size_g": 150,
+        "retail_unit": "fillet"
     },
     "barramundi_raw": {
         "name": "Barramundi Fillet, raw skin-on (Coles/Woolworths)",
         "protein": 20.0, "carbs": 0.0, "fiber": 0.0, "fat": 2.5, "cals": 104,
-        "source": "FSANZ AFCD F000492"
+        "source": "FSANZ AFCD F000492",
+        "retail_pack_size_g": 150,
+        "retail_unit": "fillet"
     },
     "tiger_prawns_raw": {
         "name": "Australian Tiger Prawns, raw peeled & deveined",
@@ -81,27 +92,37 @@ FOOD_DATABASE = {
     "chickpeas_canned_drained": {
         "name": "Chickpeas, canned, rinsed & drained",
         "protein": 6.8, "carbs": 15.2, "fiber": 5.8, "fat": 1.6, "cals": 116,
-        "source": "Coles/Woolies Brand NIP / FSANZ"
+        "source": "Coles/Woolies Brand NIP / FSANZ",
+        "retail_pack_size_g": 240,
+        "retail_unit": "drained tin"
     },
     "black_beans_canned_drained": {
         "name": "Black Beans, canned, rinsed & drained",
         "protein": 7.2, "carbs": 16.0, "fiber": 6.5, "fat": 0.8, "cals": 114,
-        "source": "Edgell / Coles Brand NIP"
+        "source": "Edgell / Coles Brand NIP",
+        "retail_pack_size_g": 240,
+        "retail_unit": "drained tin"
     },
     "cannellini_canned_drained": {
         "name": "Cannellini Beans, canned, rinsed & drained",
         "protein": 6.9, "carbs": 14.5, "fiber": 6.2, "fat": 0.6, "cals": 105,
-        "source": "Coles/Woolies Brand NIP"
+        "source": "Coles/Woolies Brand NIP",
+        "retail_pack_size_g": 240,
+        "retail_unit": "drained tin"
     },
     "butter_beans_canned_drained": {
         "name": "Butter Beans, canned, rinsed & drained",
         "protein": 6.5, "carbs": 14.0, "fiber": 5.5, "fat": 0.6, "cals": 102,
-        "source": "Woolies Brand NIP"
+        "source": "Woolies Brand NIP",
+        "retail_pack_size_g": 240,
+        "retail_unit": "drained tin"
     },
     "brown_lentils_canned_drained": {
         "name": "Brown Lentils, canned, rinsed & drained",
         "protein": 7.0, "carbs": 14.8, "fiber": 4.5, "fat": 0.5, "cals": 102,
-        "source": "Woolies / FSANZ F004860"
+        "source": "Woolies / FSANZ F004860",
+        "retail_pack_size_g": 240,
+        "retail_unit": "drained tin"
     },
     "edamame_shelled": {
         "name": "Edamame, shelled soybeans (Coles/Woolworths Frozen)",
@@ -118,7 +139,9 @@ FOOD_DATABASE = {
     "wrap_gluten_free": {
         "name": "Simson's / Helga's Gluten-Free Wrap (per 100g ~ 2 wraps)",
         "protein": 4.2, "carbs": 48.0, "fiber": 5.2, "fat": 6.8, "cals": 280,
-        "source": "Simson's / BFree NIP"
+        "source": "Simson's / BFree NIP",
+        "retail_pack_size_g": 50,
+        "retail_unit": "wrap"
     },
 
     # Fermented Dairy & Nuts / Seeds
@@ -172,7 +195,9 @@ FOOD_DATABASE = {
     "tomatoes_crushed_canned": {
         "name": "Canned Diced / Crushed Italian Tomatoes",
         "protein": 1.2, "carbs": 3.8, "fiber": 1.1, "fat": 0.2, "cals": 24,
-        "source": "Mutti / Woolies Italian NIP"
+        "source": "Mutti / Woolies Italian NIP",
+        "retail_pack_size_g": 400,
+        "retail_unit": "tin"
     },
     "cherry_tomatoes": {
         "name": "Cherry Tomatoes, fresh",
@@ -472,7 +497,7 @@ RECIPE_SPECS = {
         "title": "Mediterranean Turkey & Cannellini Bean Cacciatore",
         "cuisine": "Rustic Italian",
         "protein_category": "Turkey / Game",
-        "special": "Ingham's Turkey Mince 2x500g Pack",
+        "special": "Everyday Clean Poultry Staple",
         "prep": "One-Pot Dutch Oven Braise",
         "clinical": "Lycopene & Enterohepatic Fiber Binding",
         "flavor_multipliers": [
@@ -483,7 +508,7 @@ RECIPE_SPECS = {
         ],
         "standard_servings": 6,
         "standard_ingredients_raw": [
-            ("turkey_mince_raw", 1000),
+            ("turkey_mince_raw", 800),
             ("cannellini_canned_drained", 480),
             ("tomatoes_crushed_canned", 800),
             ("button_mushrooms_raw", 400),
@@ -494,7 +519,7 @@ RECIPE_SPECS = {
         "deficit_servings": 1,
         "deficit_portion_tip": "Ladle a 260g bowl (approx 3/4 cup). Rich lycopene & cannellini soluble fiber base without heavy carbs.",
         "deficit_ingredients_raw": [
-            ("turkey_mince_raw", 130),
+            ("turkey_mince_raw", 110),
             ("cannellini_canned_drained", 70),
             ("tomatoes_crushed_canned", 120),
             ("button_mushrooms_raw", 70),
@@ -503,7 +528,7 @@ RECIPE_SPECS = {
             ("extra_virgin_olive_oil", 3.5)
         ],
         "ingredient_display": [
-            "1000g Ingham's / Woolworths Raw Turkey Breast Mince (2 x 500g trays)",
+            "800g Ingham's / Woolworths Raw Turkey Breast Mince (2 x 400g trays)",
             "480g canned cannellini beans (rinsed & drained, 2 tins)",
             "800g canned crushed Italian tomatoes (Mutti / Woolies, 2 tins)",
             "400g button mushrooms (sliced)",
@@ -513,7 +538,7 @@ RECIPE_SPECS = {
             "1 brown onion (diced) + 6 cloves garlic (minced) + 2 tbsp dried oregano + 1 tsp crushed chili flakes + fresh flat-leaf parsley + sea salt"
         ],
         "method": [
-            "Heat 14g extra virgin olive oil in a large Dutch oven over medium-high. Add 1 diced onion, 6 cloves minced garlic, and 1000g turkey breast mince. Brown thoroughly for 8 minutes, breaking into coarse morsels.",
+            "Heat 14g extra virgin olive oil in a large Dutch oven over medium-high. Add 1 diced onion, 6 cloves minced garlic, and 800g turkey breast mince. Brown thoroughly for 8 minutes, breaking into coarse morsels.",
             "Bloom 2 tbsp oregano and 1 tsp chili flakes directly in the rendering juices for 1 minute.",
             "Add 400g sliced mushrooms and 400g diced zucchini, cooking 4 minutes until juices begin to release.",
             "Pour in 800g crushed Italian tomatoes and remaining 14g olive oil. Bring to a simmer, cover, and braise on low heat for 25 minutes.",
@@ -527,7 +552,7 @@ RECIPE_SPECS = {
         "title": "Moroccan Turkey & Chickpea Tagine with Sweet Potato",
         "cuisine": "Moroccan / North African",
         "protein_category": "Turkey / Game",
-        "special": "Ingham's Turkey & Sweet Potato",
+        "special": "Everyday Clean Poultry & Sweet Potato",
         "prep": "One-Pot Braiser / Tagine",
         "clinical": "Beta-Carotene & Curcuminoid Synergies",
         "flavor_multipliers": [
@@ -538,7 +563,7 @@ RECIPE_SPECS = {
         ],
         "standard_servings": 6,
         "standard_ingredients_raw": [
-            ("turkey_mince_raw", 1000),
+            ("turkey_mince_raw", 800),
             ("chickpeas_canned_drained", 480),
             ("sweet_potato_raw", 500),
             ("tomatoes_crushed_canned", 800),
@@ -548,7 +573,7 @@ RECIPE_SPECS = {
         "deficit_servings": 1,
         "deficit_portion_tip": "Ladle a 270g bowl with moderate sweet potato cubes. High beta-carotene and prebiotic fiber.",
         "deficit_ingredients_raw": [
-            ("turkey_mince_raw", 130),
+            ("turkey_mince_raw", 110),
             ("chickpeas_canned_drained", 70),
             ("sweet_potato_raw", 60),
             ("tomatoes_crushed_canned", 120),
@@ -556,7 +581,7 @@ RECIPE_SPECS = {
             ("extra_virgin_olive_oil", 3.5)
         ],
         "ingredient_display": [
-            "1000g Ingham's / Woolworths Raw Turkey Breast Mince (2 x 500g trays)",
+            "800g Ingham's / Woolworths Raw Turkey Breast Mince (2 x 400g trays)",
             "480g canned chickpeas (rinsed & drained, 2 tins)",
             "500g gold sweet potato (peeled and diced into 1.5cm cubes)",
             "800g canned crushed Italian tomatoes (2 tins)",
@@ -567,7 +592,7 @@ RECIPE_SPECS = {
         "method": [
             "In a heavy casserole pot, heat 14g extra virgin olive oil over medium-high heat. Sauté 1 diced onion and 6 cloves minced garlic for 3 minutes.",
             "Add 1 tbsp cumin, 1 tbsp turmeric, 1 tsp cinnamon, and 1 tsp ginger. Bloom spices in hot oil for 45 seconds until intensely aromatic.",
-            "Add 1000g turkey mince and cook for 7 minutes, breaking apart until no longer pink.",
+            "Add 800g turkey mince and cook for 7 minutes, breaking apart until no longer pink.",
             "Add 500g diced sweet potato cubes, 800g crushed tomatoes, and remaining 14g olive oil. Bring to a gentle boil, reduce to low, cover, and simmer for 25 minutes until sweet potatoes are fork-tender.",
             "Stir in 480g drained chickpeas and fold in 200g baby spinach until completely wilted.",
             "Remove from heat, stir in fresh lemon juice, adjust sea salt, and divide into 6 dinner portions."
@@ -895,7 +920,7 @@ RECIPE_SPECS = {
         "title": "Spiced Turkey/Beef Kofta Wraps with Minted Chobani Tahini",
         "cuisine": "Levantine / Middle Eastern",
         "protein_category": "Grass-Fed Beef & Turkey",
-        "special": "Lean 5-Star Beef & Turkey Promo",
+        "special": "Lean 5-Star Beef & Turkey Mince Duo",
         "prep": "Skillet Kofta Sear (15 mins)",
         "clinical": "Zinc, Iron & Sesame Phytosterols",
         "flavor_multipliers": [
@@ -907,7 +932,7 @@ RECIPE_SPECS = {
         "standard_servings": 4,
         "standard_ingredients_raw": [
             ("beef_mince_lean", 400),
-            ("turkey_mince_raw", 300),
+            ("turkey_mince_raw", 400),
             ("wrap_gluten_free", 200),
             ("chobani_greek_yogurt", 180),
             ("tahini_unhulled", 30),
@@ -916,10 +941,10 @@ RECIPE_SPECS = {
             ("extra_virgin_olive_oil", 14)
         ],
         "deficit_servings": 1,
-        "deficit_portion_tip": "Wrap 2 spiced koftas (80g beef / 60g turkey) in 1 gluten-free wrap with 2 tbsp minted Chobani tahini and crisp salad.",
+        "deficit_portion_tip": "Wrap 2 spiced koftas (75g beef / 75g turkey) in 1 gluten-free wrap with 2 tbsp minted Chobani tahini and crisp salad.",
         "deficit_ingredients_raw": [
-            ("beef_mince_lean", 80),
-            ("turkey_mince_raw", 60),
+            ("beef_mince_lean", 75),
+            ("turkey_mince_raw", 75),
             ("wrap_gluten_free", 50),
             ("chobani_greek_yogurt", 40),
             ("tahini_unhulled", 7),
@@ -928,8 +953,8 @@ RECIPE_SPECS = {
             ("extra_virgin_olive_oil", 2.5)
         ],
         "ingredient_display": [
-            "400g Grass-Fed Beef Mince 5-Star (Lean 90%)",
-            "300g Raw Turkey Breast Mince",
+            "400g Grass-Fed Beef Mince 5-Star (Lean 90%, 1 x 400g tray)",
+            "400g Raw Turkey Breast Mince (1 x 400g tray)",
             "200g Simson's / Helga's Gluten-Free Wraps (4 wraps)",
             "180g Chobani Whole Milk Plain Greek Yogurt",
             "30g Macro Organic Unhulled Tahini (1.5 tbsp)",
@@ -939,7 +964,7 @@ RECIPE_SPECS = {
             "4 cloves garlic (minced) + 1 fresh lemon (juiced) + 1 tbsp ground cumin + 1 tbsp ground coriander + 1/2 tsp ground cinnamon + fresh mint leaves (finely chopped) + sea salt"
         ],
         "method": [
-            "In a bowl, combine 400g lean beef mince, 300g turkey mince, 2 cloves minced garlic, 1 tbsp cumin, 1 tbsp coriander, 1/2 tsp cinnamon, and sea salt. Mix thoroughly and shape into 8 oblong kofta patties.",
+            "In a bowl, combine 400g lean beef mince, 400g turkey mince, 2 cloves minced garlic, 1 tbsp cumin, 1 tbsp coriander, 1/2 tsp cinnamon, and sea salt. Mix thoroughly and shape into 8 oblong kofta patties.",
             "In a small bowl, whisk 180g Chobani Greek yogurt, 30g unhulled tahini, juice of half a lemon, 2 cloves minced garlic, and chopped fresh mint into a silky kofta dressing.",
             "Heat 14g olive oil in a grill pan over medium-high heat. Sear koftas for 4-5 minutes per side until deeply browned and cooked through (72°C internal).",
             "Warm the 4 gluten-free wraps in a dry pan until pliable.",
@@ -1100,7 +1125,7 @@ def verify_all_invariants():
     print("=" * 80)
 
     passed_count = 0
-    total_invariants = 6
+    total_invariants = 7
 
     # ---------------------------------------------------------------------
     # INVARIANT 1: Macro Ground Truth Parity
@@ -1339,6 +1364,30 @@ def verify_all_invariants():
         print("  FAIL: Invariant 6 has unmapped grocery items:", set(inv6_unmapped))
     else:
         print(f"  PASS: All {len(aisle_mapping)} unique ingredients mapped to verified supermarket aisles.")
+        passed_count += 1
+
+    # ---------------------------------------------------------------------
+    # INVARIANT 7: Retail Pack-Size Quantization & Divisibility Gate
+    # ---------------------------------------------------------------------
+    print("\n[INVARIANT 7] Retail Pack-Size Quantization & Divisibility Gate...")
+    inv7_errors = []
+    for r_id, spec in RECIPE_SPECS.items():
+        for ing_key, grams in spec["standard_ingredients_raw"]:
+            item_meta = FOOD_DATABASE.get(ing_key, {})
+            pack_size = item_meta.get("retail_pack_size_g")
+            if pack_size:
+                remainder = grams % pack_size
+                if remainder != 0:
+                    inv7_errors.append(
+                        f"{r_id}: Ingredient '{ing_key}' requires {grams}g, violating retail pack size ({pack_size}g {item_meta.get('retail_unit', 'unit')}). Remainder: {remainder}g dead waste!"
+                    )
+
+    if inv7_errors:
+        print("  FAIL: Invariant 7 encountered pack-size divisibility errors:")
+        for err in inv7_errors:
+            print("   -", err)
+    else:
+        print("  PASS: 100% of discrete packaged ingredients (turkey trays, mince, canned legumes, wraps, fish fillets) adhere to integer packaging divisibility (0 partial tray waste).")
         passed_count += 1
 
     print("\n" + "=" * 80)
