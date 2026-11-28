@@ -813,27 +813,28 @@
       box-shadow: 0 1px 3px rgba(0,0,0,0.06);
     }
 
-    /* 7-Day Calendar Grid */
+    /* 7-Day Calendar Grid (Subgrid-aligned rows across all 7 days) */
     .calendar-grid-7 {
       display: grid;
-      grid-template-columns: repeat(7, 1fr);
+      grid-template-columns: repeat(7, minmax(156px, 1fr));
+      grid-template-rows: auto auto 1fr 1fr auto;
       overflow-x: auto;
+      overscroll-behavior-inline: contain;
+      scrollbar-gutter: stable;
       -webkit-overflow-scrolling: touch;
       background: var(--border);
-      gap: 1px;
-    }
-
-    @media (max-width: 1024px) {
-      .calendar-grid-7 {
-        grid-template-columns: repeat(7, minmax(145px, 1fr));
-      }
+      column-gap: 1px;
+      row-gap: 0;
     }
 
     .calendar-col {
+      grid-row: span 5;
+      display: grid;
+      /* Same-cascade fallback before subgrid */
+      grid-template-rows: auto auto 1fr 1fr auto;
+      grid-template-rows: subgrid;
       background: var(--surface);
-      display: flex;
-      flex-direction: column;
-      min-height: 400px;
+      min-inline-size: 0;
       transition: background 0.15s ease;
     }
 
@@ -842,30 +843,37 @@
     }
 
     .col-header {
-      padding: 12px 10px 10px;
+      padding-block: 14px 12px;
+      padding-inline: 12px;
       border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
       text-align: center;
       position: relative;
       background: var(--surface);
     }
 
+    .calendar-col.is-cook-day .col-header {
+      background: #F6F3EA;
+    }
+
     .calendar-col.is-cook-day .col-header::before {
       content: '';
       position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
-      height: 3px;
+      inset-block-start: 0;
+      inset-inline: 0;
+      block-size: 3px;
       background: var(--olive);
     }
 
     .col-day-short {
       font-size: 10.5px;
       font-weight: 700;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--text-faint);
-      margin-bottom: 2px;
     }
 
     .col-day-full {
@@ -873,119 +881,130 @@
       font-size: 15px;
       font-weight: 600;
       color: var(--text-main);
+      line-height: 1.2;
     }
 
-    .col-status-badge {
-      margin-top: 6px;
+    .col-status-badge,
+    .status-pill {
       font-size: 10px;
       font-weight: 700;
-      padding: 2px 6px;
+      padding-block: 3px;
+      padding-inline: 8px;
       border-radius: var(--radius-full);
       display: inline-block;
-      letter-spacing: 0.02em;
+      letter-spacing: 0.03em;
       text-transform: uppercase;
+      white-space: nowrap;
     }
 
-    .col-status-badge.cook {
+    .col-status-badge.cook,
+    .status-pill.cook {
       background: var(--olive-light);
       color: var(--olive-dark);
       border: 1px solid #D6E0D4;
     }
 
-    .col-status-badge.reheat {
+    .col-status-badge.reheat,
+    .status-pill.reheat {
       background: var(--surface-subtle);
       color: var(--text-muted);
       border: 1px solid #E2DBD0;
     }
 
-    .col-status-badge.prep {
+    .col-status-badge.prep,
+    .status-pill.prep {
       background: var(--gold-light);
       color: var(--gold);
       border: 1px solid #EEDFCA;
     }
 
-    .col-body {
-      padding: 10px 8px;
+    .cal-slot {
+      padding-block: 11px;
+      padding-inline: 12px;
+      border-bottom: 1px dashed rgba(45, 42, 38, 0.09);
       display: flex;
       flex-direction: column;
-      gap: 8px;
-      flex-grow: 1;
+      gap: 4px;
+      min-inline-size: 0;
     }
 
-    .calendar-event {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
-      padding: 9px 8px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      transition: all 0.15s ease;
-      flex-grow: 1;
+    .cal-slot.breakfast {
+      background: rgba(196, 108, 78, 0.025);
     }
 
-    .calendar-event:hover {
-      border-color: #C8BFB2;
-      box-shadow: 0 1px 4px rgba(0,0,0,0.04);
-    }
-
-    .calendar-event.lunch {
-      border-left: 3px solid var(--olive);
-    }
-
-    .calendar-event.dinner {
-      border-left: 3px solid var(--terracotta);
-    }
-
-    .event-tag-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 4px;
-    }
-
-    .event-tag {
+    .cal-slot-label {
       font-size: 9.5px;
       font-weight: 700;
-      letter-spacing: 0.06em;
+      letter-spacing: 0.08em;
       text-transform: uppercase;
+      display: flex;
+      align-items: center;
+      gap: 5px;
     }
 
-    .event-tag.lunch { color: var(--olive); }
-    .event-tag.dinner { color: var(--terracotta); }
-
-    .event-portion {
-      font-size: 10px;
-      color: var(--text-muted);
-      font-weight: 600;
-      background: var(--surface-subtle);
-      padding: 1px 4px;
-      border-radius: 3px;
+    .cal-slot-label::before {
+      content: '';
+      inline-size: 6px;
+      block-size: 6px;
+      border-radius: 50%;
+      flex-shrink: 0;
     }
 
-    .event-title {
+    .cal-slot.breakfast .cal-slot-label { color: var(--terracotta); }
+    .cal-slot.breakfast .cal-slot-label::before { background: var(--terracotta); }
+
+    .cal-slot.lunch .cal-slot-label { color: var(--olive-dark); }
+    .cal-slot.lunch .cal-slot-label::before { background: var(--olive); }
+
+    .cal-slot.dinner .cal-slot-label { color: var(--text-main); }
+    .cal-slot.dinner .cal-slot-label::before { background: var(--gold); }
+
+    .cal-slot-title {
       font-size: 12.5px;
       font-weight: 600;
       color: var(--text-main);
       line-height: 1.35;
-      margin-bottom: 6px;
+      overflow-wrap: break-word;
     }
 
-    .event-action {
+    .cal-slot-meta {
       font-size: 11px;
       color: var(--text-muted);
-      font-weight: 400;
-      margin-top: auto;
-      padding-top: 4px;
+      line-height: 1.4;
+      margin-block-start: auto;
+      padding-block-start: 4px;
     }
 
-    .col-footer-tip {
-      padding: 8px 10px;
-      border-top: 1px dashed var(--border);
-      font-size: 11px;
-      color: var(--text-muted);
+    .cal-slot-protein {
+      display: inline-block;
+      color: var(--olive-dark);
+      font-weight: 600;
+    }
+
+    .cal-col-footer {
+      padding-block: 10px;
+      padding-inline: 10px;
       background: var(--surface-subtle);
-      line-height: 1.35;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .cal-col-footer .diversity-badge {
+      margin-top: 0;
+      inline-size: 100%;
+      justify-content: center;
+      text-align: center;
+      white-space: nowrap;
+      font-size: 10.5px;
+      padding-block: 4px;
+      padding-inline: 8px;
+    }
+
+    .diversity-badge.warn {
+      background: #FBF1DF;
+      color: #8A5A12;
+      border-color: #EAD3A8;
     }
 
     /* Planner Table View */
@@ -7179,50 +7198,53 @@
         }
       ];
 
-      // Render 7-Day Card Grid
+      // Render 7-Day Card Grid (subgrid-aligned <article> day cards)
       grid.innerHTML = days.map(d => {
         const isDiversityOk = (d.breakfast.proteinCat !== d.lunch.proteinCat) && (d.lunch.proteinCat !== d.dinner.proteinCat) && (d.breakfast.proteinCat !== d.dinner.proteinCat);
+        const badgeType = d.short === 'SUN' ? 'prep' : (d.isCook ? 'cook' : 'reheat');
         return `
-          <div class="calendar-card ${d.isCook ? 'cook-day' : ''}">
-            <div class="day-header">
-              <span class="day-name">${d.short}</span>
-              <span class="status-pill ${d.isCook ? 'cook' : 'reheat'}">${d.status}</span>
-            </div>
-            
-            <!-- Breakfast Slot -->
-            <div style="margin-bottom: 8px; padding-bottom: 6px; border-bottom: 1px dashed rgba(0,0,0,0.06);">
-              <div style="font-size: 10px; font-weight: 700; text-transform: uppercase; color: var(--terracotta);">Breakfast (3-min)</div>
-              <div style="font-weight: 600; font-size: 12px; color: var(--text-main); margin: 2px 0;">${d.breakfast.title}</div>
-              <div style="font-size: 11px; color: var(--text-muted);">${d.breakfast.portion} • <span style="color:var(--olive); font-weight:600;">${d.breakfast.proteinCat}</span></div>
+          <article class="calendar-col ${d.isCook ? 'is-cook-day' : ''}">
+            <header class="col-header">
+              <span class="col-day-short">${d.short}</span>
+              <span class="col-day-full">${d.full}</span>
+              <span class="col-status-badge ${badgeType}">${d.status}</span>
+            </header>
+
+            <div class="cal-slot breakfast">
+              <div class="cal-slot-label">Breakfast (3-min)</div>
+              <div class="cal-slot-title">${d.breakfast.title}</div>
+              <div class="cal-slot-meta">${d.breakfast.portion}<br><span class="cal-slot-protein">${d.breakfast.proteinCat}</span></div>
             </div>
 
-            <!-- Lunch Slot -->
-            <div style="margin-bottom: 8px; padding-bottom: 6px; border-bottom: 1px dashed rgba(0,0,0,0.06);">
-              <div style="font-size: 10px; font-weight: 700; text-transform: uppercase; color: var(--olive-dark);">Lunch</div>
-              <div style="font-weight: 600; font-size: 12px; color: var(--text-main); margin: 2px 0;">${d.lunch.title}</div>
-              <div style="font-size: 11px; color: var(--text-muted);">${d.lunch.portion} • <span style="color:var(--olive); font-weight:600;">${d.lunch.proteinCat}</span></div>
+            <div class="cal-slot lunch">
+              <div class="cal-slot-label">Lunch</div>
+              <div class="cal-slot-title">${d.lunch.title}</div>
+              <div class="cal-slot-meta">${d.lunch.portion}<br><span class="cal-slot-protein">${d.lunch.proteinCat}</span></div>
             </div>
 
-            <!-- Dinner Slot -->
-            <div style="margin-bottom: 6px;">
-              <div style="font-size: 10px; font-weight: 700; text-transform: uppercase; color: var(--text-muted);">Dinner</div>
-              <div style="font-weight: 600; font-size: 12px; color: var(--text-main); margin: 2px 0;">${d.dinner.title}</div>
-              <div style="font-size: 11px; color: var(--text-muted);">${d.dinner.portion} • <span style="color:var(--olive); font-weight:600;">${d.dinner.proteinCat}</span></div>
+            <div class="cal-slot dinner">
+              <div class="cal-slot-label">Dinner</div>
+              <div class="cal-slot-title">${d.dinner.title}</div>
+              <div class="cal-slot-meta">${d.dinner.portion}<br><span class="cal-slot-protein">${d.dinner.proteinCat}</span></div>
             </div>
 
-            <!-- Diversity Status -->
-            <div class="diversity-badge">
-              ${isDiversityOk ? '✓ 3 Distinct Daily Proteins' : '⚠ Overlapping Protein'}
-            </div>
-          </div>
+            <footer class="cal-col-footer">
+              <span class="diversity-badge ${isDiversityOk ? '' : 'warn'}">
+                ${isDiversityOk ? '✓ 3 Distinct Proteins' : '⚠ Overlapping Protein'}
+              </span>
+            </footer>
+          </article>
         `;
       }).join('');
 
       // Render Planner Table View
-      tableBody.innerHTML = days.map(d => `
+      tableBody.innerHTML = days.map(d => {
+        const isDiversityOk = (d.breakfast.proteinCat !== d.lunch.proteinCat) && (d.lunch.proteinCat !== d.dinner.proteinCat) && (d.breakfast.proteinCat !== d.dinner.proteinCat);
+        const badgeType = d.short === 'SUN' ? 'prep' : (d.isCook ? 'cook' : 'reheat');
+        return `
         <tr>
-          <td><strong>${d.full}</strong></td>
-          <td><span class="status-pill ${d.isCook ? 'cook' : 'reheat'}">${d.status}</span></td>
+          <td class="table-day-cell">${d.full}</td>
+          <td><span class="status-pill ${badgeType}">${d.status}</span></td>
           <td>
             <strong>${d.breakfast.title}</strong>
             <div style="font-size:11px; color:var(--text-muted);">${d.breakfast.portion} (${d.breakfast.proteinCat})</div>
@@ -7236,10 +7258,11 @@
             <div style="font-size:11px; color:var(--text-muted);">${d.dinner.portion} (${d.dinner.proteinCat})</div>
           </td>
           <td>
-            <span class="diversity-badge">✓ Distinct (${d.breakfast.proteinCat} / ${d.lunch.proteinCat} / ${d.dinner.proteinCat})</span>
+            <span class="diversity-badge ${isDiversityOk ? '' : 'warn'}">${isDiversityOk ? '✓ Distinct' : '⚠ Overlap'} (${d.breakfast.proteinCat} / ${d.lunch.proteinCat} / ${d.dinner.proteinCat})</span>
           </td>
         </tr>
-      `).join('');
+      `;
+      }).join('');
     }
 
     // =========================================================================
