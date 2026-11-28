@@ -1313,6 +1313,134 @@
       color: var(--text-main);
     }
 
+    /* Loyalty Card & Points Rotation */
+    .loyalty-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--olive);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      margin-bottom: 20px;
+    }
+
+    .loyalty-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+
+    .loyalty-title {
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--olive);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .loyalty-rule {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 3px;
+    }
+
+    .loyalty-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .loyalty-acct {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .loyalty-acct.active-offer {
+      border-color: var(--olive);
+      background: #F6F9F4;
+    }
+
+    .loyalty-acct.cooldown {
+      opacity: 0.78;
+    }
+
+    .loyalty-acct-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .loyalty-acct-name {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .loyalty-badge {
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .loyalty-badge.active { background: #E3EFE0; color: #2E5A27; }
+    .loyalty-badge.ready { background: #EEF2F7; color: #36506C; }
+    .loyalty-badge.cooldown { background: #F5ECE9; color: var(--terracotta); }
+    .loyalty-badge.setup { background: #F5EFE2; color: #8A6518; }
+
+    .loyalty-meta {
+      font-size: 12px;
+      color: var(--text-muted);
+      line-height: 1.4;
+    }
+
+    .loyalty-actions {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-top: 4px;
+    }
+
+    .loyalty-btn {
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 4px 9px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-main);
+      cursor: pointer;
+    }
+
+    .loyalty-btn.primary {
+      background: var(--olive);
+      border-color: var(--olive);
+      color: #fff;
+    }
+
+    .loyalty-footer {
+      font-size: 12px;
+      color: var(--text-muted);
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
     /* Recipe Step Cards */
     .recipe-card {
       background: var(--surface);
@@ -2008,6 +2136,9 @@
           <button class="btn" onclick="clearChecks()">Uncheck All</button>
         </div>
       </div>
+
+      <!-- Loyalty Card & Points Rotation -->
+      <div class="loyalty-card" id="loyalty-rotation-card"></div>
 
       <!-- Active Supermarket Specials Highlight -->
       <div class="specials-alert-card">
@@ -6285,21 +6416,19 @@
     };
 
     const SPECIALS_STOCKPILES = [
-      { store: "Woolworths", name: "Monini Classico Extra Virgin Olive Oil 750mL", deal: "Half Price ($11.00)" },
-      { store: "Woolworths", name: "Moro Extra Virgin Olive Oil Squeeze Bottle 500mL", deal: "Half Price ($8.00)" },
-      { store: "Woolworths", name: "Cobram Estate Classic Extra Virgin Olive Oil 750mL", deal: "30% Off ($17.50)" },
-      { store: "Woolworths", name: "Sirena Tuna Mediterranean Herbs / Lemon 95g-170g", deal: "On Special" },
-      { store: "Woolworths", name: "Deep Cove Sardines In Oil / Springwater 125g", deal: "On Special" },
-      { store: "Woolworths", name: "Chobani Greek Yoghurt Natural Light / Vanilla 160g", deal: "On Special" },
-      { store: "Woolworths", name: "Cocobella Coconut Water Straight Up 1L", deal: "On Special" },
-      { store: "Woolworths", name: "Macro Organic Hulled Tahini Spread 375g", deal: "On Special" },
-      { store: "Woolworths", name: "Woolworths Walnuts Californian 190g", deal: "On Special" },
-      { store: "Woolworths", name: "Vevelle Luxury Soft 3 Ply Toilet Tissue 24 pack", deal: "On Special" },
-      { store: "Woolworths", name: "Quilton White 3 Ply Toilet Paper 24 pack", deal: "On Special" },
-      { store: "Woolworths", name: "Handee Ultra Paper Towel 3 x 60 pack", deal: "On Special" },
-      { store: "Woolworths", name: "Glow Lab Coconut & Spiced Fig Hand Wash 300mL", deal: "On Special" },
-      { store: "Woolworths", name: "Grinders Espresso Coffee Beans 1kg", deal: "On Special" },
-      { store: "Woolworths", name: "Twinings Pure Peppermint Tea Bags 80 pack", deal: "On Special" }
+      { store: "Coles", name: "Cobram Estate Classic Extra Virgin Olive Oil 3L", deal: "On Special" },
+      { store: "Coles", name: "Moro Primero Extra Virgin Olive Oil 1L / 4L", deal: "On Special" },
+      { store: "Coles", name: "La Espanola Extra Virgin Olive Oil 1L / 4L", deal: "On Special" },
+      { store: "Coles", name: "Squeaky Gate Australian Extra Virgin Olive Oil 750mL", deal: "On Special" },
+      { store: "Coles", name: "Coles Tasmanian Salmon Portions Skin On/Off 4pk 460g", deal: "On Special" },
+      { store: "Coles", name: "Huon Salmon To Go Skin On 2pk 280g", deal: "On Special" },
+      { store: "Coles", name: "Tassal Tasmanian Smoked Salmon 250g", deal: "On Special" },
+      { store: "Coles", name: "Sirena Italian Tuna in Oil / Springwater 185g", deal: "Stockpile Watch" },
+      { store: "Woolworths", name: "20x EDR Points — Apple Gift Cards (In-Store)", deal: "25 Nov – 1 Dec" },
+      { store: "Kmart", name: "20x Flybuys Points — Apple Gift Cards (In-Store)", deal: "26 Nov – 30 Nov" },
+      { store: "Woolworths", name: "Chobani Greek Yoghurt Natural Light 907g", deal: "Core Staple" },
+      { store: "Woolworths", name: "Grinders Espresso Coffee Beans 1kg", deal: "Stockpile Watch" },
+      { store: "Woolworths", name: "Quilton / Vevelle 3 Ply Toilet Paper 24 pack", deal: "Stockpile Watch" }
     ];
 
     let selectedMeals = {
@@ -6393,6 +6522,7 @@
       loadState();
       dispatchStateUpdate();
       renderSpecials();
+      renderLoyaltyRotation();
 
       // Modern Web Guidance: Backdrop click fallback for Safari/iOS
       const mealModal = document.getElementById('meal-modal');
@@ -7357,6 +7487,162 @@
       list.innerHTML = SPECIALS_STOCKPILES.map(s => `
         <div>• <strong>${s.store}:</strong> ${s.name} <span style="color:var(--terracotta); font-weight:600;">(${s.deal})</span></div>
       `).join('');
+    }
+
+    // =========================================================================
+    // LOYALTY CARD & POINTS ROTATION (4-ACCOUNT PLAYBOOK, LOCALSTORAGE)
+    // =========================================================================
+
+    const LOYALTY_STORAGE_KEY = 'weekly_table_loyalty_v1';
+    const DEFAULT_LOYALTY_STATE = {
+      accounts: [
+        { id: 'm1_edr', label: 'Member 1 — Everyday Rewards', store: 'Woolworths', ff: 'Qantas', status: 'READY', lastScanned: null, offer: null },
+        { id: 'm2_edr', label: 'Member 2 — Everyday Rewards', store: 'Woolworths', ff: 'Qantas', status: 'PENDING_SETUP', lastScanned: null, offer: null },
+        { id: 'm1_fb', label: 'Member 1 — Flybuys', store: 'Coles', ff: 'Velocity', status: 'READY', lastScanned: null, offer: null },
+        { id: 'm2_fb', label: 'Member 2 — Flybuys', store: 'Coles', ff: 'Velocity', status: 'PENDING_SETUP', lastScanned: null, offer: null }
+      ],
+      monthlyPoints: 0
+    };
+
+    function getLoyaltyState() {
+      try {
+        const raw = localStorage.getItem(LOYALTY_STORAGE_KEY);
+        if (raw) return JSON.parse(raw);
+      } catch (e) {}
+      return JSON.parse(JSON.stringify(DEFAULT_LOYALTY_STATE));
+    }
+
+    function saveLoyaltyState(state) {
+      try { localStorage.setItem(LOYALTY_STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+    }
+
+    function loyaltyDaysSince(iso) {
+      if (!iso) return null;
+      const ms = Date.now() - new Date(iso + 'T00:00:00').getTime();
+      return Math.max(0, Math.floor(ms / 86400000));
+    }
+
+    function loyaltyEffectiveStatus(acct) {
+      if (acct.status === 'COOLDOWN') {
+        const d = loyaltyDaysSince(acct.lastScanned);
+        if (d !== null && d >= 28) return 'READY';
+      }
+      return acct.status;
+    }
+
+    function loyaltyMarkReady(id) {
+      const state = getLoyaltyState();
+      const acct = state.accounts.find(a => a.id === id);
+      if (!acct) return;
+      acct.status = 'READY';
+      saveLoyaltyState(state);
+      renderLoyaltyRotation();
+    }
+
+    function loyaltySetOffer(id) {
+      const state = getLoyaltyState();
+      const acct = state.accounts.find(a => a.id === id);
+      if (!acct) return;
+      const minSpend = parseFloat(prompt(`Weekly minimum spend ($) for ${acct.label}:`, '70'));
+      if (!minSpend || isNaN(minSpend)) return;
+      const weeks = parseInt(prompt('Number of weeks (1 = single shop, 4 = 4-week challenge):', '4'), 10) || 1;
+      const pts = parseInt(prompt('Bonus supermarket points (e.g. 10000):', '10000'), 10) || 0;
+      acct.status = 'ACTIVE_OFFER';
+      acct.offer = { minSpend, weeksTotal: weeks, weeksDone: 0, bonusPoints: pts };
+      saveLoyaltyState(state);
+      renderLoyaltyRotation();
+    }
+
+    function loyaltyLogShop(id) {
+      const state = getLoyaltyState();
+      const acct = state.accounts.find(a => a.id === id);
+      if (!acct || !acct.offer) return;
+      const amt = parseFloat(prompt(`Amount spent ($) on ${acct.label} (target $${acct.offer.minSpend}):`, String(acct.offer.minSpend)));
+      if (!amt || isNaN(amt)) return;
+      acct.lastScanned = new Date().toISOString().slice(0, 10);
+      if (amt >= acct.offer.minSpend) {
+        acct.offer.weeksDone += 1;
+        state.monthlyPoints = (state.monthlyPoints || 0) + Math.round(amt);
+        if (acct.offer.weeksDone >= acct.offer.weeksTotal) {
+          state.monthlyPoints += acct.offer.bonusPoints;
+          acct.offer = null;
+          acct.status = 'COOLDOWN';
+        }
+      }
+      saveLoyaltyState(state);
+      renderLoyaltyRotation();
+    }
+
+    function loyaltyClearOffer(id) {
+      const state = getLoyaltyState();
+      const acct = state.accounts.find(a => a.id === id);
+      if (!acct) return;
+      acct.offer = null;
+      acct.status = acct.lastScanned ? 'COOLDOWN' : 'READY';
+      saveLoyaltyState(state);
+      renderLoyaltyRotation();
+    }
+
+    function renderLoyaltyRotation() {
+      const el = document.getElementById('loyalty-rotation-card');
+      if (!el) return;
+      const state = getLoyaltyState();
+      const ffPts = Math.round((state.monthlyPoints || 0) * 0.5);
+
+      const cardsHtml = state.accounts.map(acct => {
+        const st = loyaltyEffectiveStatus(acct);
+        let badgeCls = 'ready', badgeTxt = 'Ready', cardCls = '';
+        let meta = `${acct.store} → ${acct.ff} (2:1). Check Monday AM offers before scanning.`;
+        let actions = `<button class="loyalty-btn primary" onclick="loyaltySetOffer('${acct.id}')">+ Set Offer</button>`;
+
+        if (st === 'PENDING_SETUP') {
+          badgeCls = 'setup'; badgeTxt = 'Setup Needed';
+          meta = `Create separate ${acct.store} loyalty account (unlinked) + auto-convert to ${acct.ff}.`;
+          actions = `<button class="loyalty-btn primary" onclick="loyaltyMarkReady('${acct.id}')">Mark Ready</button>`;
+        } else if (st === 'ACTIVE_OFFER' && acct.offer) {
+          badgeCls = 'active'; badgeTxt = `Scan • Wk ${acct.offer.weeksDone}/${acct.offer.weeksTotal}`;
+          cardCls = 'active-offer';
+          const ffBonus = Math.round(acct.offer.bonusPoints * 0.5);
+          const txRule = acct.store === 'Coles' ? ' (single tx)' : '';
+          meta = `Spend <strong>$${acct.offer.minSpend}</strong>${txRule} → <strong>${acct.offer.bonusPoints.toLocaleString()} pts</strong> (${ffBonus.toLocaleString()} ${acct.ff}).`;
+          actions = `
+            <button class="loyalty-btn primary" onclick="loyaltyLogShop('${acct.id}')">Log Shop</button>
+            <button class="loyalty-btn" onclick="loyaltyClearOffer('${acct.id}')">Rest Card</button>
+          `;
+        } else if (st === 'COOLDOWN') {
+          const elapsed = loyaltyDaysSince(acct.lastScanned) || 0;
+          const left = Math.max(0, 28 - elapsed);
+          badgeCls = 'cooldown'; badgeTxt = `Do Not Scan (${left}d)`;
+          cardCls = 'cooldown';
+          meta = `Resting to reset algorithm (${elapsed}/28 days elapsed).`;
+          actions = `<button class="loyalty-btn" onclick="loyaltySetOffer('${acct.id}')">Override Offer</button>`;
+        }
+
+        return `
+          <div class="loyalty-acct ${cardCls}">
+            <div class="loyalty-acct-top">
+              <span class="loyalty-acct-name">${acct.label}</span>
+              <span class="loyalty-badge ${badgeCls}">${badgeTxt}</span>
+            </div>
+            <div class="loyalty-meta">${meta}</div>
+            <div class="loyalty-actions">${actions}</div>
+          </div>
+        `;
+      }).join('');
+
+      el.innerHTML = `
+        <div class="loyalty-header">
+          <div>
+            <div class="loyalty-title">Loyalty Card & Points Rotation (4-Account Playbook)</div>
+            <div class="loyalty-rule">Golden rule: never scan a card without an active bonus offer. Hit exact minimum spend; rest completed cards 28+ days.</div>
+          </div>
+        </div>
+        <div class="loyalty-grid">${cardsHtml}</div>
+        <div class="loyalty-footer">
+          <span><strong>Logged points:</strong> ${(state.monthlyPoints || 0).toLocaleString()} supermarket pts (~${ffPts.toLocaleString()} Qantas/Velocity)</span>
+          <span><strong>Cadence:</strong> Boost Mon AM • Shop Wed–Sat • Check Wed 20x gift cards</span>
+        </div>
+      `;
     }
 
     function renderRecipeCards() {
