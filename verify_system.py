@@ -1112,6 +1112,259 @@ RECIPE_SPECS = {
             "Add half the blueberries directly into the pot for the last 60 seconds to lightly burst and release purple anthocyanins.",
             "Pour warm porridge into a bowl. Top with remaining fresh blueberries and toasted crushed walnuts for crunch."
         ]
+    },
+
+    "c1_opt4": {
+        "container": "container_1",
+        "title": "Vietnamese Lemongrass-Ginger Chicken, Edamame & Jasmine Rice Glass Bake",
+        "cuisine": "Vietnamese / Southeast Asian",
+        "protein_category": "Poultry",
+        "special": "Fresh Lemongrass & Edamame Feature",
+        "prep": "Direct-in-Glass Oven Bake",
+        "clinical": "Gingerol COX-2 Relief & Plant Soluble Fiber",
+        "flavor_multipliers": [
+            "Fragrant bruised lemongrass & grated fresh ginger infused in hot broth",
+            "Gluten-free fish sauce & fresh lime umami glaze",
+            "Sweet blistered red capsicum & tender shelled edamame",
+            "Fresh Thai basil, mint & lime zest finish"
+        ],
+        "standard_servings": 4,
+        "standard_ingredients_raw": [
+            ("chicken_breast_raw", 700),
+            ("jasmine_rice_dry", 190),
+            ("edamame_shelled", 240),
+            ("capsicum_raw", 200),
+            ("baby_spinach_raw", 120),
+            ("bone_broth_chicken", 500),
+            ("extra_virgin_olive_oil", 14)
+        ],
+        "deficit_servings": 1,
+        "deficit_portion_tip": "Assemble container with 140g raw chicken breast, 2 tbsp dry jasmine rice (25g), 70g shelled edamame, diced capsicum, baby spinach, and 125ml lemongrass-ginger broth.",
+        "deficit_ingredients_raw": [
+            ("chicken_breast_raw", 140),
+            ("jasmine_rice_dry", 25),
+            ("edamame_shelled", 70),
+            ("capsicum_raw", 50),
+            ("baby_spinach_raw", 40),
+            ("bone_broth_chicken", 125),
+            ("extra_virgin_olive_oil", 2.5)
+        ],
+        "ingredient_display": [
+            "700g Woolworths/Coles RSPCA Chicken Breast Fillets (4 x 175g portions)",
+            "190g SunRice Jasmine Fragrant White Rice (raw, ~1 cup)",
+            "240g frozen shelled edamame beans (thawed)",
+            "200g red capsicum (finely diced)",
+            "120g baby spinach leaves",
+            "500ml chicken bone broth",
+            "14g Cobram Estate Extra Virgin Olive Oil (1 tbsp)",
+            "2 stalks fresh lemongrass (finely grated) + 3cm fresh ginger (grated) + 3 cloves garlic (minced) + 2 tbsp gluten-free fish sauce + 2 limes (juiced & zested) + fresh mint & Thai basil"
+        ],
+        "method": [
+            "Divide 190g raw jasmine rice, 240g thawed shelled edamame, and 200g diced red capsicum evenly across 4 oven-safe glass meal prep containers.",
+            "Bring 500ml chicken bone broth to a boil with 14g olive oil, grated lemongrass, fresh ginger, minced garlic, gluten-free fish sauce, and fresh lime juice.",
+            "Nestle 175g raw chicken breast into each container and pour 125ml boiling aromatic broth over the top.",
+            "Cover tightly with foil and bake at 180°C fan-forced for 32 minutes until chicken reaches 74°C and rice absorbs the fragrant broth.",
+            "Remove foil, scatter 120g baby spinach over the hot bake to steam-wilt for 3 minutes, then finish with lime zest, fresh mint, and Thai basil."
+        ]
+    },
+
+    "c2_opt4": {
+        "container": "container_2",
+        "title": "Korean White-Miso & Ginger Braised Beef with Cannellini & Bok Choy",
+        "cuisine": "Korean / Japanese Fusion",
+        "protein_category": "Grass-Fed Beef",
+        "special": "Grass-Fed Beef Chuck & Fermented Miso",
+        "prep": "One-Pot Dutch Oven Braise",
+        "clinical": "Fermented Miso Estrobolome & Cruciferous DIM",
+        "flavor_multipliers": [
+            "High-heat Maillard sear on grass-fed beef chuck",
+            "Silky gluten-free white miso & tamari umami braising liquor",
+            "Aromatic fresh ginger, garlic & toasted sesame aroma",
+            "Crisp-tender bok choy folded in off-heat for crunch"
+        ],
+        "standard_servings": 6,
+        "standard_ingredients_raw": [
+            ("beef_chuck_raw", 1000),
+            ("cannellini_canned_drained", 480),
+            ("button_mushrooms_raw", 300),
+            ("bok_choy_raw", 400),
+            ("bone_broth_chicken", 500),
+            ("extra_virgin_olive_oil", 14)
+        ],
+        "deficit_servings": 1,
+        "deficit_portion_tip": "Ladle a 265g bowl with 135g tender miso-braised beef cubes, 80g creamy cannellini beans, mushrooms, and vibrant steamed bok choy.",
+        "deficit_ingredients_raw": [
+            ("beef_chuck_raw", 135),
+            ("cannellini_canned_drained", 80),
+            ("button_mushrooms_raw", 60),
+            ("bok_choy_raw", 80),
+            ("bone_broth_chicken", 80),
+            ("extra_virgin_olive_oil", 2.0)
+        ],
+        "ingredient_display": [
+            "1000g Grass-Fed Beef Chuck / Diced Steak (2 x 500g packs, trimmed into 2.5cm cubes)",
+            "480g canned cannellini beans (2 x 400g tins, rinsed & drained)",
+            "300g white button / cup mushrooms (quartered)",
+            "400g baby bok choy (halved lengthwise)",
+            "500ml chicken bone broth",
+            "14g Cobram Estate Extra Virgin Olive Oil (1 tbsp)",
+            "2 tbsp gluten-free white miso paste + 2 tbsp gluten-free tamari + 4cm fresh ginger (grated) + 5 cloves garlic (minced) + 1 brown onion (sliced) + spring onions & toasted sesame seeds"
+        ],
+        "method": [
+            "Pat 1000g beef chuck cubes dry and sear in a Dutch oven with 14g olive oil over high heat for 5 minutes until deeply browned. Transfer to a plate.",
+            "Sauté sliced onion, quartered mushrooms, minced garlic, and grated fresh ginger for 4 minutes, scraping up the browned fond.",
+            "Whisk gluten-free white miso paste and gluten-free tamari into 500ml chicken bone broth, pour into the pot, and return the seared beef.",
+            "Cover and simmer gently on low heat for 60 minutes until the beef is meltingly tender.",
+            "Stir in 480g drained cannellini beans and simmer 10 minutes, then fold in 400g halved baby bok choy for 3 minutes until vibrant green. Top with spring onions and sesame seeds."
+        ]
+    },
+
+    "c3_opt4": {
+        "container": "container_3",
+        "title": "Thai Green-Herb & Lime Crispy Barramundi with Turmeric Chickpeas & Broccoli",
+        "cuisine": "Modern Thai Coastal",
+        "protein_category": "Australian Barramundi",
+        "special": "Cone Bay Barramundi & Thai Herb Oil",
+        "prep": "12-Min Crisp Skillet Sear",
+        "clinical": "Marine EPA/DHA + Broccoli Sulforaphane (DIM)",
+        "flavor_multipliers": [
+            "Blistered crispy-skin Australian barramundi",
+            "Vibrant Thai green-herb & lime oil (coriander, mint, lemongrass)",
+            "Warm turmeric-ginger spiced chickpeas",
+            "Charred lemon-kissed broccoli florets"
+        ],
+        "standard_servings": 4,
+        "standard_ingredients_raw": [
+            ("barramundi_raw", 600),
+            ("chickpeas_canned_drained", 480),
+            ("broccoli_raw", 400),
+            ("extra_virgin_olive_oil", 28)
+        ],
+        "deficit_servings": 1,
+        "deficit_portion_tip": "Serve 130g crispy barramundi fillet over 100g turmeric-ginger chickpeas and 100g charred broccoli with 1 tsp Thai green-herb lime oil.",
+        "deficit_ingredients_raw": [
+            ("barramundi_raw", 130),
+            ("chickpeas_canned_drained", 100),
+            ("broccoli_raw", 100),
+            ("extra_virgin_olive_oil", 5.0)
+        ],
+        "ingredient_display": [
+            "600g Australian Barramundi Fillets, skin-on (4 x 150g fillets)",
+            "480g canned chickpeas (2 x 400g tins, rinsed & drained)",
+            "400g fresh broccoli florets (cut bite-sized)",
+            "28g Cobram Estate Extra Virgin Olive Oil (2 tbsp, divided)",
+            "1 stalk lemongrass (finely minced) + 2cm fresh ginger (grated) + 2 cloves garlic (minced) + 1 tsp ground turmeric + 2 limes (juiced & zested) + 1 tbsp gluten-free fish sauce + fresh coriander & mint"
+        ],
+        "method": [
+            "Toss 400g broccoli florets with half the olive oil and sea salt; roast at 210°C for 12 minutes until charred and crisp-tender.",
+            "Warm 480g drained chickpeas in a saucepan with grated ginger, minced garlic, and ground turmeric for 4 minutes until fragrant.",
+            "Whisk remaining olive oil with finely minced lemongrass, fresh lime juice, lime zest, gluten-free fish sauce, chopped coriander, and mint to make a vibrant green-herb dressing.",
+            "Score barramundi skin, season with sea salt, and pan-sear skin-side down for 4 minutes until ultra-crispy; flip and cook 2 minutes.",
+            "Plate crispy barramundi over warm turmeric chickpeas and charred broccoli, spooning the Thai green-herb lime dressing over the top."
+        ]
+    },
+
+    "c4_opt4": {
+        "container": "container_4",
+        "title": "Yuzu-Sesame Seared Tiger Prawn Wraps with Crunchy Ginger Purple Slaw",
+        "cuisine": "Japanese / Izakaya Coastal",
+        "protein_category": "Australian Tiger Prawns",
+        "special": "Wild Tiger Prawns & Ginger-Lime Crema",
+        "prep": "3-Min High-Heat Skillet",
+        "clinical": "Anthocyanin Slaw + Astaxanthin Antioxidants",
+        "flavor_multipliers": [
+            "High-heat tamari, ginger & yuzu/lime glazed tiger prawns",
+            "Ultra-crunchy shredded purple cabbage & crisp cucumber",
+            "Velvety Chobani ginger-lime sesame crema",
+            "Toasted sesame & fresh coriander finish"
+        ],
+        "standard_servings": 4,
+        "standard_ingredients_raw": [
+            ("tiger_prawns_raw", 600),
+            ("wrap_gluten_free", 200),
+            ("purple_cabbage_raw", 240),
+            ("cucumber_raw", 200),
+            ("avocado_fresh", 160),
+            ("chobani_greek_yogurt", 200),
+            ("extra_virgin_olive_oil", 14)
+        ],
+        "deficit_servings": 1,
+        "deficit_portion_tip": "Fill 1 gluten-free wrap with 140g seared prawns, 60g crunchy purple cabbage slaw, cucumber ribbons, 40g avocado, and 2 tbsp ginger-lime Chobani crema.",
+        "deficit_ingredients_raw": [
+            ("tiger_prawns_raw", 140),
+            ("wrap_gluten_free", 50),
+            ("purple_cabbage_raw", 60),
+            ("cucumber_raw", 50),
+            ("avocado_fresh", 40),
+            ("chobani_greek_yogurt", 45),
+            ("extra_virgin_olive_oil", 3.0)
+        ],
+        "ingredient_display": [
+            "600g Australian Tiger Prawns (raw, peeled & deveined)",
+            "200g Simson's / Helga's Gluten-Free Wraps (4 x 50g wraps)",
+            "240g purple cabbage (finely shredded)",
+            "200g Lebanese cucumber (julienned into matchsticks)",
+            "160g fresh Hass avocado (sliced)",
+            "200g Chobani Plain Greek Yogurt (for ginger-lime crema)",
+            "14g Cobram Estate Extra Virgin Olive Oil (1 tbsp)",
+            "2 tbsp gluten-free tamari + 2cm fresh ginger (grated) + 2 cloves garlic (minced) + 2 limes (or yuzu juice) + toasted sesame seeds & fresh coriander"
+        ],
+        "method": [
+            "Whisk 200g Chobani yogurt with half the grated ginger, half the lime juice, and a pinch of sea salt into a bright ginger-lime crema.",
+            "Toss 240g shredded purple cabbage, 200g julienned cucumber, fresh coriander, and remaining lime juice for a crisp slaw.",
+            "Toss 600g tiger prawns with 14g olive oil, gluten-free tamari, remaining grated ginger, and minced garlic; flash-sear in a blazing skillet for 2-3 minutes until pink and glazed.",
+            "Warm the 4 gluten-free wraps and layer with crunchy purple cabbage slaw, sliced avocado, sizzling glazed prawns, ginger-lime crema, and toasted sesame seeds."
+        ]
+    },
+
+    "b_opt4": {
+        "container": "breakfast",
+        "title": "Japanese Savory Tamari-Ginger Soft Scramble with Edamame & Avocado",
+        "cuisine": "Japanese High-Protein",
+        "protein_category": "Eggs & Edamame",
+        "special": "3-Min Savory Umami Breakfast",
+        "prep": "3-Min Skillet Scramble",
+        "clinical": "Choline + Soy Isoflavone & Fiber Balance",
+        "flavor_multipliers": [
+            "Silky low-heat scramble whisked with GF tamari & fresh ginger",
+            "Warm protein-rich shelled edamame beans",
+            "Creamy avocado & cool crisp cucumber contrast",
+            "Toasted sesame & sliced spring onion finish"
+        ],
+        "standard_servings": 1,
+        "standard_ingredients_raw": [
+            ("whole_egg", 100),
+            ("egg_whites", 150),
+            ("edamame_shelled", 80),
+            ("avocado_fresh", 50),
+            ("cucumber_raw", 80),
+            ("extra_virgin_olive_oil", 5)
+        ],
+        "deficit_servings": 1,
+        "deficit_portion_tip": "Scramble 1 whole egg + 150g liquid egg whites with 65g warm edamame, 35g avocado, and crisp cucumber slices.",
+        "deficit_ingredients_raw": [
+            ("whole_egg", 50),
+            ("egg_whites", 150),
+            ("edamame_shelled", 65),
+            ("avocado_fresh", 35),
+            ("cucumber_raw", 80),
+            ("extra_virgin_olive_oil", 3.0)
+        ],
+        "ingredient_display": [
+            "100g Free Range Whole Eggs (2 large eggs)",
+            "150g Puregg Liquid Egg Whites",
+            "80g frozen shelled edamame beans (thawed)",
+            "50g fresh Hass avocado (sliced)",
+            "80g Lebanese cucumber (sliced)",
+            "5g Cobram Estate Extra Virgin Olive Oil (1 tsp)",
+            "1 tsp gluten-free tamari + 1cm fresh ginger (finely grated) + spring onion & toasted sesame seeds"
+        ],
+        "method": [
+            "Whisk 2 whole eggs and 150g egg whites with gluten-free tamari and finely grated fresh ginger.",
+            "Warm 5g olive oil in a non-stick skillet over medium-low heat and toss 80g thawed edamame for 1 minute until warmed through.",
+            "Pour in the egg mixture and fold gently with a spatula for 2 minutes until silky, soft curds form.",
+            "Serve immediately beside sliced cucumber and creamy avocado, finished with spring onion and toasted sesame seeds."
+        ]
     }
 }
 
@@ -1152,7 +1405,7 @@ def verify_all_invariants():
         for err in inv1_errors:
             print("   -", err)
     else:
-        print("  PASS: All 15 recipes maintain exact mathematical ground truth parity (FSANZ sum == per_serving).")
+        print(f"  PASS: All {len(RECIPE_SPECS)} recipes maintain exact mathematical ground truth parity (FSANZ sum == per_serving).")
         passed_count += 1
 
     # ---------------------------------------------------------------------
