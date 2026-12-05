@@ -431,17 +431,17 @@ RECIPE_SPECS = {
     },
     "c1_opt2": {
         "container": "container_1",
-        "title": "Thai Basil, Lime & Ginger Chicken, Edamame & Jasmine Rice Bake",
-        "cuisine": "Thai / RecipeTin Inspired",
+        "title": "Korean Sesame-Garlic Chicken, Bok Choy & Edamame Rice Glass Bake",
+        "cuisine": "Korean / RecipeTin Inspired",
         "protein_category": "Poultry",
         "special": "NEW \u2022 RecipeTin Eats Style",
         "prep": "Direct-in-Glass Oven Bake",
-        "clinical": "Gingerol COX-2 Relief & Plant Soluble Fiber",
+        "clinical": "Gingerol COX-2 Relief & Cruciferous DIM",
         "flavor_multipliers": [
-            "Punchy ginger, garlic, lime & GF fish sauce aromatic broth",
-            "Sweet blistered red capsicum & tender shelled edamame",
-            "Steam-wilted baby spinach folded under lid",
-            "Fresh Thai basil & lime zest finish"
+            "Bold roasted garlic, fresh ginger & GF tamari glaze broth",
+            "Sweet seared cup mushrooms & shelled edamame",
+            "Steam-wilted baby bok choy folded under foil",
+            "Toasted sesame oil & fresh lime squeeze off-heat"
         ],
         "standard_servings": 4,
         "standard_ingredients_raw": [
@@ -458,12 +458,12 @@ RECIPE_SPECS = {
                 240
             ],
             [
-                "capsicum_raw",
-                200
+                "bok_choy_raw",
+                240
             ],
             [
-                "baby_spinach_raw",
-                120
+                "button_mushrooms_raw",
+                160
             ],
             [
                 "bone_broth_chicken",
@@ -475,7 +475,7 @@ RECIPE_SPECS = {
             ]
         ],
         "deficit_servings": 1,
-        "deficit_portion_tip": "Assemble container with 140g raw chicken breast, 25g dry jasmine rice, 70g edamame, diced capsicum, baby spinach, and 125ml Thai ginger-lime broth.",
+        "deficit_portion_tip": "Assemble container with 140g raw chicken breast, 25g dry jasmine rice, 75g edamame, sliced mushrooms, bok choy, and 125ml Korean garlic-tamari broth.",
         "deficit_ingredients_raw": [
             [
                 "chicken_breast_raw",
@@ -487,14 +487,14 @@ RECIPE_SPECS = {
             ],
             [
                 "edamame_shelled",
+                75
+            ],
+            [
+                "bok_choy_raw",
                 70
             ],
             [
-                "capsicum_raw",
-                50
-            ],
-            [
-                "baby_spinach_raw",
+                "button_mushrooms_raw",
                 40
             ],
             [
@@ -503,40 +503,40 @@ RECIPE_SPECS = {
             ],
             [
                 "extra_virgin_olive_oil",
-                2.5
+                3
             ]
         ],
         "ingredient_display": [
             "700g Woolworths/Coles RSPCA Chicken Breast Fillets (4 x 175g portions)",
             "190g SunRice Jasmine Fragrant White Rice (raw, ~1 cup)",
             "240g frozen shelled edamame beans (thawed)",
-            "200g red capsicum (diced)",
-            "120g baby spinach leaves",
+            "240g fresh baby bok choy (halved lengthwise)",
+            "160g white cup mushrooms (sliced)",
             "500ml chicken bone broth",
             "14g Cobram Estate Extra Virgin Olive Oil (1 tbsp)",
-            "3cm fresh ginger (grated) + 4 cloves garlic (minced) + 2 tbsp gluten-free fish sauce + 2 limes (juiced & zested) + 1/2 tsp red chili flakes + fresh Thai basil"
+            "3 tbsp gluten-free tamari + 2 tbsp freshly grated ginger + 4 cloves garlic (minced) + 1 fresh lime (juiced) + 1 tsp toasted sesame seeds"
         ],
         "method": [
-            "Divide 190g raw jasmine rice, 240g thawed edamame, and 200g diced red capsicum evenly into 4 oven-safe glass meal prep containers.",
-            "Bring 500ml chicken bone broth to a boil with 14g olive oil, grated ginger, minced garlic, gluten-free fish sauce, fresh lime juice, and red chili flakes.",
-            "Place 175g chicken breast into each container and pour 125ml boiling Thai broth over the top.",
-            "Cover tightly with foil and bake at 180\u00b0C fan-forced for 32 minutes until chicken reaches 74\u00b0C and rice absorbs the broth.",
-            "Remove foil, layer 120g baby spinach over the hot bake to steam-wilt for 3 minutes, and finish with fresh Thai basil and lime zest."
+            "Line up 4 oven-safe glass meal prep containers. Divide 190g raw jasmine rice, 240g shelled edamame, and 160g sliced mushrooms evenly across the base.",
+            "Whisk 500ml boiling chicken bone broth with 14g extra virgin olive oil, 3 tbsp gluten-free tamari, 2 tbsp grated ginger, and 4 cloves minced garlic.",
+            "Nestle 175g raw chicken breast into each container and pour 125ml hot Korean garlic-tamari broth over each portion.",
+            "Seal tightly with foil and bake at 180\u00b0C fan-forced for 30 minutes. Uncover, tuck 240g halved bok choy beside the chicken, re-cover, and bake 5 minutes more until tender and chicken hits 74\u00b0C.",
+            "Finish off-heat with fresh lime juice and toasted sesame seeds before resting 10 minutes and sealing."
         ]
     },
     "c1_opt3": {
         "container": "container_1",
-        "title": "Indian Turmeric-Cumin Chicken, Lentil & Jasmine Rice Baked Biryani",
-        "cuisine": "Indian / RecipeTin Inspired",
+        "title": "Italian Salsa Verde Chicken, Cannellini & Cherry Tomato Rice Bake",
+        "cuisine": "Italian / RecipeTin Inspired",
         "protein_category": "Poultry",
         "special": "NEW \u2022 RecipeTin Eats Style",
         "prep": "Direct-in-Glass Oven Bake",
-        "clinical": "Curcumin COX-2 + Lentil Soluble Fiber",
+        "clinical": "Enterohepatic Soluble Fiber & Lycopene",
         "flavor_multipliers": [
-            "Nagi-style aromatic spiced baked rice with turmeric, cumin & cinnamon",
-            "Fresh grated ginger & garlic bloomed in golden EVOO",
-            "Hearty brown lentils & sweet burst cherry tomatoes",
-            "Steam-wilted baby spinach, lemon & fresh coriander finish"
+            "Vibrant Nagi-style parsley, mint & lemon salsa verde drizzle",
+            "Burst sweet cherry tomatoes & tender diced zucchini",
+            "Creamy garlic-infused cannellini beans",
+            "Briny halved kalamata olives"
         ],
         "standard_servings": 4,
         "standard_ingredients_raw": [
@@ -549,7 +549,7 @@ RECIPE_SPECS = {
                 190
             ],
             [
-                "brown_lentils_canned_drained",
+                "cannellini_canned_drained",
                 240
             ],
             [
@@ -557,8 +557,12 @@ RECIPE_SPECS = {
                 250
             ],
             [
-                "baby_spinach_raw",
-                120
+                "zucchini_raw",
+                200
+            ],
+            [
+                "kalamata_olives",
+                40
             ],
             [
                 "bone_broth_chicken",
@@ -570,7 +574,7 @@ RECIPE_SPECS = {
             ]
         ],
         "deficit_servings": 1,
-        "deficit_portion_tip": "Assemble container with 140g chicken breast, 25g dry jasmine rice, 60g brown lentils, cherry tomatoes, baby spinach, and 125ml spiced turmeric broth.",
+        "deficit_portion_tip": "Assemble container with 140g raw chicken breast, 25g dry jasmine rice, 70g cannellini beans, cherry tomatoes, zucchini, and 125ml garlic herb broth.",
         "deficit_ingredients_raw": [
             [
                 "chicken_breast_raw",
@@ -581,16 +585,20 @@ RECIPE_SPECS = {
                 25
             ],
             [
-                "brown_lentils_canned_drained",
-                60
+                "cannellini_canned_drained",
+                70
             ],
             [
                 "cherry_tomatoes",
+                70
+            ],
+            [
+                "zucchini_raw",
                 60
             ],
             [
-                "baby_spinach_raw",
-                40
+                "kalamata_olives",
+                10
             ],
             [
                 "bone_broth_chicken",
@@ -598,39 +606,40 @@ RECIPE_SPECS = {
             ],
             [
                 "extra_virgin_olive_oil",
-                2.5
+                3
             ]
         ],
         "ingredient_display": [
             "700g Woolworths/Coles RSPCA Chicken Breast Fillets (4 x 175g portions)",
             "190g SunRice Jasmine Fragrant White Rice (raw, ~1 cup)",
-            "240g canned brown lentils (1 tin, rinsed & drained)",
-            "250g cherry tomatoes (halved)",
-            "120g baby spinach leaves",
+            "240g canned cannellini beans (rinsed & drained, 1 tin)",
+            "250g fresh cherry tomatoes (halved)",
+            "200g fresh green zucchini (diced)",
+            "40g pitted kalamata olives (halved)",
             "500ml chicken bone broth",
             "14g Cobram Estate Extra Virgin Olive Oil (1 tbsp)",
-            "2cm fresh ginger (grated) + 4 cloves garlic (minced) + 1.5 tsp ground turmeric + 1.5 tsp cumin + 1/2 tsp cinnamon + 1 lemon (juiced) + fresh coriander"
+            "4 cloves garlic (minced) + 1 fresh lemon (juiced & zested) + 1/2 cup fresh flat-leaf parsley + 1/4 cup fresh mint (finely chopped) + sea salt"
         ],
         "method": [
-            "Divide 190g raw jasmine rice, 240g drained brown lentils, and 250g halved cherry tomatoes evenly across 4 oven-safe glass containers.",
-            "Bloom grated ginger, minced garlic, ground turmeric, cumin, and cinnamon in 14g olive oil for 30 seconds, then pour in 500ml chicken bone broth and bring to a boil with lemon juice.",
-            "Place 175g raw chicken breast into each container and pour 125ml boiling spiced broth over the top.",
-            "Cover tightly with foil and bake at 180\u00b0C fan-forced for 32 minutes until chicken reaches 74\u00b0C and rice absorbs the broth.",
-            "Uncover, tuck 120g baby spinach over the hot bake to steam-wilt for 3 minutes, and finish with fresh coriander."
+            "Line up 4 oven-safe glass meal prep containers. Evenly divide 190g raw jasmine rice, 240g drained cannellini beans, 250g halved cherry tomatoes, and 200g diced zucchini across the containers.",
+            "Bring 500ml chicken bone broth to a boil with half the 4 cloves minced garlic and sea salt. Place 175g raw chicken breast in each container and pour 125ml hot broth over each.",
+            "Seal tightly with foil and bake at 180\u00b0C fan-forced for 35 minutes until rice is fluffy and chicken reaches 74\u00b0C.",
+            "While baking, stir together 14g extra virgin olive oil, fresh lemon juice and zest, remaining garlic, chopped parsley, and fresh mint to make a punchy Italian salsa verde.",
+            "Uncover containers, scatter 40g halved kalamata olives, spoon salsa verde over the chicken, rest 10 minutes, and seal."
         ]
     },
     "c1_opt4": {
         "container": "container_1",
-        "title": "Spanish Smoked-Paprika Chicken, Chickpea & Capsicum Baked Rice",
-        "cuisine": "Spanish / RecipeTin Inspired",
+        "title": "Lebanese Baharat-Spiced Chicken, Chickpea & Capsicum Rice Glass Bake",
+        "cuisine": "Lebanese / RecipeTin Inspired",
         "protein_category": "Poultry",
         "special": "NEW \u2022 RecipeTin Eats Style",
         "prep": "Direct-in-Glass Oven Bake",
-        "clinical": "Lycopene + Chickpea Estrogen Binding",
+        "clinical": "Warm Anti-Inflammatory Spices & Estrogen Fiber",
         "flavor_multipliers": [
-            "Bloomed smoked paprika, garlic & golden turmeric broth",
-            "Sweet roasted red capsicum & burst cherry tomatoes",
-            "Fluffy paella-style jasmine rice with zero stovetop cleanup",
+            "Toasted baharat spice bloom (cumin, cinnamon, paprika)",
+            "Sweet roasted red capsicum strips",
+            "Steam-wilted baby spinach folded post-bake",
             "Bright fresh lemon & flat-leaf parsley finish"
         ],
         "standard_servings": 4,
@@ -652,8 +661,8 @@ RECIPE_SPECS = {
                 200
             ],
             [
-                "cherry_tomatoes",
-                250
+                "baby_spinach_raw",
+                120
             ],
             [
                 "bone_broth_chicken",
@@ -665,7 +674,7 @@ RECIPE_SPECS = {
             ]
         ],
         "deficit_servings": 1,
-        "deficit_portion_tip": "Assemble container with 140g chicken breast, 25g dry jasmine rice, 60g chickpeas, diced capsicum, cherry tomatoes, and 125ml smoky paprika broth.",
+        "deficit_portion_tip": "Assemble container with 140g raw chicken breast, 25g dry jasmine rice, 70g chickpeas, diced capsicum, baby spinach, and 125ml baharat-spiced broth.",
         "deficit_ingredients_raw": [
             [
                 "chicken_breast_raw",
@@ -677,15 +686,15 @@ RECIPE_SPECS = {
             ],
             [
                 "chickpeas_canned_drained",
-                60
+                70
             ],
             [
                 "capsicum_raw",
-                50
+                60
             ],
             [
-                "cherry_tomatoes",
-                60
+                "baby_spinach_raw",
+                40
             ],
             [
                 "bone_broth_chicken",
@@ -693,25 +702,25 @@ RECIPE_SPECS = {
             ],
             [
                 "extra_virgin_olive_oil",
-                2.5
+                3
             ]
         ],
         "ingredient_display": [
             "700g Woolworths/Coles RSPCA Chicken Breast Fillets (4 x 175g portions)",
             "190g SunRice Jasmine Fragrant White Rice (raw, ~1 cup)",
-            "240g canned chickpeas (1 tin, rinsed & drained)",
-            "200g red capsicum (diced)",
-            "250g cherry tomatoes (halved)",
+            "240g canned chickpeas (rinsed & drained, 1 tin)",
+            "200g fresh red capsicum (diced)",
+            "120g fresh baby spinach leaves",
             "500ml chicken bone broth",
             "14g Cobram Estate Extra Virgin Olive Oil (1 tbsp)",
-            "2 tsp smoked paprika + 1/2 tsp ground turmeric + 4 cloves garlic (minced) + 1 lemon (juiced & zested) + fresh parsley & sea salt"
+            "2 tsp ground cumin + 1 tsp sweet paprika + 1/2 tsp ground cinnamon + 4 cloves garlic (minced) + 1 fresh lemon (juiced) + 1/3 cup fresh parsley"
         ],
         "method": [
-            "Divide 190g raw jasmine rice, 240g drained chickpeas, 200g diced capsicum, and 250g halved cherry tomatoes across 4 oven-safe glass containers.",
-            "Bloom smoked paprika, ground turmeric, and minced garlic in 14g olive oil for 30 seconds, then pour in 500ml chicken bone broth and bring to a boil with lemon juice.",
-            "Place 175g chicken breast in each container and pour 125ml boiling spiced broth over the top.",
-            "Cover tightly with foil and bake at 180\u00b0C fan-forced for 32 minutes until chicken is cooked through and rice is tender.",
-            "Uncover, finish with lemon zest and chopped fresh parsley, cool briefly, and seal."
+            "Line up 4 oven-safe glass meal prep containers. Divide 190g raw jasmine rice, 240g drained chickpeas, and 200g diced red capsicum evenly across the base.",
+            "Warm 14g extra virgin olive oil in a small saucepan and bloom 2 tsp cumin, 1 tsp paprika, 1/2 tsp cinnamon, and 4 cloves minced garlic for 30 seconds until fragrant.",
+            "Whisk in 500ml chicken bone broth and bring to a boil. Nestle 175g raw chicken breast into each container and pour 125ml hot spiced broth over each.",
+            "Seal tightly with foil and bake at 180\u00b0C fan-forced for 35 minutes until rice absorbs the broth and chicken reaches 74\u00b0C.",
+            "Uncover, fold 120g baby spinach into the hot rice to wilt, and finish with fresh lemon juice and chopped parsley before sealing."
         ]
     },
     "c2_opt1": {
@@ -813,17 +822,17 @@ RECIPE_SPECS = {
     },
     "c2_opt2": {
         "container": "container_2",
-        "title": "Vietnamese Bo Kho Lemongrass Spiced Beef & Cannellini Braise",
-        "cuisine": "Vietnamese / RecipeTin Inspired",
+        "title": "Thai Massaman-Spiced Grass-Fed Beef, Sweet Potato & Chickpea Braise",
+        "cuisine": "Thai / RecipeTin Inspired",
         "protein_category": "Grass-Fed Beef",
         "special": "NEW \u2022 RecipeTin Eats Style",
-        "prep": "One-Pot Dutch Oven Braise",
-        "clinical": "Ginger-Lemongrass COX-2 + Soluble Fiber",
+        "prep": "One-Pot Batch Braise (6 Servings)",
+        "clinical": "Beta-Carotene & Soluble Fiber Estrogen Clearance",
         "flavor_multipliers": [
-            "Deeply seared grass-fed beef chuck with warm cinnamon & star anise",
-            "Fragrant bruised lemongrass, fresh ginger & garlic base",
-            "Silky tomato-broth reduction with creamy cannellini beans",
-            "Fresh lime & coriander garnish"
+            "Fragrant Thai massaman spice bloom (cumin, coriander, cinnamon)",
+            "Tender slow-braised grass-fed chuck & silky sweet potato",
+            "Crisp baby bok choy wilted in the last 3 minutes",
+            "Fresh lime juice & coriander leaf brightness"
         ],
         "standard_servings": 6,
         "standard_ingredients_raw": [
@@ -832,187 +841,170 @@ RECIPE_SPECS = {
                 1000
             ],
             [
-                "cannellini_canned_drained",
+                "chickpeas_canned_drained",
                 480
             ],
             [
                 "sweet_potato_raw",
-                300
-            ],
-            [
-                "zucchini_raw",
-                300
-            ],
-            [
-                "tomatoes_crushed_canned",
                 400
             ],
             [
+                "bok_choy_raw",
+                300
+            ],
+            [
                 "bone_broth_chicken",
-                500
+                600
             ],
             [
                 "extra_virgin_olive_oil",
-                14
+                21
             ]
         ],
         "deficit_servings": 1,
-        "deficit_portion_tip": "Ladle a 270g bowl with 135g tender Bo Kho beef, 80g cannellini beans, sweet potato cubes, and zucchini in fragrant lemongrass broth.",
+        "deficit_portion_tip": "Ladle 140g braised beef chuck with 85g chickpeas, 60g sweet potato, wilted bok choy, and rich massaman broth.",
         "deficit_ingredients_raw": [
             [
                 "beef_chuck_raw",
-                135
+                140
             ],
             [
-                "cannellini_canned_drained",
-                80
+                "chickpeas_canned_drained",
+                85
             ],
             [
                 "sweet_potato_raw",
-                50
+                60
             ],
             [
-                "zucchini_raw",
-                50
-            ],
-            [
-                "tomatoes_crushed_canned",
-                65
+                "bok_choy_raw",
+                60
             ],
             [
                 "bone_broth_chicken",
-                80
+                100
             ],
             [
                 "extra_virgin_olive_oil",
-                2.0
+                3
             ]
         ],
         "ingredient_display": [
-            "1000g Grass-Fed Beef Chuck / Diced Steak (2 x 500g packs, cut into 2.5cm cubes)",
-            "480g canned cannellini beans (2 x 400g tins, rinsed & drained)",
-            "300g gold sweet potato (peeled & cubed)",
-            "300g green zucchini (thick half-moons)",
-            "400g canned crushed Italian tomatoes (1 tin)",
-            "500ml chicken bone broth",
-            "14g Cobram Estate Extra Virgin Olive Oil (1 tbsp)",
-            "2 stalks lemongrass (bruised) + 3cm fresh ginger (grated) + 5 cloves garlic (minced) + 1 brown onion (diced) + 1/2 tsp ground cinnamon + 2 tbsp gluten-free fish sauce + 1 lime & fresh coriander"
+            "1000g Grass-Fed Beef Chuck / Diced Steak (2 x 500g packs, cubed)",
+            "480g canned chickpeas (rinsed & drained, 2 tins)",
+            "400g gold sweet potato (peeled & cut into 2cm chunks)",
+            "300g fresh baby bok choy (halved)",
+            "600ml chicken bone broth",
+            "21g Cobram Estate Extra Virgin Olive Oil (1.5 tbsp)",
+            "1 brown onion (diced) + 4 cloves garlic (minced) + 2 tbsp grated ginger + 2 tsp ground cumin + 1 tsp ground cinnamon + 1 fresh lime (juiced) + 1/2 cup fresh coriander"
         ],
         "method": [
-            "Sear 1000g beef chuck cubes in 14g olive oil in a Dutch oven over high heat for 5 minutes until browned. Remove to a plate.",
-            "Saut\u00e9 diced onion, minced garlic, grated ginger, bruised lemongrass, and ground cinnamon for 3 minutes until fragrant.",
-            "Pour in 400g crushed tomatoes, 500ml chicken bone broth, and gluten-free fish sauce, returning the beef. Cover and simmer low for 55 minutes.",
-            "Add 300g cubed sweet potato and 480g drained cannellini beans; simmer 15 minutes until tender, then stir in 300g zucchini for 6 minutes.",
-            "Discard lemongrass stalks and finish with fresh lime juice and chopped coriander."
+            "Heat 21g extra virgin olive oil in a heavy Dutch oven over medium-high heat. Sear 1000g cubed grass-fed beef chuck in batches until deeply browned, then set aside.",
+            "Saut\u00e9 1 diced brown onion for 4 minutes, then add 4 cloves minced garlic, 2 tbsp grated ginger, 2 tsp cumin, and 1 tsp cinnamon and cook 1 minute until aromatic.",
+            "Return beef to the pot with 600ml chicken bone broth. Cover and simmer gently for 75 minutes until beef is fork-tender.",
+            "Stir in 400g diced sweet potato and 480g drained chickpeas; simmer uncovered 20 minutes until sweet potato is tender and sauce thickens.",
+            "Fold in 300g halved bok choy for 3 minutes until bright green, then remove from heat and finish with fresh lime juice and chopped coriander."
         ]
     },
     "c2_opt3": {
         "container": "container_2",
-        "title": "Tuscan Herb, Garlic & Tomato Braised Turkey with Cannellini & Zucchini",
-        "cuisine": "Italian / RecipeTin Inspired",
+        "title": "Spanish Rioja-Style Paprika Turkey, Butter Bean & Capsicum Skillet Braise",
+        "cuisine": "Spanish / RecipeTin Inspired",
         "protein_category": "Turkey / Game",
         "special": "NEW \u2022 RecipeTin Eats Style",
-        "prep": "One-Pot Dutch Oven Braise",
-        "clinical": "Lycopene + Cannellini Soluble Fiber",
+        "prep": "One-Pot Batch Braise (6 Servings)",
+        "clinical": "Lean Poultry Protein & High-Folate Greens",
         "flavor_multipliers": [
-            "Rich Nagi-style slow-simmered Italian tomato & herb ragu",
-            "Savory browned turkey mince & earthy cup mushrooms",
-            "Creamy cannellini beans & tender green zucchini",
-            "Bright lemon zest & fresh flat-leaf parsley finish"
+            "Smoky Spanish paprika & fresh thyme oil bloom",
+            "Rich crushed Italian tomato & sweet red capsicum soffritto",
+            "Velvety white butter beans absorbing pan fond",
+            "Fresh lemon zest & parsley finish"
         ],
         "standard_servings": 6,
         "standard_ingredients_raw": [
             [
                 "turkey_mince_raw",
-                800
+                1200
             ],
             [
-                "cannellini_canned_drained",
+                "butter_beans_canned_drained",
                 480
-            ],
-            [
-                "zucchini_raw",
-                300
-            ],
-            [
-                "button_mushrooms_raw",
-                300
             ],
             [
                 "tomatoes_crushed_canned",
                 400
             ],
             [
-                "bone_broth_chicken",
-                500
+                "capsicum_raw",
+                300
+            ],
+            [
+                "baby_spinach_raw",
+                180
             ],
             [
                 "extra_virgin_olive_oil",
-                14
+                21
             ]
         ],
         "deficit_servings": 1,
-        "deficit_portion_tip": "Ladle a 265g bowl with 120g Tuscan turkey ragu, 80g cannellini beans, mushrooms, and zucchini.",
+        "deficit_portion_tip": "Portion 140g braised turkey mince with 85g butter beans, smoky tomato-capsicum sauce, and wilted baby spinach.",
         "deficit_ingredients_raw": [
             [
                 "turkey_mince_raw",
-                120
+                140
             ],
             [
-                "cannellini_canned_drained",
-                80
-            ],
-            [
-                "zucchini_raw",
-                50
-            ],
-            [
-                "button_mushrooms_raw",
-                50
+                "butter_beans_canned_drained",
+                85
             ],
             [
                 "tomatoes_crushed_canned",
-                65
+                70
             ],
             [
-                "bone_broth_chicken",
-                80
+                "capsicum_raw",
+                55
+            ],
+            [
+                "baby_spinach_raw",
+                40
             ],
             [
                 "extra_virgin_olive_oil",
-                2.0
+                3
             ]
         ],
         "ingredient_display": [
-            "800g Ingham's Turkey Breast Mince (2 x 400g trays)",
-            "480g canned cannellini beans (2 x 400g tins, rinsed & drained)",
-            "300g green zucchini (sliced into half-moons)",
-            "300g white button / cup mushrooms (quartered)",
+            "1200g Ingham's / Woolworths Lean Turkey Breast Mince (3 x 400g trays)",
+            "480g canned butter beans (rinsed & drained, 2 tins)",
             "400g canned crushed Italian tomatoes (1 tin)",
-            "500ml chicken bone broth",
-            "14g Cobram Estate Extra Virgin Olive Oil (1 tbsp)",
-            "1 brown onion (diced) + 5 cloves garlic (minced) + 1 tbsp dried oregano + 1 tsp dried thyme + 1 lemon (zested) + fresh flat-leaf parsley"
+            "300g fresh red capsicum (sliced into strips)",
+            "180g fresh baby spinach leaves",
+            "21g Cobram Estate Extra Virgin Olive Oil (1.5 tbsp)",
+            "1 brown onion (diced) + 4 cloves garlic (minced) + 2 tbsp smoked paprika + 1 tbsp fresh thyme + 1 fresh lemon (zested & juiced) + 1/3 cup fresh parsley"
         ],
         "method": [
-            "Brown 800g turkey mince in 14g olive oil in a Dutch oven for 5 minutes until golden. Transfer to a plate.",
-            "Saut\u00e9 diced onion, 300g quartered mushrooms, minced garlic, dried oregano, and thyme for 5 minutes.",
-            "Pour in 400g crushed tomatoes, 500ml chicken bone broth, 480g drained cannellini beans, and browned turkey. Cover and simmer 20 minutes.",
-            "Stir in 300g sliced zucchini and simmer uncovered 8 minutes until tender. Finish off-heat with lemon zest and chopped parsley."
+            "Heat 21g extra virgin olive oil in a wide braising pan over medium-high heat. Brown 1200g turkey mince in two batches until caramelized on the edges, breaking it up with a wooden spoon.",
+            "Add 1 diced brown onion and 300g sliced red capsicum; saut\u00e9 5 minutes until softened.",
+            "Stir in 4 cloves minced garlic, 2 tbsp smoked paprika, and 1 tbsp fresh thyme for 45 seconds until fragrant.",
+            "Pour in 400g crushed Italian tomatoes and 480g drained butter beans. Simmer uncovered for 15 minutes until rich and glossy.",
+            "Fold in 180g baby spinach until just wilted, then finish off-heat with fresh lemon zest, lemon juice, and chopped parsley."
         ]
     },
     "c2_opt4": {
         "container": "container_2",
-        "title": "Mexican Smoky Chipotle-Cumin Braised Beef, Black Bean & Sweet Potato Pot",
-        "cuisine": "Mexican / RecipeTin Inspired",
+        "title": "Indian Rogan Josh Spiced Grass-Fed Beef, Lentil & Spinach Braise",
+        "cuisine": "Indian / RecipeTin Inspired",
         "protein_category": "Grass-Fed Beef",
         "special": "NEW \u2022 RecipeTin Eats Style",
-        "prep": "One-Pot Dutch Oven Braise",
-        "clinical": "Black Bean Anthocyanins & Soluble Fiber",
+        "prep": "One-Pot Batch Braise (6 Servings)",
+        "clinical": "Curcuminoid COX-2 Inhibition & Iron-Rich Lentils",
         "flavor_multipliers": [
-            "Inspired by Nagi's Mexican Shredded Beef (deep smoky paprika & cumin)",
-            "Meltingly tender seared grass-fed beef chuck",
-            "Hearty black beans, sweet potato & blistered red capsicum",
-            "Fresh lime & coriander finish"
+            "Nagi-style aromatic cumin, turmeric, ginger & cinnamon bloom",
+            "Slow-braised grass-fed beef in spiced tomato reduction",
+            "Earthy brown lentils & tender diced zucchini",
+            "Fresh coriander & lemon squeeze off-heat"
         ],
         "standard_servings": 6,
         "standard_ingredients_raw": [
@@ -1021,77 +1013,69 @@ RECIPE_SPECS = {
                 1000
             ],
             [
-                "black_beans_canned_drained",
+                "brown_lentils_canned_drained",
                 480
-            ],
-            [
-                "sweet_potato_raw",
-                300
-            ],
-            [
-                "capsicum_raw",
-                250
             ],
             [
                 "tomatoes_crushed_canned",
                 400
             ],
             [
-                "bone_broth_chicken",
-                500
+                "zucchini_raw",
+                300
+            ],
+            [
+                "baby_spinach_raw",
+                200
             ],
             [
                 "extra_virgin_olive_oil",
-                14
+                21
             ]
         ],
         "deficit_servings": 1,
-        "deficit_portion_tip": "Ladle a 270g bowl with 135g smoky braised beef, 80g black beans, sweet potato, and red capsicum.",
+        "deficit_portion_tip": "Ladle 140g spiced Rogan Josh beef with 85g brown lentils, zucchini, baby spinach, and rich tomato gravy.",
         "deficit_ingredients_raw": [
             [
                 "beef_chuck_raw",
-                135
+                140
             ],
             [
-                "black_beans_canned_drained",
-                80
-            ],
-            [
-                "sweet_potato_raw",
-                50
-            ],
-            [
-                "capsicum_raw",
-                45
+                "brown_lentils_canned_drained",
+                85
             ],
             [
                 "tomatoes_crushed_canned",
-                65
+                70
             ],
             [
-                "bone_broth_chicken",
-                80
+                "zucchini_raw",
+                55
+            ],
+            [
+                "baby_spinach_raw",
+                40
             ],
             [
                 "extra_virgin_olive_oil",
-                2.0
+                3
             ]
         ],
         "ingredient_display": [
-            "1000g Grass-Fed Beef Chuck / Diced Steak (2 x 500g packs, 2.5cm cubes)",
-            "480g canned black beans (2 x 400g tins, rinsed & drained)",
-            "300g gold sweet potato (peeled & cubed)",
-            "250g red capsicum (diced)",
+            "1000g Grass-Fed Beef Chuck / Diced Steak (2 x 500g packs, cubed)",
+            "480g canned brown lentils (rinsed & drained, 2 tins)",
             "400g canned crushed Italian tomatoes (1 tin)",
-            "500ml chicken bone broth",
-            "14g Cobram Estate Extra Virgin Olive Oil (1 tbsp)",
-            "1 brown onion (diced) + 5 cloves garlic (minced) + 2 tsp smoked paprika + 2 tsp cumin + 1 tsp dried oregano + 2 limes (juiced) + fresh coriander"
+            "300g fresh green zucchini (diced)",
+            "200g fresh baby spinach leaves",
+            "21g Cobram Estate Extra Virgin Olive Oil (1.5 tbsp)",
+            "1 brown onion (diced) + 4 cloves garlic (minced) + 2 tbsp grated ginger + 2 tsp ground cumin + 1.5 tsp turmeric + 1/2 tsp ground cinnamon + 1 fresh lemon (juiced) + 1/2 cup fresh coriander"
         ],
         "method": [
-            "Sear 1000g beef chuck cubes in 14g olive oil in a Dutch oven over high heat for 5 minutes until browned. Set aside.",
-            "Saut\u00e9 diced onion, 250g diced capsicum, minced garlic, smoked paprika, cumin, and oregano for 4 minutes.",
-            "Add 400g crushed tomatoes, 500ml chicken bone broth, and seared beef. Cover and simmer low for 55 minutes until tender.",
-            "Stir in 300g cubed sweet potato and 480g drained black beans; simmer 15 minutes until sweet potato is tender. Finish with fresh lime juice and chopped coriander."
+            "Heat 21g extra virgin olive oil in a Dutch oven over medium-high heat. Sear 1000g cubed beef chuck in batches until deeply browned, then transfer to a plate.",
+            "Cook 1 diced brown onion for 5 minutes until golden. Add 4 cloves minced garlic, 2 tbsp grated ginger, 2 tsp cumin, 1.5 tsp turmeric, and 1/2 tsp cinnamon; stir 1 minute until fragrant.",
+            "Return beef to the pot with 400g crushed tomatoes and 1 cup water. Cover and simmer gently for 75 minutes until beef is melt-in-the-mouth tender.",
+            "Stir in 480g drained brown lentils and 300g diced zucchini; simmer uncovered 15 minutes until zucchini is tender and sauce thickens.",
+            "Fold in 200g baby spinach to wilt, then finish off-heat with fresh lemon juice and chopped coriander."
         ]
     },
     "c3_opt1": {
@@ -1173,17 +1157,17 @@ RECIPE_SPECS = {
     },
     "c3_opt2": {
         "container": "container_3",
-        "title": "Vietnamese Lime-Ginger Glazed Salmon with Edamame Lentils & Bok Choy",
-        "cuisine": "Vietnamese / RecipeTin Inspired",
+        "title": "Japanese Teriyaki-Tamari Glazed Salmon with Edamame & Charred Bok Choy",
+        "cuisine": "Japanese / RecipeTin Inspired",
         "protein_category": "Tasmanian Salmon",
-        "special": "NEW \u2022 Coles Salmon Special Synced",
-        "prep": "10-Min Glazed Skillet Sear",
-        "clinical": "High-Dose EPA/DHA + Bok Choy DIM",
+        "special": "NEW \u2022 RecipeTin Eats Style",
+        "prep": "15-Min Pan-Sear (4 Servings)",
+        "clinical": "High-Dose Marine EPA/DHA & Cruciferous DIM",
         "flavor_multipliers": [
-            "Inspired by Nagi's Caramel Salmon (clean lime-ginger-tamari glaze)",
-            "Crispy skin-on Tasmanian salmon fillets",
-            "Warm edamame & brown lentil fiber base",
-            "Flash-seared garlicky bok choy & fresh coriander"
+            "Nagi-style glossy GF tamari, ginger & garlic pan glaze",
+            "Crispy-skinned Tasmanian salmon fillets",
+            "Protein-rich shelled edamame & warm brown lentils",
+            "Blistered baby bok choy with fresh lime"
         ],
         "standard_servings": 4,
         "standard_ingredients_raw": [
@@ -1201,7 +1185,7 @@ RECIPE_SPECS = {
             ],
             [
                 "bok_choy_raw",
-                400
+                300
             ],
             [
                 "extra_virgin_olive_oil",
@@ -1209,58 +1193,58 @@ RECIPE_SPECS = {
             ]
         ],
         "deficit_servings": 1,
-        "deficit_portion_tip": "Serve 120g glazed salmon fillet over 60g edamame, 60g lentils, and 100g flash-seared bok choy.",
+        "deficit_portion_tip": "Plate 125g glazed salmon fillet over 65g edamame, 65g brown lentils, and charred baby bok choy.",
         "deficit_ingredients_raw": [
             [
                 "atlantic_salmon_raw",
-                120
+                125
             ],
             [
                 "edamame_shelled",
-                60
+                65
             ],
             [
                 "brown_lentils_canned_drained",
-                60
+                65
             ],
             [
                 "bok_choy_raw",
-                100
+                80
             ],
             [
                 "extra_virgin_olive_oil",
-                2.5
+                3
             ]
         ],
         "ingredient_display": [
-            "600g Tasmanian Atlantic Salmon Fillets, skin-on (4 x 150g fillets)",
+            "600g Tasmanian Atlantic Salmon Fillets (4 x 150g skin-on fillets)",
             "240g frozen shelled edamame beans (thawed)",
-            "240g canned brown lentils (1 tin, rinsed & drained)",
-            "400g baby bok choy (halved)",
+            "240g canned brown lentils (rinsed & drained, 1 tin)",
+            "300g fresh baby bok choy (halved lengthwise)",
             "14g Cobram Estate Extra Virgin Olive Oil (1 tbsp)",
-            "2 tbsp gluten-free tamari + 1 tbsp gluten-free fish sauce + 2 limes (juiced) + 3cm fresh ginger (grated) + 3 cloves garlic (minced) + fresh coriander"
+            "3 tbsp gluten-free tamari + 1.5 tbsp grated ginger + 3 cloves garlic (minced) + 1 fresh lime (juiced)"
         ],
         "method": [
-            "Whisk gluten-free tamari, gluten-free fish sauce, fresh lime juice, grated ginger, and half the minced garlic into a punchy glaze.",
-            "Warm 240g drained brown lentils and 240g thawed edamame in a small pot with a splash of water and pinch of sea salt.",
-            "Flash-fry 400g halved bok choy with half the olive oil and remaining garlic for 3 minutes until charred and vibrant.",
-            "Pan-sear salmon fillets skin-down in remaining olive oil for 4 minutes until crisp, flip for 2 minutes, and spoon the lime-ginger glaze over to bubble.",
-            "Plate salmon over edamame lentils and bok choy, topped with fresh coriander."
+            "Pat 600g salmon fillets completely dry. Heat half of the 14g extra virgin olive oil in a non-stick skillet over medium-high heat and sear salmon skin-side down for 4 minutes until crisp.",
+            "Flip salmon and brush with a quick whisk of 3 tbsp gluten-free tamari, 1.5 tbsp grated ginger, and 3 cloves minced garlic. Cook 2 minutes until glazed and just opaque, then transfer to plates.",
+            "In the same skillet, sear 300g halved bok choy in the remaining olive oil for 2 minutes until lightly charred at the edges.",
+            "Toss 240g shelled edamame and 240g drained brown lentils through the warm tamari-ginger pan juices for 1 minute to heat through.",
+            "Plate salmon over the edamame-lentil base alongside charred bok choy and finish with fresh lime juice."
         ]
     },
     "c3_opt3": {
         "container": "container_3",
-        "title": "Nagi-Style Crispy Garlic-Lemon Barramundi with Chickpeas & Broccoli",
-        "cuisine": "Modern Coastal / RecipeTin Inspired",
+        "title": "Greek Ladolemono Pan-Seared Barramundi with Cannellini & Charred Broccolini",
+        "cuisine": "Greek / RecipeTin Inspired",
         "protein_category": "Australian Barramundi",
         "special": "NEW \u2022 RecipeTin Eats Style",
-        "prep": "12-Min Crisp Skillet Sear",
-        "clinical": "Marine Omega-3 + Broccoli Sulforaphane",
+        "prep": "15-Min Pan-Sear (4 Servings)",
+        "clinical": "EVOO Oleocanthal & Sulforaphane Liver Detox",
         "flavor_multipliers": [
-            "Ultra-crispy skin-on barramundi with warm garlic-lemon EVOO",
-            "Roasted blistered cherry tomatoes & charred broccoli",
-            "Herb-tossed warm chickpeas soaking up lemon pan juices",
-            "Fresh flat-leaf parsley & oregano finish"
+            "Classic whisked Greek ladolemono (lemon, oregano, EVOO)",
+            "Blistered sweet cherry tomatoes & kalamata olives",
+            "Warm garlic-infused cannellini beans",
+            "High-heat charred broccolini florets"
         ],
         "standard_servings": 4,
         "standard_ingredients_raw": [
@@ -1269,96 +1253,106 @@ RECIPE_SPECS = {
                 600
             ],
             [
-                "chickpeas_canned_drained",
+                "cannellini_canned_drained",
                 480
             ],
             [
                 "broccoli_raw",
-                400
+                300
             ],
             [
                 "cherry_tomatoes",
-                250
+                200
+            ],
+            [
+                "kalamata_olives",
+                40
             ],
             [
                 "extra_virgin_olive_oil",
-                28
+                20
             ]
         ],
         "deficit_servings": 1,
-        "deficit_portion_tip": "Serve 130g crispy barramundi over 100g warm lemon chickpeas, 100g charred broccoli, and blistered cherry tomatoes.",
+        "deficit_portion_tip": "Plate 125g crispy barramundi with 100g garlic cannellini beans, charred broccolini, cherry tomatoes, and light ladolemono.",
         "deficit_ingredients_raw": [
             [
                 "barramundi_raw",
-                130
+                125
             ],
             [
-                "chickpeas_canned_drained",
+                "cannellini_canned_drained",
                 100
             ],
             [
                 "broccoli_raw",
-                100
+                85
             ],
             [
                 "cherry_tomatoes",
-                60
+                50
+            ],
+            [
+                "kalamata_olives",
+                10
             ],
             [
                 "extra_virgin_olive_oil",
-                5.0
+                4
             ]
         ],
         "ingredient_display": [
-            "600g Australian Barramundi Fillets, skin-on (4 x 150g fillets)",
-            "480g canned chickpeas (2 x 400g tins, rinsed & drained)",
-            "400g fresh broccoli florets",
-            "250g cherry tomatoes",
-            "28g Cobram Estate Extra Virgin Olive Oil (2 tbsp, divided)",
-            "2 lemons (juiced & zested) + 4 cloves garlic (minced) + 1 tsp dried oregano + fresh flat-leaf parsley & sea salt"
+            "600g Australian Barramundi Fillets (4 x 150g skin-on fillets)",
+            "480g canned cannellini beans (rinsed & drained, 2 tins)",
+            "300g fresh broccolini (trimmed)",
+            "200g fresh cherry tomatoes (halved)",
+            "40g pitted kalamata olives (halved)",
+            "20g Cobram Estate Extra Virgin Olive Oil (1.5 tbsp)",
+            "1 fresh lemon (juiced & zested) + 3 cloves garlic (minced) + 1.5 tsp dried oregano + sea salt"
         ],
         "method": [
-            "Toss 400g broccoli florets and 250g cherry tomatoes with half the olive oil, oregano, and sea salt; roast at 210\u00b0C for 12 minutes until charred.",
-            "Warm 480g drained chickpeas in a pan with minced garlic, lemon zest, half the lemon juice, and chopped parsley.",
-            "Score barramundi skin, season well, and pan-sear skin-down in remaining olive oil for 4 minutes until crisp; flip for 2 minutes and finish with remaining lemon juice.",
-            "Serve crispy barramundi over garlicky lemon chickpeas, charred broccoli, and burst cherry tomatoes."
+            "Whisk half of the 20g extra virgin olive oil with fresh lemon juice, lemon zest, and 1.5 tsp dried oregano to make a bright Greek ladolemono dressing.",
+            "Heat remaining olive oil in a large skillet over medium-high heat. Sear 600g barramundi fillets skin-side down for 4 minutes until crisp, flip, and cook 2 minutes more; transfer to warm plates.",
+            "In the same pan, blister 300g trimmed broccolini and 200g halved cherry tomatoes for 3 minutes until lightly charred.",
+            "Add 3 cloves minced garlic, 480g drained cannellini beans, and 40g halved kalamata olives to the skillet; toss 2 minutes until warmed through.",
+            "Serve barramundi over the warm cannellini, tomatoes, and broccolini, spooning the Greek ladolemono generously over the fish."
         ]
     },
     "c3_opt4": {
         "container": "container_3",
-        "title": "Persian Lemon-Tahini & Turmeric Crispy Salmon with Chickpeas & Broccoli",
-        "cuisine": "Persian / Middle Eastern",
-        "protein_category": "Tasmanian Salmon",
-        "special": "NEW \u2022 Coles Salmon Special Synced",
-        "prep": "12-Min Crisp Skillet Sear",
-        "clinical": "Marine EPA/DHA + Sesamin Lignans + DIM",
+        "title": "Mexican Chili-Lime Seared Barramundi with Black Beans, Sweet Corn & Avocado",
+        "cuisine": "Mexican / RecipeTin Inspired",
+        "protein_category": "Australian Barramundi",
+        "special": "NEW \u2022 RecipeTin Eats Style",
+        "prep": "15-Min Pan-Sear (4 Servings)",
+        "clinical": "High Soluble Fiber & Anti-Inflammatory MUFA",
         "flavor_multipliers": [
-            "Golden turmeric & sea-salt crusted crispy Tasmanian salmon",
-            "Silky warm lemon-garlic unhulled tahini drizzle",
-            "Charred broccoli & warm spiced chickpeas",
-            "Cool crisp cucumber & fresh mint finish"
+            "Smoky cumin, paprika & mild chili crust on barramundi",
+            "Zesty lime & fresh coriander black bean corn salad",
+            "Charred broccoli florets for sulforaphane",
+            "Creamy diced Hass avocado finish"
         ],
         "standard_servings": 4,
         "standard_ingredients_raw": [
             [
-                "atlantic_salmon_raw",
+                "barramundi_raw",
                 600
             ],
             [
-                "chickpeas_canned_drained",
+                "black_beans_canned_drained",
                 480
             ],
             [
-                "broccoli_raw",
-                400
-            ],
-            [
-                "cucumber_raw",
+                "sweet_corn_canned",
                 200
             ],
             [
-                "tahini_unhulled",
-                28
+                "broccoli_raw",
+                240
+            ],
+            [
+                "avocado_fresh",
+                140
             ],
             [
                 "extra_virgin_olive_oil",
@@ -1366,48 +1360,48 @@ RECIPE_SPECS = {
             ]
         ],
         "deficit_servings": 1,
-        "deficit_portion_tip": "Serve 120g turmeric-crisp salmon over 100g chickpeas, 100g charred broccoli, cucumber, and 1 tsp lemon tahini.",
+        "deficit_portion_tip": "Plate 125g chili-lime barramundi with 100g black beans, 40g sweet corn, charred broccoli, and 30g diced avocado.",
         "deficit_ingredients_raw": [
             [
-                "atlantic_salmon_raw",
-                120
+                "barramundi_raw",
+                125
             ],
             [
-                "chickpeas_canned_drained",
+                "black_beans_canned_drained",
                 100
+            ],
+            [
+                "sweet_corn_canned",
+                40
             ],
             [
                 "broccoli_raw",
-                100
+                70
             ],
             [
-                "cucumber_raw",
-                50
-            ],
-            [
-                "tahini_unhulled",
-                7
+                "avocado_fresh",
+                30
             ],
             [
                 "extra_virgin_olive_oil",
-                2.5
+                3
             ]
         ],
         "ingredient_display": [
-            "600g Tasmanian Atlantic Salmon Fillets, skin-on (4 x 150g fillets)",
-            "480g canned chickpeas (2 x 400g tins, rinsed & drained)",
-            "400g fresh broccoli florets",
-            "200g Lebanese cucumber (diced)",
-            "28g Macro Organic Unhulled Tahini (2 tbsp)",
+            "600g Australian Barramundi Fillets (4 x 150g skin-on fillets)",
+            "480g canned black beans (rinsed & drained, 2 tins)",
+            "200g canned sweet corn kernels (drained)",
+            "240g fresh broccoli florets (cut small)",
+            "140g Hass avocado (1 small, diced)",
             "14g Cobram Estate Extra Virgin Olive Oil (1 tbsp)",
-            "1 tsp ground turmeric + 2 cloves garlic (minced) + 2 lemons (juiced & zested) + fresh mint & sea salt"
+            "1.5 tsp ground cumin + 1 tsp smoked paprika + 1/2 tsp mild chili flakes + 3 cloves garlic (minced) + 2 fresh limes (juiced) + 1/2 cup fresh coriander"
         ],
         "method": [
-            "Toss 400g broccoli florets with half the olive oil and sea salt; roast at 210\u00b0C for 12 minutes until charred.",
-            "Whisk 28g unhulled tahini with half the lemon juice, half the minced garlic, and 2 tbsp warm water into a silky sauce.",
-            "Warm 480g drained chickpeas with remaining garlic, half the turmeric, and lemon zest.",
-            "Dust salmon fillets with remaining turmeric and salt; pan-sear skin-down in remaining olive oil for 4 minutes until crispy, flip for 2 minutes.",
-            "Plate salmon over warm chickpeas, charred broccoli, and diced cucumber, finished with lemon tahini drizzle and fresh mint."
+            "Rub 600g barramundi fillets with 1.5 tsp cumin, 1 tsp smoked paprika, 1/2 tsp chili flakes, and sea salt.",
+            "Heat 14g extra virgin olive oil in a large skillet over medium-high heat. Sear barramundi skin-side down 4 minutes, flip, and cook 2 minutes until flaky; set aside.",
+            "Char 240g broccoli florets in the hot pan for 3 minutes, then toss in 3 cloves minced garlic, 480g drained black beans, and 200g sweet corn for 2 minutes until warmed.",
+            "Remove from heat and stir fresh lime juice and chopped coriander through the black bean and sweet corn mix.",
+            "Serve barramundi over the warm Mexican black bean base topped with 140g diced Hass avocado."
         ]
     },
     "c4_opt1": {
@@ -1507,23 +1501,23 @@ RECIPE_SPECS = {
     },
     "c4_opt2": {
         "container": "container_4",
-        "title": "Vietnamese Lemongrass Grilled Chicken Wraps with Crunchy Slaw",
-        "cuisine": "Vietnamese / RecipeTin Inspired",
-        "protein_category": "Poultry",
+        "title": "Thai Lemongrass-Chili Tiger Prawn Wraps with Crunchy Lime Cabbage Slaw",
+        "cuisine": "Thai / RecipeTin Inspired",
+        "protein_category": "Australian Tiger Prawns",
         "special": "NEW \u2022 RecipeTin Eats Style",
-        "prep": "8-Min High-Heat Grill",
-        "clinical": "Purple Cabbage DIM + Fresh Herb Polyphenols",
+        "prep": "10-Min Skillet Wraps (4 Servings)",
+        "clinical": "Marine Astaxanthin & Anthocyanin Slaw",
         "flavor_multipliers": [
-            "Iconic Nagi-style lemongrass, garlic, ginger & lime marinade",
-            "Caramelized charred chicken strips in 8 minutes",
-            "Crunchy purple cabbage & cucumber nuoc cham slaw",
-            "Creamy avocado, fresh mint & coriander"
+            "High-heat seared prawns with ginger, garlic & mild chili",
+            "Crunchy purple cabbage & cucumber lime-mint slaw",
+            "Creamy sliced Hass avocado",
+            "Fresh coriander & lime zest finish"
         ],
         "standard_servings": 4,
         "standard_ingredients_raw": [
             [
-                "chicken_breast_raw",
-                700
+                "tiger_prawns_raw",
+                750
             ],
             [
                 "wrap_gluten_free",
@@ -1535,11 +1529,11 @@ RECIPE_SPECS = {
             ],
             [
                 "cucumber_raw",
-                200
+                160
             ],
             [
                 "avocado_fresh",
-                160
+                120
             ],
             [
                 "extra_virgin_olive_oil",
@@ -1547,11 +1541,11 @@ RECIPE_SPECS = {
             ]
         ],
         "deficit_servings": 1,
-        "deficit_portion_tip": "Fill 1 gluten-free wrap with 140g lemongrass chicken, 60g purple cabbage slaw, cucumber, and 40g sliced avocado.",
+        "deficit_portion_tip": "Build 1 gluten-free wrap with 150g Thai chili prawns, generous purple cabbage-cucumber slaw, and 25g sliced avocado.",
         "deficit_ingredients_raw": [
             [
-                "chicken_breast_raw",
-                140
+                "tiger_prawns_raw",
+                150
             ],
             [
                 "wrap_gluten_free",
@@ -1559,7 +1553,7 @@ RECIPE_SPECS = {
             ],
             [
                 "purple_cabbage_raw",
-                60
+                75
             ],
             [
                 "cucumber_raw",
@@ -1567,42 +1561,136 @@ RECIPE_SPECS = {
             ],
             [
                 "avocado_fresh",
-                40
+                25
             ],
             [
                 "extra_virgin_olive_oil",
-                3.0
+                3
             ]
         ],
         "ingredient_display": [
-            "700g Woolworths/Coles RSPCA Chicken Breast Fillets (sliced into strips)",
-            "200g Simson's / Helga's Gluten-Free Wraps (4 x 50g wraps)",
-            "240g purple cabbage (finely shredded)",
-            "200g Lebanese cucumber (julienned)",
-            "160g fresh Hass avocado (sliced)",
+            "750g Australian Tiger Prawns (raw peeled & deveined)",
+            "200g Simson's / Helga's Gluten-Free Wraps (4 wraps x 50g)",
+            "240g fresh red / purple cabbage (finely shredded)",
+            "160g Lebanese cucumber (julienned)",
+            "120g Hass avocado (sliced)",
             "14g Cobram Estate Extra Virgin Olive Oil (1 tbsp)",
-            "2 stalks lemongrass (finely grated) + 2cm fresh ginger (grated) + 3 cloves garlic (minced) + 2 tbsp gluten-free fish sauce + 2 limes (juiced) + fresh mint & coriander"
+            "1.5 tbsp grated ginger + 3 cloves garlic (minced) + 1/2 tsp mild chili flakes + 2 fresh limes (juiced) + 1/4 cup fresh mint + 1/4 cup fresh coriander"
         ],
         "method": [
-            "Toss 700g chicken strips with 14g olive oil, grated lemongrass, grated ginger, minced garlic, half the gluten-free fish sauce, and half the lime juice.",
-            "Toss 240g shredded purple cabbage and 200g julienned cucumber with remaining lime juice, fish sauce, fresh mint, and coriander.",
-            "Pan-sear marinated chicken over high heat for 6-8 minutes until lightly charred and juicy.",
-            "Warm the 4 gluten-free wraps and fill with crunchy slaw, sliced avocado, and sizzling lemongrass chicken."
+            "Toss 240g shredded purple cabbage and 160g julienned cucumber with half the fresh lime juice, chopped mint, and fresh coriander for a crisp Thai slaw.",
+            "Heat 14g extra virgin olive oil in a smoking-hot skillet. Flash-sear 750g tiger prawns with 3 cloves minced garlic, 1.5 tbsp grated ginger, and 1/2 tsp chili flakes for 2 to 3 minutes until pink and caramelized.",
+            "Squeeze remaining lime juice over the hot prawns off the heat.",
+            "Warm 4 gluten-free wraps for 15 seconds in a dry pan. Load each wrap with crunchy cabbage slaw, sliced avocado, and sizzling Thai prawns, then roll tightly."
         ]
     },
     "c4_opt3": {
         "container": "container_4",
-        "title": "Shawarma-Spiced Turkey Wraps with Garlic Chobani & Crisp Salad",
-        "cuisine": "Middle Eastern / RecipeTin Inspired",
+        "title": "Italian Garlic-Herb Chicken & Roasted Capsicum Wraps with Chobani Basil Sauce",
+        "cuisine": "Italian / RecipeTin Inspired",
+        "protein_category": "Poultry",
+        "special": "NEW \u2022 RecipeTin Eats Style",
+        "prep": "12-Min Skillet Wraps (4 Servings)",
+        "clinical": "Probiotic Chobani Dressing & Vitamin C Capsicum",
+        "flavor_multipliers": [
+            "Nagi-style pan-seared oregano, garlic & lemon chicken strips",
+            "Sweet blistered red capsicum strips",
+            "Whipped lemon-garlic Chobani Greek yogurt herb sauce",
+            "Crisp baby spinach & Lebanese cucumber crunch"
+        ],
+        "standard_servings": 4,
+        "standard_ingredients_raw": [
+            [
+                "chicken_breast_raw",
+                600
+            ],
+            [
+                "wrap_gluten_free",
+                200
+            ],
+            [
+                "capsicum_raw",
+                200
+            ],
+            [
+                "baby_spinach_raw",
+                120
+            ],
+            [
+                "cucumber_raw",
+                160
+            ],
+            [
+                "chobani_greek_yogurt",
+                120
+            ],
+            [
+                "extra_virgin_olive_oil",
+                14
+            ]
+        ],
+        "deficit_servings": 1,
+        "deficit_portion_tip": "Build 1 gluten-free wrap with 125g seared Italian chicken, blistered capsicum, baby spinach, cucumber, and 30g herb Chobani.",
+        "deficit_ingredients_raw": [
+            [
+                "chicken_breast_raw",
+                125
+            ],
+            [
+                "wrap_gluten_free",
+                50
+            ],
+            [
+                "capsicum_raw",
+                60
+            ],
+            [
+                "baby_spinach_raw",
+                40
+            ],
+            [
+                "cucumber_raw",
+                50
+            ],
+            [
+                "chobani_greek_yogurt",
+                30
+            ],
+            [
+                "extra_virgin_olive_oil",
+                3
+            ]
+        ],
+        "ingredient_display": [
+            "600g Woolworths/Coles RSPCA Chicken Breast Fillets (sliced into strips)",
+            "200g Simson's / Helga's Gluten-Free Wraps (4 wraps x 50g)",
+            "200g fresh red capsicum (thinly sliced)",
+            "120g fresh baby spinach leaves",
+            "160g Lebanese cucumber (sliced)",
+            "120g Chobani Whole Milk Plain Greek Yogurt",
+            "14g Cobram Estate Extra Virgin Olive Oil (1 tbsp)",
+            "3 cloves garlic (minced) + 1.5 tsp dried oregano + 1 fresh lemon (juiced & zested) + 1/3 cup fresh parsley"
+        ],
+        "method": [
+            "Whisk 120g Chobani Greek yogurt with fresh lemon zest, half the lemon juice, a pinch of minced garlic, and chopped parsley to make a cool herb sauce.",
+            "Toss 600g chicken strips with 1.5 tsp dried oregano, remaining garlic, and sea salt. Sear in 14g extra virgin olive oil over medium-high heat for 5 minutes until golden and cooked through.",
+            "Add 200g sliced red capsicum to the skillet for the final 2 minutes to blister lightly, then splash with remaining lemon juice.",
+            "Warm 4 gluten-free wraps, spread with herb yogurt sauce, and layer with baby spinach, sliced cucumber, and hot garlic-herb chicken and capsicum."
+        ]
+    },
+    "c4_opt4": {
+        "container": "container_4",
+        "title": "Indian Tandoori-Spiced Turkey Wraps with Minted Chobani & Crisp Slaw",
+        "cuisine": "Indian / RecipeTin Inspired",
         "protein_category": "Turkey / Game",
         "special": "NEW \u2022 RecipeTin Eats Style",
-        "prep": "8-Min Skillet Sear",
-        "clinical": "Turmeric-Cumin + Fermented A2 Probiotics",
+        "prep": "12-Min Skillet Wraps (4 Servings)",
+        "clinical": "Turmeric Anti-Inflammatory & Probiotic Raita",
         "flavor_multipliers": [
-            "Inspired by Nagi's Chicken Shawarma spice rub (cumin, paprika, turmeric, cinnamon)",
-            "Crisp seared lean turkey mince with bright lemon",
-            "Cool garlicky Chobani yogurt sauce",
-            "Juicy cherry tomatoes, cucumber & baby spinach"
+            "Nagi-style smoky tandoori spice rub (cumin, turmeric, paprika, ginger)",
+            "Cooling minted Chobani Greek yogurt raita",
+            "Crisp purple cabbage & cucumber crunch",
+            "Fresh lemon squeeze off-heat"
         ],
         "standard_servings": 4,
         "standard_ingredients_raw": [
@@ -1615,20 +1703,16 @@ RECIPE_SPECS = {
                 200
             ],
             [
-                "cucumber_raw",
+                "purple_cabbage_raw",
                 200
             ],
             [
-                "cherry_tomatoes",
-                250
-            ],
-            [
-                "baby_spinach_raw",
-                120
+                "cucumber_raw",
+                160
             ],
             [
                 "chobani_greek_yogurt",
-                200
+                120
             ],
             [
                 "extra_virgin_olive_oil",
@@ -1636,7 +1720,7 @@ RECIPE_SPECS = {
             ]
         ],
         "deficit_servings": 1,
-        "deficit_portion_tip": "Fill 1 gluten-free wrap with 140g shawarma turkey, cucumber, cherry tomatoes, baby spinach, and 2 tbsp garlic Chobani sauce.",
+        "deficit_portion_tip": "Build 1 gluten-free wrap with 140g tandoori turkey, shredded purple cabbage, crisp cucumber, and 30g minted Chobani raita.",
         "deficit_ingredients_raw": [
             [
                 "turkey_mince_raw",
@@ -1647,133 +1731,36 @@ RECIPE_SPECS = {
                 50
             ],
             [
+                "purple_cabbage_raw",
+                65
+            ],
+            [
                 "cucumber_raw",
                 50
             ],
             [
-                "cherry_tomatoes",
-                60
-            ],
-            [
-                "baby_spinach_raw",
+                "chobani_greek_yogurt",
                 30
             ],
             [
-                "chobani_greek_yogurt",
-                45
-            ],
-            [
                 "extra_virgin_olive_oil",
-                3.0
+                3
             ]
         ],
         "ingredient_display": [
-            "800g Ingham's Turkey Breast Mince (2 x 400g trays)",
-            "200g Simson's / Helga's Gluten-Free Wraps (4 x 50g wraps)",
-            "200g Lebanese cucumber (diced)",
-            "250g cherry tomatoes (quartered)",
-            "120g baby spinach leaves",
-            "200g Chobani Plain Greek Yogurt",
+            "800g Ingham's / Woolworths Lean Turkey Breast Mince (2 x 400g trays)",
+            "200g Simson's / Helga's Gluten-Free Wraps (4 wraps x 50g)",
+            "200g fresh red / purple cabbage (finely shredded)",
+            "160g Lebanese cucumber (diced)",
+            "120g Chobani Whole Milk Plain Greek Yogurt",
             "14g Cobram Estate Extra Virgin Olive Oil (1 tbsp)",
-            "2 tsp cumin + 2 tsp smoked paprika + 1 tsp ground turmeric + 1/2 tsp cinnamon + 3 cloves garlic (minced) + 2 lemons (juiced)"
+            "2 tsp ground cumin + 1.5 tsp turmeric + 1.5 tsp smoked paprika + 1 tbsp grated ginger + 3 cloves garlic (minced) + 1 fresh lemon (juiced) + 1/4 cup fresh mint"
         ],
         "method": [
-            "Whisk 200g Chobani yogurt with a pinch of minced garlic, half the lemon juice, and sea salt for the shawarma garlic sauce.",
-            "Pan-sear 800g turkey mince in 14g olive oil with remaining garlic, cumin, smoked paprika, ground turmeric, and cinnamon for 7-8 minutes until browned and crispy at the edges. Splash with remaining lemon juice.",
-            "Warm the 4 gluten-free wraps and layer with 120g baby spinach, diced cucumber, quartered cherry tomatoes, hot shawarma turkey, and garlic yogurt sauce."
-        ]
-    },
-    "c4_opt4": {
-        "container": "container_4",
-        "title": "Spanish Garlic-Paprika Gambas Prawn Wraps with Lemon-Herb Slaw & Avocado",
-        "cuisine": "Spanish / RecipeTin Inspired",
-        "protein_category": "Australian Tiger Prawns",
-        "special": "NEW \u2022 RecipeTin Eats Style",
-        "prep": "3-Min Blazing Skillet",
-        "clinical": "Astaxanthin + Purple Cabbage Anthocyanins",
-        "flavor_multipliers": [
-            "Inspired by Nagi's Spanish Garlic Prawns (Gambas al Ajillo)",
-            "Smoky paprika, sizzling garlic & bright lemon pan juices",
-            "Crunchy purple cabbage, cucumber & smashed avocado",
-            "Cool lemon-herb Chobani drizzle & fresh parsley"
-        ],
-        "standard_servings": 4,
-        "standard_ingredients_raw": [
-            [
-                "tiger_prawns_raw",
-                600
-            ],
-            [
-                "wrap_gluten_free",
-                200
-            ],
-            [
-                "purple_cabbage_raw",
-                240
-            ],
-            [
-                "cucumber_raw",
-                200
-            ],
-            [
-                "avocado_fresh",
-                160
-            ],
-            [
-                "chobani_greek_yogurt",
-                200
-            ],
-            [
-                "extra_virgin_olive_oil",
-                14
-            ]
-        ],
-        "deficit_servings": 1,
-        "deficit_portion_tip": "Fill 1 gluten-free wrap with 140g Spanish garlic prawns, 60g purple cabbage, cucumber, 40g avocado, and 2 tbsp lemon Chobani.",
-        "deficit_ingredients_raw": [
-            [
-                "tiger_prawns_raw",
-                140
-            ],
-            [
-                "wrap_gluten_free",
-                50
-            ],
-            [
-                "purple_cabbage_raw",
-                60
-            ],
-            [
-                "cucumber_raw",
-                50
-            ],
-            [
-                "avocado_fresh",
-                40
-            ],
-            [
-                "chobani_greek_yogurt",
-                45
-            ],
-            [
-                "extra_virgin_olive_oil",
-                3.0
-            ]
-        ],
-        "ingredient_display": [
-            "600g Australian Tiger Prawns (raw, peeled & deveined)",
-            "200g Simson's / Helga's Gluten-Free Wraps (4 x 50g wraps)",
-            "240g purple cabbage (finely shredded)",
-            "200g Lebanese cucumber (sliced)",
-            "160g fresh Hass avocado (sliced)",
-            "200g Chobani Plain Greek Yogurt",
-            "14g Cobram Estate Extra Virgin Olive Oil (1 tbsp)",
-            "4 cloves garlic (minced) + 1.5 tsp smoked paprika + 2 lemons (juiced & zested) + 1 tsp dried oregano + fresh parsley"
-        ],
-        "method": [
-            "Whisk 200g Chobani yogurt with lemon zest, half the lemon juice, and oregano; toss 240g purple cabbage and 200g cucumber with chopped parsley.",
-            "Flash-sear 600g tiger prawns in 14g olive oil with minced garlic and smoked paprika for 2-3 minutes until pink and curled; splash with remaining lemon juice.",
-            "Warm the 4 gluten-free wraps and layer with crunchy slaw, sliced avocado, sizzling Spanish garlic prawns, and lemon-herb yogurt."
+            "Stir 120g Chobani Greek yogurt with finely chopped fresh mint, half the fresh lemon juice, and a pinch of sea salt to make a cooling raita.",
+            "Heat 14g extra virgin olive oil in a wide skillet over medium-high heat. Brown 800g turkey mince with 3 cloves minced garlic, 1 tbsp grated ginger, 2 tsp cumin, 1.5 tsp turmeric, and 1.5 tsp smoked paprika for 6 minutes until fragrant and golden.",
+            "Squeeze remaining lemon juice over the tandoori turkey off the heat.",
+            "Warm 4 gluten-free wraps, spread with minted yogurt raita, and pile high with shredded purple cabbage, diced cucumber, and spiced tandoori turkey."
         ]
     },
     "b_opt1": {
@@ -1844,16 +1831,17 @@ RECIPE_SPECS = {
     },
     "b_opt2": {
         "container": "breakfast",
-        "title": "Mediterranean Herb & Blistered Tomato Egg-White Scramble with Avocado",
-        "cuisine": "Mediterranean / RecipeTin Inspired",
-        "protein_category": "Eggs & Herbs",
-        "special": "NEW \u2022 3-Min Savory Breakfast",
-        "prep": "3-Min Skillet Scramble",
-        "clinical": "Choline + Lycopene + Avocado MUFAs",
+        "title": "Korean Sesame-Ginger Egg-White & Edamame Skillet Scramble with Bok Choy",
+        "cuisine": "Korean / RecipeTin Inspired",
+        "protein_category": "Eggs & Edamame",
+        "special": "NEW \u2022 RecipeTin Eats Style",
+        "prep": "4-Min Skillet (1 Serving)",
+        "clinical": "Cruciferous DIM & Complete Egg Protein",
         "flavor_multipliers": [
-            "Quick blistered cherry tomatoes & wilted baby spinach",
-            "Fluffy high-protein egg & egg-white scramble with oregano",
-            "Creamy sliced Hass avocado & bright lemon zest"
+            "Savory GF tamari & fresh ginger egg scramble",
+            "Protein-dense shelled edamame & tender bok choy",
+            "Creamy sliced Hass avocado",
+            "Fresh lime squeeze & toasted sesame"
         ],
         "standard_servings": 1,
         "standard_ingredients_raw": [
@@ -1866,16 +1854,16 @@ RECIPE_SPECS = {
                 150
             ],
             [
-                "cherry_tomatoes",
-                80
-            ],
-            [
-                "baby_spinach_raw",
+                "edamame_shelled",
                 60
             ],
             [
+                "bok_choy_raw",
+                80
+            ],
+            [
                 "avocado_fresh",
-                50
+                40
             ],
             [
                 "extra_virgin_olive_oil",
@@ -1883,7 +1871,7 @@ RECIPE_SPECS = {
             ]
         ],
         "deficit_servings": 1,
-        "deficit_portion_tip": "Scramble 1 whole egg + 150g egg whites with blistered cherry tomatoes, 60g baby spinach, and 35g avocado.",
+        "deficit_portion_tip": "Scramble 1 whole egg (50g) + 150g egg whites with 50g edamame, wilted bok choy, and 25g avocado.",
         "deficit_ingredients_raw": [
             [
                 "whole_egg",
@@ -1894,49 +1882,50 @@ RECIPE_SPECS = {
                 150
             ],
             [
-                "cherry_tomatoes",
+                "edamame_shelled",
+                50
+            ],
+            [
+                "bok_choy_raw",
                 80
             ],
             [
-                "baby_spinach_raw",
-                60
-            ],
-            [
                 "avocado_fresh",
-                35
+                25
             ],
             [
                 "extra_virgin_olive_oil",
-                3.0
+                3
             ]
         ],
         "ingredient_display": [
             "100g Free Range Whole Eggs (2 large eggs)",
             "150g Puregg Liquid Egg Whites",
-            "80g cherry tomatoes (halved)",
-            "60g baby spinach leaves",
-            "50g fresh Hass avocado (sliced)",
+            "60g frozen shelled edamame beans (thawed)",
+            "80g fresh baby bok choy (chopped)",
+            "40g Hass avocado (sliced)",
             "5g Cobram Estate Extra Virgin Olive Oil (1 tsp)",
-            "1/2 tsp dried Greek oregano + squeeze of lemon + sea salt"
+            "1 tsp gluten-free tamari + 1/2 tsp grated ginger + 1 clove garlic (minced) + squeeze of fresh lime"
         ],
         "method": [
-            "Warm 5g olive oil in a non-stick pan and blister 80g halved cherry tomatoes with oregano for 1 minute; toss in 60g baby spinach to wilt.",
-            "Pour in whisked whole eggs and 150g egg whites; fold gently for 2 minutes until soft curds form.",
-            "Serve immediately with 50g sliced avocado and a fresh squeeze of lemon."
+            "Heat 5g extra virgin olive oil in a small non-stick skillet over medium heat. Saut\u00e9 1 clove minced garlic, 1/2 tsp grated ginger, 80g chopped bok choy, and 60g shelled edamame for 2 minutes until bright green.",
+            "Whisk 2 whole eggs, 150g egg whites, and 1 tsp gluten-free tamari together, then pour into the skillet.",
+            "Fold gently with a spatula for 90 seconds until softly set. Slide onto a warm plate, top with 40g sliced avocado, and finish with a squeeze of fresh lime."
         ]
     },
     "b_opt3": {
         "container": "breakfast",
-        "title": "Japanese Sesame-Ginger Smoked Salmon, Edamame & Cucumber Bowl",
-        "cuisine": "Japanese / RecipeTin Inspired",
+        "title": "Greek Lemon-Dill Smoked Salmon, Cucumber & Chobani Protein Plate",
+        "cuisine": "Greek / RecipeTin Inspired",
         "protein_category": "Tasmanian Smoked Salmon",
-        "special": "NEW \u2022 Zero-Cook 3-Min Bowl",
-        "prep": "Zero-Cook Assembly (3 mins)",
-        "clinical": "Morning EPA/DHA + Soy Isoflavone Fiber",
+        "special": "NEW \u2022 RecipeTin Eats Style",
+        "prep": "Instant Assembly (3 mins)",
+        "clinical": "Morning Marine Omega-3 EPA/DHA & Probiotics",
         "flavor_multipliers": [
-            "Silky Tasmanian smoked salmon with tamari-ginger lime drizzle",
-            "Protein-packed warm shelled edamame & crisp cucumber",
-            "Creamy avocado & crunchy chia-sesame sprinkle"
+            "Silky Tasmanian smoked salmon ribbons",
+            "Whipped lemon-dill Chobani Greek yogurt base",
+            "Crisp Lebanese cucumber & sweet cherry tomatoes",
+            "Briny kalamata olives & EVOO drizzle"
         ],
         "standard_servings": 1,
         "standard_ingredients_raw": [
@@ -1945,72 +1934,82 @@ RECIPE_SPECS = {
                 100
             ],
             [
-                "edamame_shelled",
-                80
+                "chobani_greek_yogurt",
+                120
             ],
             [
                 "cucumber_raw",
                 100
             ],
             [
-                "avocado_fresh",
-                50
+                "cherry_tomatoes",
+                80
             ],
             [
-                "chia_seeds",
-                10
+                "kalamata_olives",
+                20
+            ],
+            [
+                "extra_virgin_olive_oil",
+                5
             ]
         ],
         "deficit_servings": 1,
-        "deficit_portion_tip": "Assemble 80g smoked salmon with 65g edamame, 100g sliced cucumber, 35g avocado, and 10g chia seeds.",
+        "deficit_portion_tip": "Plate 80g smoked salmon with 100g lemon-dill Chobani, 100g sliced cucumber, cherry tomatoes, and 10g olives.",
         "deficit_ingredients_raw": [
             [
                 "smoked_salmon",
                 80
             ],
             [
-                "edamame_shelled",
-                65
+                "chobani_greek_yogurt",
+                100
             ],
             [
                 "cucumber_raw",
                 100
             ],
             [
-                "avocado_fresh",
-                35
+                "cherry_tomatoes",
+                80
             ],
             [
-                "chia_seeds",
+                "kalamata_olives",
                 10
+            ],
+            [
+                "extra_virgin_olive_oil",
+                3
             ]
         ],
         "ingredient_display": [
-            "100g Tassal Tasmanian Smoked Salmon",
-            "80g frozen shelled edamame beans (thawed)",
+            "100g Tasmanian Smoked Salmon Slices (Tassal / Woolworths)",
+            "120g Chobani Whole Milk Plain Greek Yogurt",
             "100g Lebanese cucumber (sliced)",
-            "50g fresh Hass avocado (sliced)",
-            "10g black chia seeds",
-            "1 tsp gluten-free tamari + 1cm fresh ginger (grated) + 1/2 lime (juiced)"
+            "80g fresh cherry tomatoes (halved)",
+            "20g pitted kalamata olives (halved)",
+            "5g Cobram Estate Extra Virgin Olive Oil (1 tsp)",
+            "1/2 fresh lemon (juiced & zested) + 1 tbsp fresh dill + cracked black pepper"
         ],
         "method": [
-            "Arrange 100g sliced cucumber, 80g thawed edamame, 50g sliced avocado, and 100g smoked salmon in a shallow bowl.",
-            "Whisk gluten-free tamari, grated fresh ginger, and lime juice and drizzle evenly over the bowl.",
-            "Finish with 10g chia seeds and serve immediately."
+            "Spread 120g Chobani Greek yogurt across a chilled plate and swirl with lemon zest, fresh lemon juice, and chopped dill.",
+            "Drape 100g Tasmanian smoked salmon slices over the yogurt base.",
+            "Arrange 100g sliced cucumber, 80g halved cherry tomatoes, and 20g kalamata olives alongside, then finish with 5g extra virgin olive oil and cracked black pepper."
         ]
     },
     "b_opt4": {
         "container": "breakfast",
-        "title": "Spiced Tahini, Blueberry & Hemp Crunch Chobani Power Bowl",
-        "cuisine": "Levantine High-Protein",
+        "title": "Persian Cardamom-Cinnamon Chobani, Chia & Walnut Power Bowl",
+        "cuisine": "Persian / RecipeTin Inspired",
         "protein_category": "Fermented Dairy & Seeds",
-        "special": "NEW \u2022 2-Min Zero-Cook Bowl",
-        "prep": "Zero-Cook Assembly (2 mins)",
-        "clinical": "Anthocyanins + Lignans + A2 Probiotics",
+        "special": "NEW \u2022 RecipeTin Eats Style",
+        "prep": "Instant Assembly (3 mins)",
+        "clinical": "Omega-3 ALA, Prebiotic Fiber & Polyphenols",
         "flavor_multipliers": [
-            "Rich nutty unhulled tahini swirl over thick Chobani Greek yogurt",
-            "Bursting fresh blueberries & warm Ceylon cinnamon",
-            "High-protein shelled hemp hearts & black chia crunch"
+            "Fragrant ground cardamom & Ceylon cinnamon swirl",
+            "Creamy strained Chobani Greek yogurt",
+            "High-protein hemp hearts & gelled black chia seeds",
+            "Toasted walnut crunch & sweet blueberries"
         ],
         "standard_servings": 1,
         "standard_ingredients_raw": [
@@ -2020,10 +2019,10 @@ RECIPE_SPECS = {
             ],
             [
                 "blueberries_fresh",
-                100
+                80
             ],
             [
-                "hemp_seeds",
+                "walnuts_raw",
                 20
             ],
             [
@@ -2031,12 +2030,12 @@ RECIPE_SPECS = {
                 15
             ],
             [
-                "tahini_unhulled",
+                "hemp_seeds",
                 15
             ]
         ],
         "deficit_servings": 1,
-        "deficit_portion_tip": "Layer 200g Chobani yogurt with 75g blueberries, 15g hemp seeds, 15g chia seeds, and 10g unhulled tahini.",
+        "deficit_portion_tip": "Swirl 200g Chobani with cardamom & cinnamon, top with 70g blueberries, 10g walnuts, 10g chia, and 15g hemp seeds.",
         "deficit_ingredients_raw": [
             [
                 "chobani_greek_yogurt",
@@ -2044,36 +2043,37 @@ RECIPE_SPECS = {
             ],
             [
                 "blueberries_fresh",
-                75
+                70
+            ],
+            [
+                "walnuts_raw",
+                10
+            ],
+            [
+                "chia_seeds",
+                10
             ],
             [
                 "hemp_seeds",
                 15
-            ],
-            [
-                "chia_seeds",
-                15
-            ],
-            [
-                "tahini_unhulled",
-                10
             ]
         ],
         "ingredient_display": [
-            "250g Chobani Plain Greek Yogurt",
-            "100g fresh blueberries",
-            "20g Macro Organic Hemp Seeds",
+            "250g Chobani Whole Milk Plain Greek Yogurt",
+            "80g fresh Australian blueberries",
+            "20g raw walnuts (lightly toasted & chopped)",
             "15g black chia seeds",
-            "15g Macro Organic Unhulled Tahini",
-            "1/2 tsp ground Ceylon cinnamon"
+            "15g shelled hemp seeds (hemp hearts)",
+            "1/4 tsp ground cardamom + 1/2 tsp ground Ceylon cinnamon"
         ],
         "method": [
-            "Spoon 250g Chobani Greek yogurt into a chilled bowl and dust with ground cinnamon.",
-            "Top with 100g fresh blueberries, 20g hemp seeds, and 15g chia seeds.",
-            "Finish with a 15g swirl of unhulled tahini and serve immediately."
+            "Spoon 250g Chobani Greek yogurt into a chilled bowl and swirl in 1/4 tsp ground cardamom and 1/2 tsp Ceylon cinnamon.",
+            "Scatter 15g black chia seeds and 15g shelled hemp seeds evenly over the spiced yogurt.",
+            "Top with 80g fresh blueberries and 20g toasted chopped walnuts for a fragrant Persian-inspired crunch."
         ]
     }
 }
+
 # =========================================================================
 # 3. VERIFICATION INVARIANT GATES
 # =========================================================================
