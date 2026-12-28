@@ -3144,10 +3144,10 @@
 
     function resetToRecommendations() {
       selectedMeals = {
-        container_1: 0,
-        container_2: 2, // Slow-Braised Grass-Fed Beef Stew (eliminates chicken lunch/dinner repetition!)
-        container_3: 0, // Tasmanian Salmon
-        container_4: 1  // Skillet Australian Tiger Prawn Wraps
+        container_1: 2, // Tuscan Greek Yogurt Shredded Chicken & Vetta SMART Protein Pasta (Tue-Fri Lunch)
+        container_2: 0,
+        container_3: 1, // Nagi's Miso-Marinated Baked Salmon (Tue-Wed Dinner)
+        container_4: 1  // Nagi's Vietnamese Shredded Chicken Salad (Mon & Thu Dinner)
       };
       selectedBreakfast = 0; // Chobani High-Protein Berry Walnut Crunch
       saveState();
@@ -3200,46 +3200,46 @@
 
       const days = [
         {
-          short: "MON", full: "Monday", status: "Cook Dinner 1", isCook: true,
+          short: "MON 28/12", full: "Monday", status: "Poach & Marinate", isCook: true,
           breakfast: { title: bOpt.title, proteinCat: bOpt.proteinCategory, portion: `${pb.protein} • ${pb.cals}` },
-          lunch: { title: m1.title, proteinCat: m1.proteinCategory, portion: `${p1.protein} • ${p1.cals}`, action: "Sunday prepped glass bake container" },
-          dinner: { title: m2.title, proteinCat: m2.proteinCategory, portion: `${p2.protein} • ${p2.cals}`, action: "Cook 6 servings; ladle dinner bowl" }
+          lunch: { title: "Flexible / Free Lunch", proteinCat: "Flexible", portion: "Off-work / light lunch", action: "Marinate Miso Salmon tonight (24h)" },
+          dinner: { title: m4.title, proteinCat: m4.proteinCategory, portion: `${p4.protein} • ${p4.cals}`, action: "Dinner 1 of 2 (keep Thu dressing separate)" }
         },
         {
-          short: "TUE", full: "Tuesday", status: "Reheat Only", isCook: false,
+          short: "TUE 29/12", full: "Tuesday", status: "Cook Pasta + Bake", isCook: true,
           breakfast: { title: bOpt.title, proteinCat: bOpt.proteinCategory, portion: `${pb.protein} • ${pb.cals}` },
-          lunch: { title: m1.title, proteinCat: m1.proteinCategory, portion: `${p1.protein} • ${p1.cals}`, action: "Warm in glass container" },
-          dinner: { title: m2.title, proteinCat: m2.proteinCategory, portion: `${p2.protein} • ${p2.cals}`, action: "Reheat 3 mins (flavors deeper)" }
+          lunch: { title: m1.title, proteinCat: m1.proteinCategory, portion: `${p1.protein} • ${p1.cals}`, action: "Lunch 1 of 4 (batch Tue–Fri)" },
+          dinner: { title: m3.title, proteinCat: m3.proteinCategory, portion: `${p3.protein} • ${p3.cals}`, action: "Bake 180°C 15 mins (Dinner 1 of 2)" }
         },
         {
-          short: "WED", full: "Wednesday", status: "Reheat Only", isCook: false,
+          short: "WED 30/12", full: "Wednesday", status: "Reheat Only", isCook: false,
           breakfast: { title: bOpt.title, proteinCat: bOpt.proteinCategory, portion: `${pb.protein} • ${pb.cals}` },
-          lunch: { title: m1.title, proteinCat: m1.proteinCategory, portion: `${p1.protein} • ${p1.cals}`, action: "Warm in glass container" },
-          dinner: { title: m2.title, proteinCat: m2.proteinCategory, portion: `${p2.protein} • ${p2.cals}`, action: "Final portions of braised stew" }
+          lunch: { title: m1.title, proteinCat: m1.proteinCategory, portion: `${p1.protein} • ${p1.cals}`, action: "Lunch 2 of 4" },
+          dinner: { title: m3.title, proteinCat: m3.proteinCategory, portion: `${p3.protein} • ${p3.cals}`, action: "Dinner 2 of 2 (gentle warm)" }
         },
         {
-          short: "THU", full: "Thursday", status: "Cook Dinner 2", isCook: true,
+          short: "THU 31/12", full: "Thursday", status: "Toss Fresh", isCook: false,
           breakfast: { title: bOpt.title, proteinCat: bOpt.proteinCategory, portion: `${pb.protein} • ${pb.cals}` },
-          lunch: { title: m1.title, proteinCat: m1.proteinCategory, portion: `${p1.protein} • ${p1.cals}`, action: "Final glass bake lunch container" },
-          dinner: { title: m3.title, proteinCat: m3.proteinCategory, portion: `${p3.protein} • ${p3.cals}`, action: "Fresh 12-min skillet fish sear" }
+          lunch: { title: m1.title, proteinCat: m1.proteinCategory, portion: `${p1.protein} • ${p1.cals}`, action: "Lunch 3 of 4" },
+          dinner: { title: m4.title, proteinCat: m4.proteinCategory, portion: `${p4.protein} • ${p4.cals}`, action: "Dinner 2 of 2 (toss fresh with Nuoc Cham)" }
         },
         {
-          short: "FRI", full: "Friday", status: "Gentle Warm", isCook: false,
+          short: "FRI 01/01", full: "Friday", status: "New Year's Day", isCook: false,
           breakfast: { title: bOpt.title, proteinCat: bOpt.proteinCategory, portion: `${pb.protein} • ${pb.cals}` },
-          lunch: { title: "Fresh Sirena Tuna & Avocado Salad Wrap", proteinCat: "Wild Tuna", portion: "38g P • ~390 kcal", action: "Pantry tuna & salad wrap" },
-          dinner: { title: m3.title, proteinCat: m3.proteinCategory, portion: `${p3.protein} • ${p3.cals}`, action: "Warm fish gently; heat lentils hot" }
+          lunch: { title: m1.title, proteinCat: m1.proteinCategory, portion: `${p1.protein} • ${p1.cals}`, action: "Final lunch portion (4 of 4)" },
+          dinner: { title: "Flexible / New Year's Day Dinner", proteinCat: "Flexible", portion: "Out / Leftovers", action: "Kitchen rest" }
         },
         {
-          short: "SAT", full: "Saturday", status: "15-Min Grill", isCook: true,
+          short: "SAT 02/01", full: "Saturday", status: "Weekend", isCook: false,
           breakfast: { title: bOpt.title, proteinCat: bOpt.proteinCategory, portion: `${pb.protein} • ${pb.cals}` },
-          lunch: { title: m4.title + " (Portion 1)", proteinCat: m4.proteinCategory, portion: `${p4.protein} • ${p4.cals}`, action: "Weekend fast grill & fresh assembly" },
-          dinner: { title: m4.title + " (Portion 2)", proteinCat: m4.proteinCategory, portion: `${p4.protein} • ${p4.cals}`, action: "Wrap assembly or dinner bowl" }
+          lunch: { title: "Weekend Flexible Lunch", proteinCat: "Flexible", portion: "Fresh / Out", action: "Weekend schedule" },
+          dinner: { title: "Weekend Flexible Dinner", proteinCat: "Flexible", portion: "Fresh / Out", action: "Weekend schedule" }
         },
         {
-          short: "SUN", full: "Sunday", status: "Prep Sprint", isCook: true,
+          short: "SUN 03/01", full: "Sunday", status: "Prep Sprint", isCook: true,
           breakfast: { title: bOpt.title, proteinCat: bOpt.proteinCategory, portion: `${pb.protein} • ${pb.cals}` },
-          lunch: { title: m4.title + " (Portion 3)", proteinCat: m4.proteinCategory, portion: `${p4.protein} • ${p4.cals}`, action: "Final wrap/skillet portion" },
-          dinner: { title: "Sunday Kitchen Sprint Meal & Kitchen Rest", proteinCat: "Flexible", portion: "Balanced Fresh Bowl", action: "Batch Mon-Thu glass bakes in oven" }
+          lunch: { title: "Weekend Flexible Lunch", proteinCat: "Flexible", portion: "Balanced Fresh Bowl", action: "Shop & prep for next week" },
+          dinner: { title: "Sunday Kitchen Sprint & Reset", proteinCat: "Flexible", portion: "Balanced Fresh Bowl", action: "Next week's prep" }
         }
       ];
 
