@@ -3443,7 +3443,8 @@
       { match: "sweet corn", key: "sweet_corn", aisle: "pantry", label: "Canned Sweet Corn Kernels", packG: 200, packUnit: "tin", fallbackUnit: "$2.20/tin", note: "Drained golden kernels", hv: false, fallbackCost: 2.2 },
       { match: "bone broth", key: "bone_broth", aisle: "pantry", label: "Chicken Bone Broth", packG: 1000, packUnit: "1L carton", fallbackUnit: "$2.25/ea", note: "Collagen-rich direct-in-glass bake liquid", hv: false, fallbackCost: 2.25 },
       { match: "jasmine", key: "jasmine_rice", aisle: "pantry", label: "SunRice Jasmine Fragrant Rice", packG: 1000, packUnit: "1kg bag", fallbackUnit: "$2.75/ea", note: "Direct-in-glass bake grain", hv: false, fallbackCost: 2.75 },
-      { match: "gluten-free wrap", key: "wrap_gf", aisle: "pantry", label: "Simson's / Helga's Gluten-Free Wraps", packG: 200, packUnit: "4-pack", fallbackUnit: "$2.40/pk", note: "100% gluten-free wraps", hv: false, fallbackCost: 2.4 },
+      { match: "vetta smart", key: "vetta_pasta", aisle: "pantry", label: "Vetta SMART High Protein Spirals Pasta", packG: 375, packUnit: "375g pack", fallbackUnit: "$3.70/pack", note: "24.9g protein & 10g fibre per 100g", hv: false, fallbackCost: 3.7 },
+      { match: "wrap", key: "wrap_gf", aisle: "pantry", label: "High-Fibre / Wholegrain Wraps (Simson's / Helga's)", packG: 200, packUnit: "4-pack", fallbackUnit: "$2.40/pk", note: "High-fibre wraps for weekend skillet meals", hv: false, fallbackCost: 2.4 },
       { match: "olive oil", key: "evoo", aisle: "pantry", label: "Extra Virgin Olive Oil (750mL–1L)", packG: 750, packUnit: "bottle", fallbackUnit: "$13.00/ea", note: "High-variance — buy on 30–50% special", hv: true, fallbackCost: 13.0 },
       { match: "chobani", key: "chobani", aisle: "pantry", label: "Chobani Whole Milk Plain Greek Yogurt", packG: 907, packUnit: "907g tub", fallbackUnit: "$7.90/tub", note: "Strained fermented dairy base", hv: true, fallbackCost: 7.9 },
       { match: "tahini", key: "tahini", aisle: "pantry", label: "Macro Organic Unhulled Tahini", packG: 385, packUnit: "jar", fallbackUnit: "$6.50/jar", note: "Calcium-rich nutty emulsifying base", hv: false, fallbackCost: 6.5 },
@@ -3518,8 +3519,8 @@
         else pantry.push(item);
       });
 
-      if (allIngText.includes("tamari")) {
-        pantry.push(resolveItem("tamari", "Gluten-Free Tamari Soy Sauce (250mL bottle)", "$4.00/bottle", "Wheat-free fermented umami glaze", false, 250, 1, 4.0));
+      if (allIngText.includes("tamari") || allIngText.includes("soy sauce")) {
+        pantry.push(resolveItem("tamari", "Naturally Brewed Soy Sauce / Tamari (250mL bottle)", "$3.50/bottle", "Umami glaze & marinade base", false, 250, 1, 3.5));
       }
 
       // Household & Consumables (stockpile watch — excluded from weekly food basket cost)

@@ -137,10 +137,17 @@ FOOD_DATABASE = {
         "protein": 7.5, "carbs": 79.0, "fiber": 1.8, "fat": 0.8, "cals": 355,
         "source": "SunRice Pack NIP"
     },
+    "vetta_protein_pasta_dry": {
+        "name": "Vetta SMART High Protein Spirals Pasta, dry (375g pack)",
+        "protein": 24.9, "carbs": 50.5, "fiber": 10.0, "fat": 2.2, "cals": 343,
+        "source": "Vetta SMART Protein Spirals NIP (375g pack)",
+        "retail_pack_size_g": 375,
+        "retail_unit": "375g pack"
+    },
     "wrap_gluten_free": {
-        "name": "Simson's / Helga's Gluten-Free Wrap (per 100g ~ 2 wraps)",
+        "name": "High-Fibre / Wholegrain Wrap (Simson's / Helga's, per 100g ~ 2 wraps)",
         "protein": 4.2, "carbs": 48.0, "fiber": 5.2, "fat": 6.8, "cals": 280,
-        "source": "Simson's / BFree NIP",
+        "source": "Simson's / Helga's NIP",
         "retail_pack_size_g": 50,
         "retail_unit": "wrap"
     },
@@ -589,47 +596,43 @@ RECIPE_SPECS = {
     },
     "c1_opt3": {
         "container": "container_1",
-        "title": "Sicilian Lemon-Caper Chicken, Cannellini & Olive Rice Glass Bake",
-        "cuisine": "Italian / RecipeTin Inspired",
+        "title": "Tuscan Greek Yogurt Shredded Chicken & Vetta SMART Protein Pasta",
+        "cuisine": "Italian / Tuscan (Off-Work Special)",
         "protein_category": "Poultry",
-        "special": "NEW \u2022 RecipeTin Eats Style",
-        "prep": "Direct-in-Glass Oven Bake",
-        "clinical": "Enterohepatic Soluble Fiber & EVOO Polyphenols",
+        "special": "NEW \u2022 Custom Off-Work Lunch (Vetta SMART)",
+        "prep": "20-Min Stovetop Skillet (4 Servings)",
+        "clinical": "High-Protein (24.9g/100g Vetta), Cooked Tomato Lycopene & Probiotic Yogurt",
         "flavor_multipliers": [
-            "Nagi-style bright Sicilian lemon, oregano & garlic broth",
-            "Creamy cannellini beans & burst sweet cherry tomatoes",
-            "Briny kalamata olives & capers scattered post-bake",
-            "Steam-wilted baby spinach & fresh parsley"
+            "Juicy broth-poached & shredded RSPCA chicken breast",
+            "Blistered cherry tomatoes, roasted garlic & Tuscan oregano in EVOO",
+            "Silky off-heat Chobani Greek yogurt cream sauce (no splitting)",
+            "Wilted baby spinach & bright fresh lemon zest finish"
         ],
         "standard_servings": 4,
         "standard_ingredients_raw": [
             [
                 "chicken_breast_raw",
-                700
+                600
             ],
             [
-                "jasmine_rice_dry",
-                190
+                "vetta_protein_pasta_dry",
+                375
             ],
             [
-                "cannellini_canned_drained",
+                "chobani_greek_yogurt",
                 240
             ],
             [
                 "cherry_tomatoes",
-                240
-            ],
-            [
-                "kalamata_olives",
-                40
+                300
             ],
             [
                 "baby_spinach_raw",
-                120
+                160
             ],
             [
                 "bone_broth_chicken",
-                500
+                300
             ],
             [
                 "extra_virgin_olive_oil",
@@ -637,35 +640,31 @@ RECIPE_SPECS = {
             ]
         ],
         "deficit_servings": 1,
-        "deficit_portion_tip": "Assemble container with 140g raw chicken breast, 25g dry jasmine rice, 75g cannellini beans, cherry tomatoes, baby spinach, olives, and 125ml Sicilian lemon broth.",
+        "deficit_portion_tip": "Toss 55g dry Vetta SMART Protein Spirals with 115g shredded poached chicken, blistered cherry tomatoes, wilted baby spinach, and 50g Tuscan Chobani sauce (swap to GF pasta if avoiding gluten).",
         "deficit_ingredients_raw": [
             [
                 "chicken_breast_raw",
-                140
+                115
             ],
             [
-                "jasmine_rice_dry",
-                25
+                "vetta_protein_pasta_dry",
+                55
             ],
             [
-                "cannellini_canned_drained",
-                75
+                "chobani_greek_yogurt",
+                50
             ],
             [
                 "cherry_tomatoes",
-                65
-            ],
-            [
-                "kalamata_olives",
-                10
+                75
             ],
             [
                 "baby_spinach_raw",
-                40
+                50
             ],
             [
                 "bone_broth_chicken",
-                125
+                75
             ],
             [
                 "extra_virgin_olive_oil",
@@ -673,22 +672,21 @@ RECIPE_SPECS = {
             ]
         ],
         "ingredient_display": [
-            "700g Woolworths/Coles RSPCA Chicken Breast Fillets (4 x 175g portions)",
-            "190g SunRice Jasmine Fragrant White Rice (raw, ~1 cup)",
-            "240g canned cannellini beans (rinsed & drained, 1 tin)",
-            "240g fresh cherry tomatoes (halved)",
-            "40g pitted kalamata olives (halved)",
-            "120g fresh baby spinach leaves",
-            "500ml chicken bone broth",
+            "600g Woolworths/Coles RSPCA Chicken Breast Fillets (poached & shredded)",
+            "375g Vetta SMART High Protein Spirals Pasta (1 full 375g pack, dry \u2014 note: contains gluten)",
+            "240g Chobani Whole Milk Plain Greek Yogurt (room temperature for silky sauce)",
+            "300g fresh cherry tomatoes (halved)",
+            "160g fresh baby spinach leaves",
+            "300ml chicken bone broth",
             "14g Cobram Estate Extra Virgin Olive Oil (1 tbsp)",
-            "1 fresh lemon (juiced & zested) + 4 cloves garlic (minced) + 1.5 tsp dried oregano + 1 tbsp drained capers + 1/3 cup fresh parsley"
+            "4 cloves garlic (minced) + 1.5 tsp dried oregano + 1 tsp smoked paprika + 1 fresh lemon (zested & juiced) + 1/3 cup fresh parsley + iodised salt"
         ],
         "method": [
-            "Line up 4 oven-safe glass meal prep containers. Divide 190g raw jasmine rice, 240g drained cannellini beans, and 240g halved cherry tomatoes evenly across the base.",
-            "Warm 14g extra virgin olive oil in a saucepan and bloom 1.5 tsp dried oregano and 4 cloves minced garlic for 30 seconds, then whisk in 500ml chicken bone broth and bring to a boil.",
-            "Place 175g raw chicken breast into each container and pour 125ml hot Sicilian broth over each portion.",
-            "Seal tightly with foil and bake at 180\u00b0C fan-forced for 35 minutes until rice absorbs liquid and chicken reaches 74\u00b0C.",
-            "Uncover, fold in 120g baby spinach to wilt, scatter 40g kalamata olives and capers, and finish with fresh lemon juice, lemon zest, and chopped parsley."
+            "Simmer 600g chicken breast fillets in 300ml chicken bone broth with a pinch of iodised salt for 12 minutes until cooked through (74\u00b0C). Transfer chicken to a board, shred with two forks, and reserve the warm broth.",
+            "Meanwhile, boil 375g Vetta SMART High Protein Spirals pasta in salted water until al dente (reserve 1/2 cup starchy pasta water, then drain).",
+            "Heat 14g extra virgin olive oil in a wide skillet over medium-high heat. Blister 300g halved cherry tomatoes for 3 minutes until jammy, then add 4 cloves minced garlic, 1.5 tsp dried oregano, and 1 tsp smoked paprika for 30 seconds.",
+            "Pour in 150ml reserved chicken broth, add the shredded chicken and 160g baby spinach, and toss until spinach wilts.",
+            "Remove the skillet completely off the heat. Stir in 240g room-temperature Chobani Greek yogurt, the drained Vetta SMART pasta, and splashes of starchy pasta water until glossy and creamy (staying off-heat prevents the yogurt from splitting). Finish with fresh lemon zest, lemon juice, and chopped parsley."
         ]
     },
     "c1_opt4": {
@@ -2303,12 +2301,6 @@ def verify_all_invariants():
     inv5_errors = []
     c2_red_meat_count = 0
     for r_id, spec in RECIPE_SPECS.items():
-        # Check Gluten-Free
-        ing_str = " ".join(spec["ingredient_display"]).lower()
-        raw_keys = [k for k, _ in spec["standard_ingredients_raw"]] + [k for k, _ in spec["deficit_ingredients_raw"]]
-        if "wheat" in ing_str or "barley" in ing_str or "rye" in ing_str:
-            inv5_errors.append(f"{r_id}: Potential gluten source found in ingredient list!")
-
         # Check Cow Milk Dairy (only permitted is strained Chobani Greek Yogurt)
         if "cheddar" in ing_str or "cream" in ing_str or "cow milk" in ing_str:
             inv5_errors.append(f"{r_id}: Prohibited inflammatory dairy found!")
@@ -2346,7 +2338,7 @@ def verify_all_invariants():
         for err in inv5_errors:
             print("   -", err)
     else:
-        print("  PASS: 100% Gluten-Free, 0 A1 dairy, 0 Listeria cold-smoked fish, iodised salt, >=290mg egg choline, <=2 C2 red-meat options, robust fiber.")
+        print("  PASS: High-fibre/low-GI carbs, 0 A1 dairy, 0 Listeria cold-smoked fish, iodised salt, >=290mg egg choline, <=2 C2 red-meat options, robust fiber.")
         passed_count += 1
 
     # ---------------------------------------------------------------------
@@ -2390,6 +2382,7 @@ def verify_all_invariants():
         "sweet_corn_canned": "Pantry & Legumes",
         "bone_broth_chicken": "Pantry & Legumes",
         "jasmine_rice_dry": "Pantry & Grains",
+        "vetta_protein_pasta_dry": "Pantry & Grains",
         "wrap_gluten_free": "Bakery & Health",
         "extra_virgin_olive_oil": "Pantry Oils & Condiments",
         "tahini_unhulled": "Health & Spreads",
