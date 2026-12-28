@@ -1,0 +1,439 @@
+{
+  "pricingMeta": {
+    "updatedAt": "2026-12-28",
+    "woolworthsAvailable": false,
+    "primaryStoreOverride": "Coles",
+    "receiptsScanned": 92
+  },
+  "receiptBaselines": {
+    "almond_milk": {
+      "Coles": {
+        "display": "$4.00/ea",
+        "count": 9,
+        "latestDate": "2025-12-22"
+      },
+      "Woolies": {
+        "display": "$3.00/ea",
+        "count": 21,
+        "latestDate": "2025-12-28"
+      }
+    },
+    "atlantic_salmon": {
+      "Coles": {
+        "display": "$19.50/ea",
+        "count": 3,
+        "latestDate": "2025-12-22"
+      },
+      "Woolies": {
+        "display": "$18.50/ea",
+        "count": 2,
+        "latestDate": "2025-10-10"
+      }
+    },
+    "avocado": {
+      "Coles": {
+        "display": "$2.00/ea",
+        "count": 9,
+        "latestDate": "2025-12-22"
+      },
+      "Woolies": {
+        "display": "$2.00/ea",
+        "count": 32,
+        "latestDate": "2025-12-28"
+      }
+    },
+    "baby_spinach": {
+      "Woolies": {
+        "display": "$5.00/ea",
+        "count": 3,
+        "latestDate": "2025-09-28"
+      }
+    },
+    "barramundi": {
+      "Coles": {
+        "display": "$11.96/ea",
+        "count": 1,
+        "latestDate": "2025-10-31"
+      }
+    },
+    "beef_mince": {
+      "Coles": {
+        "display": "$10.00/ea",
+        "count": 2,
+        "latestDate": "2025-10-31"
+      },
+      "Woolies": {
+        "display": "$10.00/ea",
+        "count": 3,
+        "latestDate": "2025-08-15"
+      }
+    },
+    "black_beans": {
+      "Coles": {
+        "display": "$1.00/ea",
+        "count": 1,
+        "latestDate": "2025-08-08"
+      }
+    },
+    "blueberries": {
+      "Woolies": {
+        "display": "$2.00/ea",
+        "count": 1,
+        "latestDate": "2025-01-10"
+      }
+    },
+    "bok_choy": {
+      "Woolies": {
+        "display": "$2.90/ea",
+        "count": 2,
+        "latestDate": "2025-11-20"
+      }
+    },
+    "bone_broth": {
+      "Woolies": {
+        "display": "$2.25/ea",
+        "count": 3,
+        "latestDate": "2025-09-28"
+      }
+    },
+    "broccoli": {
+      "Coles": {
+        "display": "$3.75/kg",
+        "count": 2,
+        "latestDate": "2025-10-10"
+      },
+      "Woolies": {
+        "display": "$3.90/kg",
+        "count": 1,
+        "latestDate": "2025-08-15"
+      }
+    },
+    "broccolini": {
+      "Woolies": {
+        "display": "$2.30/ea",
+        "count": 24,
+        "latestDate": "2025-10-31"
+      }
+    },
+    "capsicum": {
+      "Coles": {
+        "display": "$5.90/kg",
+        "count": 2,
+        "latestDate": "2025-10-10"
+      },
+      "Woolies": {
+        "display": "$6.90/kg",
+        "count": 22,
+        "latestDate": "2025-10-31"
+      }
+    },
+    "cherry_tomatoes": {
+      "Coles": {
+        "display": "$3.00/ea",
+        "count": 1,
+        "latestDate": "2025-10-24"
+      },
+      "Woolies": {
+        "display": "$3.00/ea",
+        "count": 7,
+        "latestDate": "2025-11-20"
+      }
+    },
+    "chicken_breast": {
+      "Coles": {
+        "display": "$16.65/ea",
+        "count": 6,
+        "latestDate": "2025-10-31"
+      },
+      "Woolies": {
+        "display": "$15.00/ea",
+        "count": 16,
+        "latestDate": "2025-09-28"
+      }
+    },
+    "chobani": {
+      "Coles": {
+        "display": "$7.90/ea",
+        "count": 5,
+        "latestDate": "2025-12-14"
+      },
+      "Woolies": {
+        "display": "$7.90/ea",
+        "count": 22,
+        "latestDate": "2025-12-28"
+      }
+    },
+    "citrus_aromatics": {
+      "Coles": {
+        "display": "$1.25/ea",
+        "count": 3,
+        "latestDate": "2025-12-22"
+      },
+      "Woolies": {
+        "display": "$4.25/ea",
+        "count": 20,
+        "latestDate": "2025-12-28"
+      }
+    },
+    "coffee_beans": {
+      "Woolies": {
+        "display": "$28.00/ea",
+        "count": 5,
+        "latestDate": "2025-11-13"
+      }
+    },
+    "cucumber": {
+      "Coles": {
+        "display": "$4.90/kg",
+        "count": 7,
+        "latestDate": "2025-12-22"
+      },
+      "Woolies": {
+        "display": "$5.90/kg",
+        "count": 20,
+        "latestDate": "2025-11-27"
+      }
+    },
+    "edamame": {
+      "Woolies": {
+        "display": "$2.50/ea",
+        "count": 5,
+        "latestDate": "2025-10-24"
+      }
+    },
+    "egg_whites": {
+      "Coles": {
+        "display": "$11.60/ea",
+        "count": 3,
+        "latestDate": "2025-10-31"
+      },
+      "Woolies": {
+        "display": "$10.75/ea",
+        "count": 6,
+        "latestDate": "2025-12-28"
+      }
+    },
+    "evoo": {
+      "Coles": {
+        "display": "$13.00/ea",
+        "count": 1,
+        "latestDate": "2025-10-03"
+      },
+      "Woolies": {
+        "display": "$8.00/ea",
+        "count": 1,
+        "latestDate": "2025-08-15"
+      }
+    },
+    "fresh_herbs": {
+      "Woolies": {
+        "display": "$3.20/ea",
+        "count": 8,
+        "latestDate": "2025-10-17"
+      }
+    },
+    "jasmine_rice": {
+      "Coles": {
+        "display": "$2.75/ea",
+        "count": 2,
+        "latestDate": "2025-12-30"
+      },
+      "Woolies": {
+        "display": "$2.75/ea",
+        "count": 9,
+        "latestDate": "2025-11-27"
+      }
+    },
+    "mushrooms": {
+      "Coles": {
+        "display": "$12.50/kg",
+        "count": 1,
+        "latestDate": "2025-10-05"
+      },
+      "Woolies": {
+        "display": "$11.50/kg",
+        "count": 27,
+        "latestDate": "2025-11-20"
+      }
+    },
+    "paper_towel": {
+      "Coles": {
+        "display": "$2.62/ea",
+        "count": 2,
+        "latestDate": "2025-12-22"
+      },
+      "Woolies": {
+        "display": "$2.15/ea",
+        "count": 5,
+        "latestDate": "2025-12-28"
+      }
+    },
+    "purple_cabbage": {
+      "Woolies": {
+        "display": "$3.40/ea",
+        "count": 3,
+        "latestDate": "2025-04-12"
+      }
+    },
+    "sirena_tuna": {
+      "Coles": {
+        "display": "$3.70/ea",
+        "count": 8,
+        "latestDate": "2025-12-07"
+      },
+      "Woolies": {
+        "display": "$2.95/ea",
+        "count": 15,
+        "latestDate": "2025-11-13"
+      }
+    },
+    "sweet_corn": {
+      "Coles": {
+        "display": "$2.20/ea",
+        "count": 1,
+        "latestDate": "2025-08-08"
+      },
+      "Woolies": {
+        "display": "$2.20/ea",
+        "count": 2,
+        "latestDate": "2025-07-04"
+      }
+    },
+    "tiger_prawns": {
+      "Woolies": {
+        "display": "$6.12/ea",
+        "count": 2,
+        "latestDate": "2025-11-27"
+      }
+    },
+    "toilet_paper": {
+      "Woolies": {
+        "display": "$10.00/ea",
+        "count": 14,
+        "latestDate": "2025-12-28"
+      }
+    },
+    "tomatoes_crushed": {
+      "Coles": {
+        "display": "$2.25/ea",
+        "count": 1,
+        "latestDate": "2025-08-08"
+      },
+      "Woolies": {
+        "display": "$2.70/ea",
+        "count": 7,
+        "latestDate": "2025-09-28"
+      }
+    },
+    "turkey_mince": {
+      "Woolies": {
+        "display": "$9.00/ea",
+        "count": 6,
+        "latestDate": "2025-10-31"
+      }
+    },
+    "whole_eggs": {
+      "Coles": {
+        "display": "$6.50/ea",
+        "count": 1,
+        "latestDate": "2025-12-17"
+      },
+      "Woolies": {
+        "display": "$6.50/ea",
+        "count": 9,
+        "latestDate": "2025-12-28"
+      }
+    },
+    "wrap_gf": {
+      "Woolies": {
+        "display": "$2.40/ea",
+        "count": 9,
+        "latestDate": "2025-11-06"
+      }
+    },
+    "zucchini": {
+      "Woolies": {
+        "display": "$3.90/kg",
+        "count": 19,
+        "latestDate": "2025-12-28"
+      }
+    }
+  },
+  "liveSpecialsMap": {
+    "evoo": {
+      "store": "Coles",
+      "product": "La Espanola Extra Virgin Olive Oil 1L",
+      "price": "$13.00",
+      "was": "$26.00",
+      "discount": "50% off",
+      "discountVal": 50,
+      "unitPrice": "$1.30/100mL"
+    },
+    "atlantic_salmon": {
+      "store": "Coles",
+      "product": "Tassal Frozen Salmon Portions 500g",
+      "price": "$16.00",
+      "was": "$22.00",
+      "discount": "27% off",
+      "discountVal": 27,
+      "unitPrice": "$32.00/1kg"
+    }
+  },
+  "specialsStockpiles": [
+    {
+      "store": "Coles",
+      "name": "La Espanola Extra Virgin Olive Oil 1L ($13.00, was $26.00)",
+      "deal": "50% off \u2022 $1.30/100mL"
+    },
+    {
+      "store": "Coles",
+      "name": "Cobram Estate Ultra Premium Coratina Extra Virgin Olive Oil 500mL ($15.00, was $30.00)",
+      "deal": "50% off \u2022 $3.00/100mL"
+    },
+    {
+      "store": "Coles",
+      "name": "Cobram Ultra Premium Picual Extra Virgin Olive Oil 500mL ($15.00, was $30.00)",
+      "deal": "50% off \u2022 $3.00/100mL"
+    },
+    {
+      "store": "Coles",
+      "name": "Moro Primero Extra Virgin Olive Oil 4L ($45.00, was $65.00)",
+      "deal": "31% off \u2022 $1.13/100mL"
+    },
+    {
+      "store": "Coles",
+      "name": "Tassal Frozen Salmon Portions 500g ($16.00, was $22.00)",
+      "deal": "27% off \u2022 $32.00/1kg"
+    },
+    {
+      "store": "Coles",
+      "name": "Coles Tasmanian Salmon Portion Skin On 200g ($10.00)",
+      "deal": "Special \u2022 $50.00/1kg"
+    },
+    {
+      "store": "Coles",
+      "name": "20x Flybuys Points \u2014 Apple Gift Cards (In-Store, limit 5/day)",
+      "deal": "30 Dec \u2013 5 Jan"
+    },
+    {
+      "store": "Woolworths",
+      "name": "Live Specials Unavailable (0 returned) \u2014 Check In-Store",
+      "deal": "2026-12-28 Note"
+    },
+    {
+      "store": "Coles",
+      "name": "Chobani Greek Yoghurt Natural 907g (Receipt Median $7.90)",
+      "deal": "Core Staple"
+    },
+    {
+      "store": "Coles",
+      "name": "Grinders Espresso Coffee Beans 1kg",
+      "deal": "Stockpile Watch"
+    },
+    {
+      "store": "Coles",
+      "name": "Quilton / Vevelle 3 Ply Toilet Paper 24 pack",
+      "deal": "Stockpile Watch"
+    }
+  ]
+}
