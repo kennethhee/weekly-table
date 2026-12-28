@@ -852,11 +852,11 @@
       box-shadow: 0 1px 3px rgba(0,0,0,0.06);
     }
 
-    /* 7-Day Calendar Grid (Subgrid-aligned rows across all 7 days) */
+    /* 7-Day Calendar Grid (Clean 3-row subgrid: Header + Lunch + Dinner) */
     .calendar-grid-7 {
       display: grid;
-      grid-template-columns: repeat(7, minmax(156px, 1fr));
-      grid-template-rows: auto auto 1fr 1fr auto;
+      grid-template-columns: repeat(7, minmax(132px, 1fr));
+      grid-template-rows: auto 1fr 1fr;
       overflow-x: auto;
       overscroll-behavior-inline: contain;
       scrollbar-gutter: stable;
@@ -867,15 +867,17 @@
     }
 
     .calendar-col {
-      grid-row: span 5;
+      grid-row: span 3;
       display: grid;
-      /* Same-cascade fallback before subgrid */
-      grid-template-rows: auto auto 1fr 1fr auto;
+      grid-template-rows: auto 1fr 1fr;
       grid-template-rows: subgrid;
       background: var(--surface);
       min-inline-size: 0;
       transition: background 0.15s ease;
     }
+    .cal-slot.clickable { cursor: pointer; }
+    .cal-slot.clickable:hover { background: rgba(67, 83, 64, 0.05); }
+    .cal-slot.is-empty .cal-slot-title { color: var(--text-muted); font-weight: 400; }
 
     .calendar-col.is-cook-day {
       background: #FAF8F2;
@@ -2148,16 +2150,14 @@
 
       <!-- Calendar Container -->
       <div class="calendar-wrapper">
-        <!-- Kitchen Rhythm Ribbon -->
-        <div class="calendar-ribbon">
+        <!-- Compact Daily Breakfast + Rhythm Strip -->
+        <div class="calendar-ribbon" id="calendar-ribbon-bar">
           <div class="ribbon-title">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
-            Weekly Kitchen Rhythm
+            <span id="ribbon-breakfast-summary">Daily Breakfast: Loading...</span>
           </div>
           <div class="ribbon-stats">
-            <span class="ribbon-stat-item">Cook Nights: <strong>Mon, Thu, Sat</strong></span>
-            <span class="ribbon-stat-item">Prep Sprint: <strong>Sunday (10m Glass-Bake)</strong></span>
-            <span class="ribbon-stat-item">Off / Reheat Nights: <strong>Tue, Wed, Fri, Sun</strong></span>
+            <span class="ribbon-stat-item">Tap any meal for full recipe</span>
           </div>
         </div>
 
@@ -3198,55 +3198,74 @@
       const p3 = (m3.profiles && m3.profiles[activeNutritionProfile]) || m3;
       const p4 = (m4.profiles && m4.profiles[activeNutritionProfile]) || m4;
 
+      const shortTitle = (raw) => {
+        if (!raw) return '—';
+        const s = raw
+          .replace(/^Nagi's\s+/i, '')
+          .replace(/^Nagi-Style\s+/i, '')
+          .replace(/\s+with\s+.*$/i, '')
+          .replace(/\s+&\s+Vetta SMART.*$/i, ' Pasta')
+          .replace(/\s+Glass Bake$/i, '')
+          .replace(/\s+Rice Bake$/i, ' Rice')
+          .replace(/\s+Skillet Braise$/i, '')
+          .replace(/\s+Pot$/i, '')
+          .replace(/High-Protein\s+/i, '')
+          .trim();
+        return s.length > 34 ? s.slice(0, 32).trim() + '…' : s;
+      };
+
+      const ribEl = document.getElementById('ribbon-breakfast-summary');
+      if (ribEl) {
+        ribEl.innerHTML = `Daily Breakfast: <strong>${escapeHtml(shortTitle(bOpt.title))}</strong> <span style="color:var(--text-muted); font-weight:400;">(${escapeHtml(pb.protein)} · ${escapeHtml(pb.cals)})</span>`;
+      }
+
+      const l1Short = shortTitle(m1.title);
+      const d3Short = shortTitle(m3.title);
+      const d4Short = shortTitle(m4.title);
+
       const days = [
         {
-          short: "MON 28/12", full: "Monday", status: "Poach & Marinate", isCook: true,
-          breakfast: { title: bOpt.title, proteinCat: bOpt.proteinCategory, portion: `${pb.protein} • ${pb.cals}` },
-          lunch: { title: "Flexible / Free Lunch", proteinCat: "Flexible", portion: "Off-work / light lunch", action: "Marinate Miso Salmon tonight (24h)" },
-          dinner: { title: m4.title, proteinCat: m4.proteinCategory, portion: `${p4.protein} • ${p4.cals}`, action: "Dinner 1 of 2 (keep Thu dressing separate)" }
+          short: "MON 28/12", full: "Monday", status: "Cook", isCook: true,
+          lunch: { title: "—", note: "Free lunch", cKey: null, idx: null, empty: true },
+          dinner: { title: d4Short, note: `${p4.protein} · Marinate salmon`, cKey: 'container_4', idx: selectedMeals.container_4 }
         },
         {
-          short: "TUE 29/12", full: "Tuesday", status: "Cook Pasta + Bake", isCook: true,
-          breakfast: { title: bOpt.title, proteinCat: bOpt.proteinCategory, portion: `${pb.protein} • ${pb.cals}` },
-          lunch: { title: m1.title, proteinCat: m1.proteinCategory, portion: `${p1.protein} • ${p1.cals}`, action: "Lunch 1 of 4 (batch Tue–Fri)" },
-          dinner: { title: m3.title, proteinCat: m3.proteinCategory, portion: `${p3.protein} • ${p3.cals}`, action: "Bake 180°C 15 mins (Dinner 1 of 2)" }
+          short: "TUE 29/12", full: "Tuesday", status: "Cook", isCook: true,
+          lunch: { title: l1Short, note: `${p1.protein} · Batch 1/4`, cKey: 'container_1', idx: selectedMeals.container_1 },
+          dinner: { title: d3Short, note: `${p3.protein} · Bake 15m`, cKey: 'container_3', idx: selectedMeals.container_3 }
         },
         {
-          short: "WED 30/12", full: "Wednesday", status: "Reheat Only", isCook: false,
-          breakfast: { title: bOpt.title, proteinCat: bOpt.proteinCategory, portion: `${pb.protein} • ${pb.cals}` },
-          lunch: { title: m1.title, proteinCat: m1.proteinCategory, portion: `${p1.protein} • ${p1.cals}`, action: "Lunch 2 of 4" },
-          dinner: { title: m3.title, proteinCat: m3.proteinCategory, portion: `${p3.protein} • ${p3.cals}`, action: "Dinner 2 of 2 (gentle warm)" }
+          short: "WED 30/12", full: "Wednesday", status: "Reheat", isCook: false,
+          lunch: { title: l1Short, note: `${p1.protein} · 2/4`, cKey: 'container_1', idx: selectedMeals.container_1 },
+          dinner: { title: d3Short, note: `${p3.protein} · Reheat`, cKey: 'container_3', idx: selectedMeals.container_3 }
         },
         {
-          short: "THU 31/12", full: "Thursday", status: "Toss Fresh", isCook: false,
-          breakfast: { title: bOpt.title, proteinCat: bOpt.proteinCategory, portion: `${pb.protein} • ${pb.cals}` },
-          lunch: { title: m1.title, proteinCat: m1.proteinCategory, portion: `${p1.protein} • ${p1.cals}`, action: "Lunch 3 of 4" },
-          dinner: { title: m4.title, proteinCat: m4.proteinCategory, portion: `${p4.protein} • ${p4.cals}`, action: "Dinner 2 of 2 (toss fresh with Nuoc Cham)" }
+          short: "THU 31/12", full: "Thursday", status: "Toss", isCook: false,
+          lunch: { title: l1Short, note: `${p1.protein} · 3/4`, cKey: 'container_1', idx: selectedMeals.container_1 },
+          dinner: { title: d4Short, note: `${p4.protein} · Toss fresh`, cKey: 'container_4', idx: selectedMeals.container_4 }
         },
         {
-          short: "FRI 01/01", full: "Friday", status: "New Year's Day", isCook: false,
-          breakfast: { title: bOpt.title, proteinCat: bOpt.proteinCategory, portion: `${pb.protein} • ${pb.cals}` },
-          lunch: { title: m1.title, proteinCat: m1.proteinCategory, portion: `${p1.protein} • ${p1.cals}`, action: "Final lunch portion (4 of 4)" },
-          dinner: { title: "Flexible / New Year's Day Dinner", proteinCat: "Flexible", portion: "Out / Leftovers", action: "Kitchen rest" }
+          short: "FRI 01/01", full: "Friday", status: "NYD", isCook: false,
+          lunch: { title: l1Short, note: `${p1.protein} · 4/4`, cKey: 'container_1', idx: selectedMeals.container_1 },
+          dinner: { title: "—", note: "Flexible", cKey: null, idx: null, empty: true }
         },
         {
           short: "SAT 02/01", full: "Saturday", status: "Weekend", isCook: false,
-          breakfast: { title: bOpt.title, proteinCat: bOpt.proteinCategory, portion: `${pb.protein} • ${pb.cals}` },
-          lunch: { title: "Weekend Flexible Lunch", proteinCat: "Flexible", portion: "Fresh / Out", action: "Weekend schedule" },
-          dinner: { title: "Weekend Flexible Dinner", proteinCat: "Flexible", portion: "Fresh / Out", action: "Weekend schedule" }
+          lunch: { title: "—", note: "Flexible", cKey: null, idx: null, empty: true },
+          dinner: { title: "—", note: "Flexible", cKey: null, idx: null, empty: true }
         },
         {
-          short: "SUN 03/01", full: "Sunday", status: "Prep Sprint", isCook: true,
-          breakfast: { title: bOpt.title, proteinCat: bOpt.proteinCategory, portion: `${pb.protein} • ${pb.cals}` },
-          lunch: { title: "Weekend Flexible Lunch", proteinCat: "Flexible", portion: "Balanced Fresh Bowl", action: "Shop & prep for next week" },
-          dinner: { title: "Sunday Kitchen Sprint & Reset", proteinCat: "Flexible", portion: "Balanced Fresh Bowl", action: "Next week's prep" }
+          short: "SUN 03/01", full: "Sunday", status: "Prep", isCook: true,
+          lunch: { title: "—", note: "Flexible", cKey: null, idx: null, empty: true },
+          dinner: { title: "Sunday Prep", note: "Next week", cKey: null, idx: null, empty: true }
         }
       ];
 
-      // Render 7-Day Card Grid (subgrid-aligned <article> day cards)
+      // Render ultra-clean 7-Day Card Grid (Header + Lunch + Dinner only)
       grid.innerHTML = days.map(d => {
-        const isDiversityOk = (d.breakfast.proteinCat !== d.lunch.proteinCat) && (d.lunch.proteinCat !== d.dinner.proteinCat) && (d.breakfast.proteinCat !== d.dinner.proteinCat);
-        const badgeType = d.short === 'SUN' ? 'prep' : (d.isCook ? 'cook' : 'reheat');
+        const badgeType = d.status === 'Prep' ? 'prep' : (d.isCook ? 'cook' : 'reheat');
+        const lunchClick = d.lunch.cKey ? `onclick="openMealModal(event, '${d.lunch.cKey}', ${d.lunch.idx})"` : '';
+        const dinnerClick = d.dinner.cKey ? `onclick="openMealModal(event, '${d.dinner.cKey}', ${d.dinner.idx})"` : '';
         return `
           <article class="calendar-col ${d.isCook ? 'is-cook-day' : ''}">
             <header class="col-header">
@@ -3255,56 +3274,31 @@
               <span class="col-status-badge ${badgeType}">${d.status}</span>
             </header>
 
-            <div class="cal-slot breakfast">
-              <div class="cal-slot-label">Breakfast (3-min)</div>
-              <div class="cal-slot-title">${d.breakfast.title}</div>
-              <div class="cal-slot-meta">${d.breakfast.portion}<br><span class="cal-slot-protein">${d.breakfast.proteinCat}</span></div>
-            </div>
-
-            <div class="cal-slot lunch">
+            <div class="cal-slot lunch ${d.lunch.cKey ? 'clickable' : ''} ${d.lunch.empty ? 'is-empty' : ''}" ${lunchClick}>
               <div class="cal-slot-label">Lunch</div>
-              <div class="cal-slot-title">${d.lunch.title}</div>
-              <div class="cal-slot-meta">${d.lunch.portion}<br><span class="cal-slot-protein">${d.lunch.proteinCat}</span></div>
+              <div class="cal-slot-title">${escapeHtml(d.lunch.title)}</div>
+              <div class="cal-slot-meta">${escapeHtml(d.lunch.note)}</div>
             </div>
 
-            <div class="cal-slot dinner">
+            <div class="cal-slot dinner ${d.dinner.cKey ? 'clickable' : ''} ${d.dinner.empty ? 'is-empty' : ''}" ${dinnerClick}>
               <div class="cal-slot-label">Dinner</div>
-              <div class="cal-slot-title">${d.dinner.title}</div>
-              <div class="cal-slot-meta">${d.dinner.portion}<br><span class="cal-slot-protein">${d.dinner.proteinCat}</span></div>
+              <div class="cal-slot-title">${escapeHtml(d.dinner.title)}</div>
+              <div class="cal-slot-meta">${escapeHtml(d.dinner.note)}</div>
             </div>
-
-            <footer class="cal-col-footer">
-              <span class="diversity-badge ${isDiversityOk ? '' : 'warn'}">
-                ${isDiversityOk ? '✓ 3 Distinct Proteins' : '⚠ Overlapping Protein'}
-              </span>
-            </footer>
           </article>
         `;
       }).join('');
 
-      // Render Planner Table View
+      // Render Compact Planner Table View (matches 5-column thead)
       tableBody.innerHTML = days.map(d => {
-        const isDiversityOk = (d.breakfast.proteinCat !== d.lunch.proteinCat) && (d.lunch.proteinCat !== d.dinner.proteinCat) && (d.breakfast.proteinCat !== d.dinner.proteinCat);
-        const badgeType = d.short === 'SUN' ? 'prep' : (d.isCook ? 'cook' : 'reheat');
+        const badgeType = d.status === 'Prep' ? 'prep' : (d.isCook ? 'cook' : 'reheat');
         return `
         <tr>
-          <td class="table-day-cell">${d.full}</td>
+          <td class="table-day-cell">${d.short}</td>
           <td><span class="status-pill ${badgeType}">${d.status}</span></td>
-          <td>
-            <strong>${d.breakfast.title}</strong>
-            <div style="font-size:11px; color:var(--text-muted);">${d.breakfast.portion} (${d.breakfast.proteinCat})</div>
-          </td>
-          <td>
-            <strong>${d.lunch.title}</strong>
-            <div style="font-size:11px; color:var(--text-muted);">${d.lunch.portion} (${d.lunch.proteinCat})</div>
-          </td>
-          <td>
-            <strong>${d.dinner.title}</strong>
-            <div style="font-size:11px; color:var(--text-muted);">${d.dinner.portion} (${d.dinner.proteinCat})</div>
-          </td>
-          <td>
-            <span class="diversity-badge ${isDiversityOk ? '' : 'warn'}">${isDiversityOk ? '✓ Distinct' : '⚠ Overlap'} (${d.breakfast.proteinCat} / ${d.lunch.proteinCat} / ${d.dinner.proteinCat})</span>
-          </td>
+          <td><strong>${escapeHtml(d.lunch.title)}</strong></td>
+          <td><strong>${escapeHtml(d.dinner.title)}</strong></td>
+          <td style="font-size:12px; color:var(--text-muted);">${escapeHtml(d.dinner.note)}</td>
         </tr>
       `;
       }).join('');
