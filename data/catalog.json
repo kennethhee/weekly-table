@@ -622,7 +622,7 @@
           ],
           "ingredients": [
             "600g Woolworths/Coles RSPCA Chicken Breast Fillets (poached & shredded)",
-            "375g Vetta SMART High Protein Spirals Pasta (1 full 375g pack, dry \u2014 note: contains gluten)",
+            "375g Vetta SMART High Protein Spirals Pasta (1 full 375g pack, dry)",
             "240g Chobani Whole Milk Plain Greek Yogurt (room temperature for silky sauce)",
             "300g fresh cherry tomatoes (halved)",
             "160g fresh baby spinach leaves",
@@ -809,7 +809,7 @@
               "fatNum": 8.3,
               "calsNum": 418,
               "servings": 1,
-              "portionTip": "Toss 55g dry Vetta SMART Protein Spirals with 115g shredded poached chicken, blistered cherry tomatoes, wilted baby spinach, and 50g Tuscan Chobani sauce (swap to GF pasta if avoiding gluten).",
+              "portionTip": "Toss 55g dry Vetta SMART Protein Spirals with 115g shredded poached chicken, blistered cherry tomatoes, wilted baby spinach, and 50g Tuscan Chobani sauce.",
               "auditBreakdown": [
                 {
                   "name": "Chicken Breast, skinless, raw (Coles/Woolworths RSPCA)",
@@ -3157,14 +3157,14 @@
               "source": "FSANZ AFCD F007328"
             },
             {
-              "name": "Simson's / Helga's Gluten-Free Wrap (per 100g ~ 2 wraps)",
+              "name": "High-Fibre / Wholegrain Wrap (Simson's / Helga's, per 100g ~ 2 wraps)",
               "grams": 200,
               "protein": 8.4,
               "carbs": 96.0,
               "fiber": 10.4,
               "fat": 13.6,
               "cals": 560.0,
-              "source": "Simson's / BFree NIP"
+              "source": "Simson's / Helga's NIP"
             },
             {
               "name": "Red / Purple Cabbage, raw shredded",
@@ -3243,14 +3243,14 @@
                   "source": "FSANZ AFCD F007328"
                 },
                 {
-                  "name": "Simson's / Helga's Gluten-Free Wrap (per 100g ~ 2 wraps)",
+                  "name": "High-Fibre / Wholegrain Wrap (Simson's / Helga's, per 100g ~ 2 wraps)",
                   "grams": 200,
                   "protein": 8.4,
                   "carbs": 96.0,
                   "fiber": 10.4,
                   "fat": 13.6,
                   "cals": 560.0,
-                  "source": "Simson's / BFree NIP"
+                  "source": "Simson's / Helga's NIP"
                 },
                 {
                   "name": "Red / Purple Cabbage, raw shredded",
@@ -3329,14 +3329,14 @@
                   "source": "FSANZ AFCD F007328"
                 },
                 {
-                  "name": "Simson's / Helga's Gluten-Free Wrap (per 100g ~ 2 wraps)",
+                  "name": "High-Fibre / Wholegrain Wrap (Simson's / Helga's, per 100g ~ 2 wraps)",
                   "grams": 50,
                   "protein": 2.1,
                   "carbs": 24.0,
                   "fiber": 2.6,
                   "fat": 3.4,
                   "cals": 140.0,
-                  "source": "Simson's / BFree NIP"
+                  "source": "Simson's / Helga's NIP"
                 },
                 {
                   "name": "Red / Purple Cabbage, raw shredded",
@@ -3438,14 +3438,14 @@
               "source": "FSANZ AFCD F002258 / Pack NIP"
             },
             {
-              "name": "Simson's / Helga's Gluten-Free Wrap (per 100g ~ 2 wraps)",
+              "name": "High-Fibre / Wholegrain Wrap (Simson's / Helga's, per 100g ~ 2 wraps)",
               "grams": 200,
               "protein": 8.4,
               "carbs": 96.0,
               "fiber": 10.4,
               "fat": 13.6,
               "cals": 560.0,
-              "source": "Simson's / BFree NIP"
+              "source": "Simson's / Helga's NIP"
             },
             {
               "name": "Red / Purple Cabbage, raw shredded",
@@ -3514,14 +3514,14 @@
                   "source": "FSANZ AFCD F002258 / Pack NIP"
                 },
                 {
-                  "name": "Simson's / Helga's Gluten-Free Wrap (per 100g ~ 2 wraps)",
+                  "name": "High-Fibre / Wholegrain Wrap (Simson's / Helga's, per 100g ~ 2 wraps)",
                   "grams": 200,
                   "protein": 8.4,
                   "carbs": 96.0,
                   "fiber": 10.4,
                   "fat": 13.6,
                   "cals": 560.0,
-                  "source": "Simson's / BFree NIP"
+                  "source": "Simson's / Helga's NIP"
                 },
                 {
                   "name": "Red / Purple Cabbage, raw shredded",
@@ -3590,14 +3590,14 @@
                   "source": "FSANZ AFCD F002258 / Pack NIP"
                 },
                 {
-                  "name": "Simson's / Helga's Gluten-Free Wrap (per 100g ~ 2 wraps)",
+                  "name": "High-Fibre / Wholegrain Wrap (Simson's / Helga's, per 100g ~ 2 wraps)",
                   "grams": 50,
                   "protein": 2.1,
                   "carbs": 24.0,
                   "fiber": 2.6,
                   "fat": 3.4,
                   "cals": 140.0,
-                  "source": "Simson's / BFree NIP"
+                  "source": "Simson's / Helga's NIP"
                 },
                 {
                   "name": "Red / Purple Cabbage, raw shredded",
@@ -3690,14 +3690,14 @@
               "source": "FSANZ AFCD F007328"
             },
             {
-              "name": "Simson's / Helga's Gluten-Free Wrap (per 100g ~ 2 wraps)",
+              "name": "High-Fibre / Wholegrain Wrap (Simson's / Helga's, per 100g ~ 2 wraps)",
               "grams": 200,
               "protein": 8.4,
               "carbs": 96.0,
               "fiber": 10.4,
               "fat": 13.6,
               "cals": 560.0,
-              "source": "Simson's / BFree NIP"
+              "source": "Simson's / Helga's NIP"
             },
             {
               "name": "Lebanese Cucumber, fresh unpeeled",
@@ -3776,14 +3776,14 @@
                   "source": "FSANZ AFCD F007328"
                 },
                 {
-                  "name": "Simson's / Helga's Gluten-Free Wrap (per 100g ~ 2 wraps)",
+                  "name": "High-Fibre / Wholegrain Wrap (Simson's / Helga's, per 100g ~ 2 wraps)",
                   "grams": 200,
                   "protein": 8.4,
                   "carbs": 96.0,
                   "fiber": 10.4,
                   "fat": 13.6,
                   "cals": 560.0,
-                  "source": "Simson's / BFree NIP"
+                  "source": "Simson's / Helga's NIP"
                 },
                 {
                   "name": "Lebanese Cucumber, fresh unpeeled",
@@ -3862,14 +3862,14 @@
                   "source": "FSANZ AFCD F007328"
                 },
                 {
-                  "name": "Simson's / Helga's Gluten-Free Wrap (per 100g ~ 2 wraps)",
+                  "name": "High-Fibre / Wholegrain Wrap (Simson's / Helga's, per 100g ~ 2 wraps)",
                   "grams": 50,
                   "protein": 2.1,
                   "carbs": 24.0,
                   "fiber": 2.6,
                   "fat": 3.4,
                   "cals": 140.0,
-                  "source": "Simson's / BFree NIP"
+                  "source": "Simson's / Helga's NIP"
                 },
                 {
                   "name": "Lebanese Cucumber, fresh unpeeled",
@@ -3971,14 +3971,14 @@
               "source": "Ingham's NIP / FSANZ F008901"
             },
             {
-              "name": "Simson's / Helga's Gluten-Free Wrap (per 100g ~ 2 wraps)",
+              "name": "High-Fibre / Wholegrain Wrap (Simson's / Helga's, per 100g ~ 2 wraps)",
               "grams": 200,
               "protein": 8.4,
               "carbs": 96.0,
               "fiber": 10.4,
               "fat": 13.6,
               "cals": 560.0,
-              "source": "Simson's / BFree NIP"
+              "source": "Simson's / Helga's NIP"
             },
             {
               "name": "Red / Purple Cabbage, raw shredded",
@@ -4047,14 +4047,14 @@
                   "source": "Ingham's NIP / FSANZ F008901"
                 },
                 {
-                  "name": "Simson's / Helga's Gluten-Free Wrap (per 100g ~ 2 wraps)",
+                  "name": "High-Fibre / Wholegrain Wrap (Simson's / Helga's, per 100g ~ 2 wraps)",
                   "grams": 200,
                   "protein": 8.4,
                   "carbs": 96.0,
                   "fiber": 10.4,
                   "fat": 13.6,
                   "cals": 560.0,
-                  "source": "Simson's / BFree NIP"
+                  "source": "Simson's / Helga's NIP"
                 },
                 {
                   "name": "Red / Purple Cabbage, raw shredded",
@@ -4123,14 +4123,14 @@
                   "source": "Ingham's NIP / FSANZ F008901"
                 },
                 {
-                  "name": "Simson's / Helga's Gluten-Free Wrap (per 100g ~ 2 wraps)",
+                  "name": "High-Fibre / Wholegrain Wrap (Simson's / Helga's, per 100g ~ 2 wraps)",
                   "grams": 50,
                   "protein": 2.1,
                   "carbs": 24.0,
                   "fiber": 2.6,
                   "fat": 3.4,
                   "cals": 140.0,
-                  "source": "Simson's / BFree NIP"
+                  "source": "Simson's / Helga's NIP"
                 },
                 {
                   "name": "Red / Purple Cabbage, raw shredded",

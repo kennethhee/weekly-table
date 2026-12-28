@@ -640,7 +640,7 @@ RECIPE_SPECS = {
             ]
         ],
         "deficit_servings": 1,
-        "deficit_portion_tip": "Toss 55g dry Vetta SMART Protein Spirals with 115g shredded poached chicken, blistered cherry tomatoes, wilted baby spinach, and 50g Tuscan Chobani sauce (swap to GF pasta if avoiding gluten).",
+        "deficit_portion_tip": "Toss 55g dry Vetta SMART Protein Spirals with 115g shredded poached chicken, blistered cherry tomatoes, wilted baby spinach, and 50g Tuscan Chobani sauce.",
         "deficit_ingredients_raw": [
             [
                 "chicken_breast_raw",
@@ -673,7 +673,7 @@ RECIPE_SPECS = {
         ],
         "ingredient_display": [
             "600g Woolworths/Coles RSPCA Chicken Breast Fillets (poached & shredded)",
-            "375g Vetta SMART High Protein Spirals Pasta (1 full 375g pack, dry \u2014 note: contains gluten)",
+            "375g Vetta SMART High Protein Spirals Pasta (1 full 375g pack, dry)",
             "240g Chobani Whole Milk Plain Greek Yogurt (room temperature for silky sauce)",
             "300g fresh cherry tomatoes (halved)",
             "160g fresh baby spinach leaves",
@@ -2301,6 +2301,9 @@ def verify_all_invariants():
     inv5_errors = []
     c2_red_meat_count = 0
     for r_id, spec in RECIPE_SPECS.items():
+        ing_str = " ".join(spec["ingredient_display"]).lower()
+        raw_keys = [k for k, _ in spec["standard_ingredients_raw"]] + [k for k, _ in spec["deficit_ingredients_raw"]]
+
         # Check Cow Milk Dairy (only permitted is strained Chobani Greek Yogurt)
         if "cheddar" in ing_str or "cream" in ing_str or "cow milk" in ing_str:
             inv5_errors.append(f"{r_id}: Prohibited inflammatory dairy found!")
