@@ -691,97 +691,97 @@ RECIPE_SPECS = {
     },
     "c1_opt4": {
         "container": "container_1",
-        "title": "Persian Saffron-Turmeric Chicken, Chickpea & Zucchini Rice Glass Bake",
-        "cuisine": "Persian / RecipeTin Inspired",
+        "title": "Nagi-Style Italian Shredded Chicken & Vetta SMART Pasta Salad",
+        "cuisine": "Italian / RecipeTin Eats (Chilled Lunch)",
         "protein_category": "Poultry",
-        "special": "NEW \u2022 RecipeTin Eats Style",
-        "prep": "Direct-in-Glass Oven Bake",
-        "clinical": "Curcuminoid COX-2 Support & Soluble Fiber",
+        "special": "NEW \u2022 RecipeTin Eats Pasta Salad (Vetta SMART)",
+        "prep": "20-Min Stovetop & Chill (4 Servings)",
+        "clinical": "High-Protein Vetta Pasta, EVOO Oleocanthal & Crisp Polyphenol Veg",
         "flavor_multipliers": [
-            "Golden turmeric, cumin & cinnamon bloomed in EVOO",
-            "Sweet diced zucchini & burst cherry tomatoes",
-            "Hearty chickpeas absorbing fragrant Persian broth",
-            "Bright fresh lemon & mint finish"
+            "Nagi's hot-pasta dressing absorption trick (2/3 dressing tossed while hot)",
+            "Zesty EVOO, apple cider vinegar, Dijon mustard, garlic & oregano vinaigrette",
+            "Crisp sliced Lebanese cucumber, sweet cherry tomatoes & diced red capsicum",
+            "Briny Kalamata olives & torn fresh basil/parsley finish"
         ],
         "standard_servings": 4,
         "standard_ingredients_raw": [
             [
                 "chicken_breast_raw",
-                700
+                600
             ],
             [
-                "jasmine_rice_dry",
-                190
+                "vetta_protein_pasta_dry",
+                375
             ],
             [
-                "chickpeas_canned_drained",
-                240
+                "cherry_tomatoes",
+                300
             ],
             [
-                "zucchini_raw",
+                "cucumber_raw",
                 200
             ],
             [
-                "cherry_tomatoes",
-                180
+                "capsicum_raw",
+                200
             ],
             [
-                "bone_broth_chicken",
-                500
-            ],
-            [
-                "extra_virgin_olive_oil",
-                14
-            ]
-        ],
-        "deficit_servings": 1,
-        "deficit_portion_tip": "Assemble container with 140g raw chicken breast, 25g dry jasmine rice, 75g chickpeas, diced zucchini, cherry tomatoes, and 125ml golden Persian broth.",
-        "deficit_ingredients_raw": [
-            [
-                "chicken_breast_raw",
-                140
-            ],
-            [
-                "jasmine_rice_dry",
-                25
-            ],
-            [
-                "chickpeas_canned_drained",
-                75
-            ],
-            [
-                "zucchini_raw",
-                60
-            ],
-            [
-                "cherry_tomatoes",
+                "kalamata_olives",
                 50
             ],
             [
-                "bone_broth_chicken",
-                125
+                "extra_virgin_olive_oil",
+                28
+            ]
+        ],
+        "deficit_servings": 1,
+        "deficit_portion_tip": "Toss 55g dry Vetta SMART Protein Spirals with 115g shredded chicken, cherry tomatoes, cucumber, red capsicum, 10g olives, and 1 tsp Italian EVOO-Dijon dressing.",
+        "deficit_ingredients_raw": [
+            [
+                "chicken_breast_raw",
+                115
+            ],
+            [
+                "vetta_protein_pasta_dry",
+                55
+            ],
+            [
+                "cherry_tomatoes",
+                75
+            ],
+            [
+                "cucumber_raw",
+                60
+            ],
+            [
+                "capsicum_raw",
+                60
+            ],
+            [
+                "kalamata_olives",
+                10
             ],
             [
                 "extra_virgin_olive_oil",
-                3
+                5
             ]
         ],
         "ingredient_display": [
-            "700g Woolworths/Coles RSPCA Chicken Breast Fillets (4 x 175g portions)",
-            "190g SunRice Jasmine Fragrant White Rice (raw, ~1 cup)",
-            "240g canned chickpeas (rinsed & drained, 1 tin)",
-            "200g fresh green zucchini (diced)",
-            "180g fresh cherry tomatoes (halved)",
-            "500ml chicken bone broth",
-            "14g Cobram Estate Extra Virgin Olive Oil (1 tbsp)",
-            "1.5 tsp turmeric + 1.5 tsp ground cumin + 1/2 tsp ground cinnamon + 4 cloves garlic (minced) + 1 fresh lemon (juiced) + 1/4 cup fresh mint"
+            "600g Woolworths/Coles RSPCA Chicken Breast Fillets (poached & shredded)",
+            "375g Vetta SMART High Protein Spirals Pasta (1 full 375g pack, dry)",
+            "300g fresh cherry tomatoes (halved)",
+            "200g Lebanese cucumber (halved lengthwise & thinly sliced)",
+            "200g fresh red capsicum (diced)",
+            "50g pitted kalamata olives (roughly chopped)",
+            "28g Cobram Estate Extra Virgin Olive Oil (2 tbsp)",
+            "3 tbsp apple cider or red wine vinegar + 2 tsp Dijon mustard + 2 cloves garlic (minced) + 1.5 tsp dried oregano + 1/2 cup fresh parsley or basil + iodised salt + cracked black pepper"
         ],
         "method": [
-            "Line up 4 oven-safe glass meal prep containers. Divide 190g raw jasmine rice, 240g drained chickpeas, 200g diced zucchini, and 180g halved cherry tomatoes evenly across the base.",
-            "Warm 14g extra virgin olive oil in a saucepan and bloom 1.5 tsp turmeric, 1.5 tsp cumin, 1/2 tsp cinnamon, and 4 cloves minced garlic for 30 seconds, then whisk in 500ml chicken bone broth and bring to a boil.",
-            "Nestle 175g raw chicken breast into each container and pour 125ml golden spiced broth over each portion.",
-            "Seal tightly with foil and bake at 180\u00b0C fan-forced for 35 minutes until rice is fluffy and chicken hits 74\u00b0C.",
-            "Uncover, rest 10 minutes, and finish with fresh lemon juice and chopped mint before sealing."
+            "Poach 600g chicken breast fillets in lightly salted water with iodised salt for 12 minutes until cooked through (74\u00b0C), then shred with two forks and cool.",
+            "Boil 375g Vetta SMART High Protein Spirals pasta 1 minute past al dente (so it stays tender when chilled), then drain well.",
+            "Shake 28g extra virgin olive oil, 3 tbsp apple cider vinegar, 2 tsp Dijon mustard, 2 cloves minced garlic, 1.5 tsp dried oregano, iodised salt, and cracked black pepper in a jar.",
+            "Toss two-thirds of the Italian dressing through the hot drained pasta so it absorbs the flavor as it cools to room temperature.",
+            "Fold in the shredded chicken, 300g halved cherry tomatoes, 200g thinly sliced cucumber, 200g diced red capsicum, 50g chopped kalamata olives, remaining dressing, and torn fresh parsley or basil before chilling."
         ]
     },
     "c2_opt1": {
