@@ -1216,22 +1216,22 @@ RECIPE_SPECS = {
     },
     "c3_opt2": {
         "container": "container_3",
-        "title": "Korean Garlic-Tamari Crispy Barramundi with Edamame, Lentils & Bok Choy",
-        "cuisine": "Korean / RecipeTin Inspired",
-        "protein_category": "Australian Barramundi",
-        "special": "NEW \u2022 RecipeTin Eats Style",
-        "prep": "15-Min Pan-Sear (4 Servings)",
-        "clinical": "Lean fish protein & hormone-balancing greens",
+        "title": "Nagi's Miso-Marinated Baked Salmon with Edamame & Charred Bok Choy",
+        "cuisine": "Japanese / RecipeTin Eats",
+        "protein_category": "Tasmanian Salmon",
+        "special": "NEW \u2022 RecipeTin Eats Miso Salmon",
+        "prep": "15-Min Oven Bake (24h Marinate, 4 Servings)",
+        "clinical": "Omega-3 salmon, probiotic white miso & hormone-balancing greens",
         "flavor_multipliers": [
-            "Crisp-skinned barramundi brushed with garlic-ginger-tamari",
-            "Charred baby bok choy in savory skillet jus",
-            "Protein-rich shelled edamame & warm brown lentils",
-            "Fresh lime squeeze off-heat"
+            "Nagi's 4-ingredient white miso, mirin, sake & honey marinade (24-48h)",
+            "Scrape-off caramelization technique (180\u00b0C bake + 2-min grill finish)",
+            "Steamed jasmine rice studded with high-protein shelled edamame",
+            "Blistered baby bok choy & toasted sesame-shallot garnish"
         ],
         "standard_servings": 4,
         "standard_ingredients_raw": [
             [
-                "barramundi_raw",
+                "atlantic_salmon_raw",
                 600
             ],
             [
@@ -1239,8 +1239,8 @@ RECIPE_SPECS = {
                 240
             ],
             [
-                "brown_lentils_canned_drained",
-                240
+                "jasmine_rice_dry",
+                140
             ],
             [
                 "bok_choy_raw",
@@ -1252,23 +1252,23 @@ RECIPE_SPECS = {
             ]
         ],
         "deficit_servings": 1,
-        "deficit_portion_tip": "Plate 125g crispy barramundi over 65g edamame, 65g brown lentils, and charred baby bok choy.",
+        "deficit_portion_tip": "Bake 125g miso-marinated salmon fillet and serve with 25g dry jasmine rice, 75g shelled edamame, and 90g charred baby bok choy.",
         "deficit_ingredients_raw": [
             [
-                "barramundi_raw",
+                "atlantic_salmon_raw",
                 125
             ],
             [
                 "edamame_shelled",
-                65
+                75
             ],
             [
-                "brown_lentils_canned_drained",
-                65
+                "jasmine_rice_dry",
+                25
             ],
             [
                 "bok_choy_raw",
-                80
+                90
             ],
             [
                 "extra_virgin_olive_oil",
@@ -1276,19 +1276,18 @@ RECIPE_SPECS = {
             ]
         ],
         "ingredient_display": [
-            "600g Australian Barramundi Fillets (4 x 150g skin-on fillets)",
+            "600g Tasmanian Atlantic Salmon (4 x 150g skin-on fillets or 1 side of salmon)",
             "240g frozen shelled edamame beans (thawed)",
-            "240g canned brown lentils (rinsed & drained, 1 tin)",
+            "140g SunRice Jasmine Fragrant White Rice (dry, steamed)",
             "300g fresh baby bok choy (halved lengthwise)",
             "14g Cobram Estate Extra Virgin Olive Oil (1 tbsp)",
-            "3 tbsp gluten-free tamari + 1.5 tbsp grated ginger + 3 cloves garlic (minced) + 2 fresh limes (juiced)"
+            "3 tbsp white miso paste (Hikari) + 1.5 tbsp mirin + 1.5 tbsp sake (or rice vinegar) + 1 tbsp sugar or honey + 1 tsp toasted sesame seeds + sliced shallots + pinch iodised salt"
         ],
         "method": [
-            "Pat 600g barramundi fillets dry. Heat half the 14g extra virgin olive oil in a large skillet over medium-high heat and sear barramundi skin-side down for 4 minutes until crisp.",
-            "Flip barramundi and brush with a whisk of 3 tbsp gluten-free tamari, 1.5 tbsp grated ginger, and 3 cloves minced garlic; cook 2 minutes until flaky and transfer to warm plates.",
-            "Blister 300g halved bok choy in the remaining olive oil for 2 minutes until lightly charred.",
-            "Toss 240g shelled edamame and 240g drained brown lentils through the hot tamari-ginger pan juices for 1 minute.",
-            "Serve barramundi over the edamame-lentil base alongside bok choy and finish with fresh lime juice."
+            "Whisk 3 tbsp white miso paste, 1.5 tbsp mirin, 1.5 tbsp sake (or rice vinegar), and 1 tbsp sugar or honey until smooth. Coat 600g salmon evenly, wrap tightly, and refrigerate 24 to 48 hours.",
+            "Preheat oven to 180\u00b0C. Scrape excess marinade off the salmon (do not rinse) so it caramelizes without burning, place skin-side down on a lined tray, and bake 15 minutes until cooked through (>74\u00b0C), finishing under the grill for 1 to 2 minutes until golden.",
+            "Meanwhile, steam 140g jasmine rice with a pinch of iodised salt and fold 240g shelled edamame through the hot rice.",
+            "Quickly sear 300g halved bok choy in 14g extra virgin olive oil for 2 minutes until lightly charred. Plate the caramelized miso salmon over edamame rice alongside bok choy and garnish with toasted sesame seeds and shallots."
         ]
     },
     "c3_opt3": {
@@ -1542,87 +1541,96 @@ RECIPE_SPECS = {
     },
     "c4_opt2": {
         "container": "container_4",
-        "title": "Korean Sesame-Ginger Chicken Wraps with Crunchy Purple Cabbage & Cucumber Slaw",
-        "cuisine": "Korean / RecipeTin Inspired",
+        "title": "Nagi's Vietnamese Shredded Chicken Salad with Nuoc Cham Dressing",
+        "cuisine": "Vietnamese / RecipeTin Eats (2 Dinners)",
         "protein_category": "Poultry",
-        "special": "NEW \u2022 RecipeTin Eats Style",
-        "prep": "12-Min Skillet Wraps (4 Servings)",
-        "clinical": "Soothing ginger & crunchy antioxidant cabbage",
+        "special": "NEW \u2022 RecipeTin Eats 2-Dinner Salad",
+        "prep": "15-Min Poach & Toss (4 Servings)",
+        "clinical": "Crunchy antioxidant cabbage, fresh herbs & anti-inflammatory olive oil",
         "flavor_multipliers": [
-            "High-heat seared chicken glazed in GF tamari, ginger & garlic",
-            "Crisp lime-dressed purple cabbage & Lebanese cucumber slaw",
-            "Creamy sliced Hass avocado",
-            "Fresh coriander & toasted sesame finish"
+            "Authentic Nagi Nuoc Cham dressing (fish sauce, lime, rice vinegar, garlic & mild chili)",
+            "Cold-pressed EVOO swap for anti-inflammatory dressing base",
+            "Generous fresh mint, coriander & crunchy shredded cabbage",
+            "Toasted crushed walnuts/peanuts & shelled edamame for extra crunch & fibre"
         ],
         "standard_servings": 4,
         "standard_ingredients_raw": [
             [
                 "chicken_breast_raw",
-                650
+                700
             ],
             [
-                "wrap_gluten_free",
+                "edamame_shelled",
                 200
             ],
             [
                 "purple_cabbage_raw",
-                240
+                320
             ],
             [
                 "cucumber_raw",
+                200
+            ],
+            [
+                "capsicum_raw",
                 160
             ],
             [
-                "avocado_fresh",
-                120
+                "walnuts_raw",
+                40
             ],
             [
                 "extra_virgin_olive_oil",
-                14
+                21
             ]
         ],
         "deficit_servings": 1,
-        "deficit_portion_tip": "Build 1 gluten-free wrap with 135g Korean ginger chicken, crunchy purple cabbage-cucumber slaw, and 25g avocado.",
+        "deficit_portion_tip": "Toss 140g shredded poached chicken with 60g edamame, 90g shredded cabbage, cucumber, capsicum, fresh mint & coriander, 8g crushed nuts, and 1 tsp Nuoc Cham dressing.",
         "deficit_ingredients_raw": [
             [
                 "chicken_breast_raw",
-                135
+                140
             ],
             [
-                "wrap_gluten_free",
-                50
+                "edamame_shelled",
+                60
             ],
             [
                 "purple_cabbage_raw",
-                75
+                90
             ],
             [
                 "cucumber_raw",
-                50
+                60
             ],
             [
-                "avocado_fresh",
-                25
+                "capsicum_raw",
+                45
+            ],
+            [
+                "walnuts_raw",
+                8
             ],
             [
                 "extra_virgin_olive_oil",
-                3
+                4
             ]
         ],
         "ingredient_display": [
-            "650g Woolworths/Coles RSPCA Chicken Breast Fillets (thinly sliced)",
-            "200g Simson's / Helga's Gluten-Free Wraps (4 wraps x 50g)",
-            "240g fresh red / purple cabbage (finely shredded)",
-            "160g Lebanese cucumber (julienned)",
-            "120g Hass avocado (sliced)",
-            "14g Cobram Estate Extra Virgin Olive Oil (1 tbsp)",
-            "2.5 tbsp gluten-free tamari + 1.5 tbsp grated ginger + 3 cloves garlic (minced) + 2 fresh limes (juiced) + 1/3 cup fresh coriander"
+            "700g Woolworths/Coles RSPCA Chicken Breast Fillets (poached & shredded \u2014 or freshly roasted)",
+            "200g frozen shelled edamame beans (thawed for extra fibre & plant protein)",
+            "320g finely shredded wombok / purple cabbage",
+            "200g Lebanese cucumber (halved & thinly sliced)",
+            "160g fresh red capsicum (thinly julienned)",
+            "40g toasted crushed walnuts or unsalted roasted peanuts",
+            "21g Cobram Estate Extra Virgin Olive Oil (1.5 tbsp)",
+            "3 tbsp fish sauce + 2 tbsp fresh lime juice + 2 tbsp rice vinegar + 1 tsp honey + 2 cloves garlic (minced) + 1/2 tsp mild red chili + 1/2 cup fresh mint + 1/2 cup fresh coriander + pinch iodised salt"
         ],
         "method": [
-            "Toss 240g shredded purple cabbage and 160g julienned cucumber with half the fresh lime juice and chopped coriander for a crisp slaw.",
-            "Heat 14g extra virgin olive oil in a wide skillet over high heat. Sear 650g chicken strips with 3 cloves minced garlic and 1.5 tbsp grated ginger for 4 minutes until golden.",
-            "Splash in 2.5 tbsp gluten-free tamari and cook 1 minute until glossy; remove from heat and finish with remaining lime juice.",
-            "Warm 4 gluten-free wraps, load with crunchy cabbage slaw, sliced avocado, and sizzling Korean chicken, and roll tightly."
+            "Poach 700g chicken breast fillets in lightly salted water with a pinch of iodised salt for 12 minutes until cooked through (74\u00b0C), then shred finely with two forks and cool.",
+            "Whisk 21g extra virgin olive oil, 3 tbsp fish sauce, 2 tbsp fresh lime juice, 2 tbsp rice vinegar, 1 tsp honey, 2 cloves minced garlic, and 1/2 tsp mild red chili in a jar to make Nagi's Nuoc Cham dressing.",
+            "In a large bowl, combine 320g finely shredded cabbage, 200g sliced cucumber, 160g julienned red capsicum, 200g shelled edamame, chopped fresh mint, and fresh coriander.",
+            "Keep the salad, shredded chicken, and Nuoc Cham dressing chilled separately for night 2 so it stays crisp; toss each dinner's portion with dressing and scatter 40g crushed walnuts or peanuts right before serving."
         ]
     },
     "c4_opt3": {
