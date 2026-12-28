@@ -402,7 +402,7 @@ RECIPE_SPECS = {
         "protein_category": "Poultry",
         "special": "Last Week's Pick (Repeat)",
         "prep": "Zero Pots / Pans (Direct Bake)",
-        "clinical": "Soluble Fiber & Anti-Inflammatory",
+        "clinical": "Filling fibre & anti-inflammatory olive oil",
         "flavor_multipliers": [
             "Bloomed Greek oregano and turmeric in warm EVOO",
             "Boiling chicken bone broth fond absorption",
@@ -506,7 +506,7 @@ RECIPE_SPECS = {
         "protein_category": "Poultry",
         "special": "NEW \u2022 RecipeTin Eats Style",
         "prep": "Direct-in-Glass Oven Bake",
-        "clinical": "Gingerol COX-2 Relief & Cruciferous DIM",
+        "clinical": "Soothing ginger & hormone-balancing greens",
         "flavor_multipliers": [
             "Zesty citrus-pepper, GF tamari & grated ginger bone broth",
             "Sweet diced red capsicum & high-protein shelled edamame",
@@ -601,7 +601,7 @@ RECIPE_SPECS = {
         "protein_category": "Poultry",
         "special": "NEW \u2022 Custom Off-Work Lunch (Vetta SMART)",
         "prep": "20-Min Stovetop Skillet (4 Servings)",
-        "clinical": "High-Protein (24.9g/100g Vetta), Cooked Tomato Lycopene & Probiotic Yogurt",
+        "clinical": "High-protein pasta, cooked tomatoes & gut-friendly yogurt",
         "flavor_multipliers": [
             "Juicy broth-poached & shredded RSPCA chicken breast",
             "Blistered cherry tomatoes, roasted garlic & Tuscan oregano in EVOO",
@@ -696,7 +696,7 @@ RECIPE_SPECS = {
         "protein_category": "Poultry",
         "special": "NEW \u2022 RecipeTin Eats Pasta Salad (Vetta SMART)",
         "prep": "20-Min Stovetop & Chill (4 Servings)",
-        "clinical": "High-Protein Vetta Pasta, EVOO Oleocanthal & Crisp Polyphenol Veg",
+        "clinical": "High-protein pasta, olive oil & crisp antioxidant veg",
         "flavor_multipliers": [
             "Nagi's hot-pasta dressing absorption trick (2/3 dressing tossed while hot)",
             "Zesty EVOO, apple cider vinegar, Dijon mustard, garlic & oregano vinaigrette",
@@ -791,7 +791,7 @@ RECIPE_SPECS = {
         "protein_category": "Grass-Fed Beef",
         "special": "Last Week's Pick (Repeat)",
         "prep": "Dutch Oven Slow Braise",
-        "clinical": "Heme Iron & Connective Collagen Support",
+        "clinical": "Iron-rich lean beef & slow-simmered broth",
         "flavor_multipliers": [
             "Deep Maillard sear on grass-fed beef chuck in EVOO",
             "Caramelized aromatics deglazed with rich chicken bone broth",
@@ -888,7 +888,7 @@ RECIPE_SPECS = {
         "protein_category": "Grass-Fed Beef",
         "special": "NEW \u2022 RecipeTin Eats Style",
         "prep": "One-Pot Batch Braise (6 Servings)",
-        "clinical": "Gingerol Anti-Inflammatory & Cruciferous DIM",
+        "clinical": "Soothing ginger & hormone-balancing greens",
         "flavor_multipliers": [
             "Fragrant pho-inspired ginger, cinnamon & GF tamari braise",
             "Slow-braised grass-fed beef chuck & savory cup mushrooms",
@@ -974,7 +974,7 @@ RECIPE_SPECS = {
         "protein_category": "Turkey / Game",
         "special": "NEW \u2022 RecipeTin Eats Style",
         "prep": "One-Pot Batch Braise (6 Servings)",
-        "clinical": "Lean Turkey Protein & High-Folate Greens",
+        "clinical": "Lean turkey protein & leafy folate greens",
         "flavor_multipliers": [
             "Nagi-style Dijon mustard, fresh thyme & bone broth pan sauce",
             "Deeply browned cup mushrooms & caramelized brown onion",
@@ -1059,7 +1059,7 @@ RECIPE_SPECS = {
         "protein_category": "Turkey / Game",
         "special": "NEW \u2022 High-Protein & Anti-Inflammatory",
         "prep": "One-Pot Batch Braise (6 Servings)",
-        "clinical": "Lean Poultry Protein, Soluble Fiber & Lycopene",
+        "clinical": "Lean turkey, filling fibre & cooked tomato antioxidants",
         "flavor_multipliers": [
             "Warm toasted baharat spices (cumin, paprika, cinnamon)",
             "Lean turkey mince in rich Italian tomato reduction",
@@ -1144,7 +1144,7 @@ RECIPE_SPECS = {
         "protein_category": "Tasmanian Salmon",
         "special": "Last Week's Pick (Repeat)",
         "prep": "Fresh Skillet Sear (12 mins)",
-        "clinical": "Marine Omega-3 EPA/DHA & Sulforaphane",
+        "clinical": "Omega-3 salmon, turmeric & hormone-balancing greens",
         "flavor_multipliers": [
             "Bloomed turmeric, cumin, and garlic in warm EVOO with lentils",
             "Pan-seared ultra-crisp skin on Tasmanian salmon fillets",
@@ -1221,7 +1221,7 @@ RECIPE_SPECS = {
         "protein_category": "Australian Barramundi",
         "special": "NEW \u2022 RecipeTin Eats Style",
         "prep": "15-Min Pan-Sear (4 Servings)",
-        "clinical": "Lean Marine Protein & Cruciferous DIM",
+        "clinical": "Lean fish protein & hormone-balancing greens",
         "flavor_multipliers": [
             "Crisp-skinned barramundi brushed with garlic-ginger-tamari",
             "Charred baby bok choy in savory skillet jus",
@@ -1298,7 +1298,7 @@ RECIPE_SPECS = {
         "protein_category": "Tasmanian Salmon",
         "special": "NEW \u2022 RecipeTin Eats Style",
         "prep": "15-Min Pan-Sear (4 Servings)",
-        "clinical": "Marine EPA/DHA & Sulforaphane Liver Detox",
+        "clinical": "Omega-3 salmon & hormone-balancing greens",
         "flavor_multipliers": [
             "Vibrant Nagi-style parsley, mint, lemon & garlic salsa verde",
             "Crispy-skinned Tasmanian salmon fillets",
@@ -1375,7 +1375,7 @@ RECIPE_SPECS = {
         "protein_category": "Australian Barramundi",
         "special": "NEW \u2022 RecipeTin Eats Style",
         "prep": "15-Min Pan-Sear (4 Servings)",
-        "clinical": "Curcuminoid + Sulforaphane Soluble Fiber Balance",
+        "clinical": "Lean fish, turmeric & filling chickpea fibre",
         "flavor_multipliers": [
             "Zesty North African/Levantine chermoula (coriander, parsley, cumin, lemon)",
             "Smoky paprika-turmeric crusted barramundi",
@@ -1452,7 +1452,7 @@ RECIPE_SPECS = {
         "protein_category": "Australian Tiger Prawns",
         "special": "Last Week's Pick (Repeat)",
         "prep": "Quick Skillet Sear (10 mins)",
-        "clinical": "Astaxanthin & Anthocyanin Flavonoids",
+        "clinical": "Antioxidant prawns & crunchy purple cabbage",
         "flavor_multipliers": [
             "Raw tiger prawns seared in EVOO with smoked paprika, cumin, and garlic",
             "Lime-massaged crunchy purple cabbage slaw",
@@ -1547,7 +1547,7 @@ RECIPE_SPECS = {
         "protein_category": "Poultry",
         "special": "NEW \u2022 RecipeTin Eats Style",
         "prep": "12-Min Skillet Wraps (4 Servings)",
-        "clinical": "Gingerol COX-2 Relief & Anthocyanin Slaw",
+        "clinical": "Soothing ginger & crunchy antioxidant cabbage",
         "flavor_multipliers": [
             "High-heat seared chicken glazed in GF tamari, ginger & garlic",
             "Crisp lime-dressed purple cabbage & Lebanese cucumber slaw",
@@ -1632,7 +1632,7 @@ RECIPE_SPECS = {
         "protein_category": "Australian Tiger Prawns",
         "special": "NEW \u2022 RecipeTin Eats Style",
         "prep": "10-Min Skillet Wraps (4 Servings)",
-        "clinical": "Marine Astaxanthin & Probiotic Tzatziki",
+        "clinical": "Antioxidant prawns & gut-friendly Greek yogurt",
         "flavor_multipliers": [
             "Sizzling oregano, garlic & lemon tiger prawns",
             "Cool Chobani Greek yogurt mint-cucumber tzatziki",
@@ -1726,7 +1726,7 @@ RECIPE_SPECS = {
         "protein_category": "Turkey / Game",
         "special": "NEW \u2022 RecipeTin Eats Style",
         "prep": "12-Min Skillet Wraps (4 Servings)",
-        "clinical": "Curcuminoid Anti-Inflammatory & Probiotic Yogurt",
+        "clinical": "Anti-inflammatory turmeric & gut-friendly yogurt",
         "flavor_multipliers": [
             "Fragrant Persian cumin, turmeric & citrusy sumac spice rub",
             "Cooling minted Chobani Greek yogurt garlic sauce",
@@ -1811,7 +1811,7 @@ RECIPE_SPECS = {
         "protein_category": "Fermented Dairy & Nuts",
         "special": "Last Week's Pick (Repeat)",
         "prep": "Instant Assembly (3 mins)",
-        "clinical": "Gut Microbiome Diversity & Polyphenols",
+        "clinical": "Gut-friendly yogurt, walnuts & berry antioxidants",
         "flavor_multipliers": [
             "Ground Ceylon cinnamon dusting",
             "Crunchy toasted raw walnut halves",
@@ -1877,7 +1877,7 @@ RECIPE_SPECS = {
         "protein_category": "Eggs & Greens",
         "special": "NEW \u2022 RecipeTin Eats Style",
         "prep": "4-Min Skillet (1 Serving)",
-        "clinical": "Cruciferous DIM & Complete Morning Protein",
+        "clinical": "Brain-boosting whole eggs (choline) & crisp greens",
         "flavor_multipliers": [
             "Aromatic grated ginger & garlic egg-white fold",
             "Crisp baby bok choy & sweet diced red capsicum",
@@ -1961,7 +1961,7 @@ RECIPE_SPECS = {
         "protein_category": "Cooked Morning Salmon",
         "special": "NEW \u2022 Listeria-Safe & Choline-Rich",
         "prep": "6-Min Skillet (1 Serving)",
-        "clinical": "Cooked Marine EPA/DHA, Choline (~290mg) & Lycopene",
+        "clinical": "Cooked omega-3 salmon & brain-boosting eggs (choline)",
         "flavor_multipliers": [
             "Fully cooked pan-seared Tasmanian salmon fillet (zero Listeria risk)",
             "2 whole free-range eggs (~290mg choline)",
@@ -2045,7 +2045,7 @@ RECIPE_SPECS = {
         "protein_category": "Fermented Dairy & Seeds",
         "special": "NEW \u2022 RecipeTin Eats Style",
         "prep": "Instant Assembly (3 mins)",
-        "clinical": "Selenium (Brazil Nut), Zinc (Pepitas), Omega-3 & Prebiotic Fiber",
+        "clinical": "Daily selenium (Brazil nut), zinc (pepitas) & gut fibre",
         "flavor_multipliers": [
             "Warm golden-milk turmeric & Ceylon cinnamon Chobani swirl",
             "Toasted walnut crunch & sweet Australian blueberries",

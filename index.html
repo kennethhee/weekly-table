@@ -365,6 +365,42 @@
     .badge.clinical {
       background: var(--olive-light);
       color: var(--olive-dark);
+      position: relative;
+      cursor: help;
+    }
+    .badge.clinical .tip-q {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 14px;
+      height: 14px;
+      margin-left: 5px;
+      border-radius: 50%;
+      background: rgba(67, 83, 64, 0.16);
+      color: var(--olive-dark);
+      font-size: 9px;
+      font-weight: 700;
+      vertical-align: middle;
+    }
+    .badge.clinical[data-tip]:hover::after,
+    .badge.clinical[data-tip].tip-open::after {
+      content: attr(data-tip);
+      position: absolute;
+      left: 0;
+      bottom: calc(100% + 8px);
+      width: 240px;
+      max-width: 75vw;
+      padding: 8px 10px;
+      border-radius: 8px;
+      background: #2C302B;
+      color: #FAF8F5;
+      font-size: 11.5px;
+      font-weight: 400;
+      line-height: 1.4;
+      white-space: normal;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+      z-index: 50;
+      pointer-events: none;
     }
 
     .option-macros {
@@ -2043,7 +2079,7 @@
             <h3 class="container-label">Container 1: Mon–Thu Batch Lunches</h3>
             <span class="container-meta">Direct-in-Glass-Container Oven Bake • 4 Servings • Zero Pots or Pans</span>
           </div>
-          <span class="badge clinical">Focus: Enterohepatic Binding</span>
+          <span class="badge clinical" data-tip="Legumes, high-fibre pasta, and veggies keep digestion moving and help clear excess hormones naturally." onclick="toggleBenefitTip(event, this)">Focus: Filling Fibre &amp; Easy Digestion<span class="tip-q">?</span></span>
         </div>
         <div class="options-grid" id="container-1-options"></div>
       </div>
@@ -2055,7 +2091,7 @@
             <h3 class="container-label">Container 2: Mon–Wed Dinner Stew</h3>
             <span class="container-meta">One-Pot Braise • 6 Servings (2 people x 3 nights) • Deepens over 72h</span>
           </div>
-          <span class="badge clinical">Focus: Lycopene & Soluble Fiber</span>
+          <span class="badge clinical" data-tip="Cooked tomatoes in olive oil boost antioxidant absorption, while beans and lentils add slow-burning fibre." onclick="toggleBenefitTip(event, this)">Focus: Rich Antioxidants &amp; Filling Fibre<span class="tip-q">?</span></span>
         </div>
         <div class="options-grid" id="container-2-options"></div>
       </div>
@@ -2067,7 +2103,7 @@
             <h3 class="container-label">Container 3: Thu–Fri Seafood & Brassica</h3>
             <span class="container-meta">Oily Fish & Warm Lentils • 4 Servings (2 people x 2 nights)</span>
           </div>
-          <span class="badge clinical">Focus: Marine EPA/DHA + DIM</span>
+          <span class="badge clinical" data-tip="Oily fish delivers omega-3s that calm inflammation, paired with broccoli and bok choy that support healthy hormone balance." onclick="toggleBenefitTip(event, this)">Focus: Omega-3 Fish &amp; Hormone-Balancing Greens<span class="tip-q">?</span></span>
         </div>
         <div class="options-grid" id="container-3-options"></div>
       </div>
@@ -2079,7 +2115,7 @@
             <h3 class="container-label">Container 4: Sat–Sun Fast Grill & Wraps</h3>
             <span class="container-meta">15-min Saturday Grill • Instant Sunday Assembly • 4 Servings</span>
           </div>
-          <span class="badge clinical">Focus: A2 Fermented Greek Yogurt</span>
+          <span class="badge clinical" data-tip="Strained Greek yogurt gives creamy, gut-friendly protein without heavy cream, paired with crisp antioxidant slaw." onclick="toggleBenefitTip(event, this)">Focus: Gut-Friendly Yogurt &amp; Fresh Antioxidants<span class="tip-q">?</span></span>
         </div>
         <div class="options-grid" id="container-4-options"></div>
       </div>
@@ -3027,7 +3063,7 @@
               <div class="option-badges">
                 ${opt.special ? `<span class="badge special">${opt.special}</span>` : ''}
                 <span class="badge prep">${opt.prep}</span>
-                <span class="badge clinical">${opt.clinical}</span>
+                <span class="badge clinical" data-tip="${escapeHtml(getBenefitTooltip(opt.clinical))}" onclick="toggleBenefitTip(event, this)">${escapeHtml(opt.clinical)}<span class="tip-q">?</span></span>
               </div>
             </div>
             <div class="option-macros">
@@ -3077,7 +3113,7 @@
             <div class="option-badges">
               <span class="badge special" style="background:#FFF3E8; color:#9E4B28; border:1px solid #F5D3BC;">${opt.proteinCategory}</span>
               <span class="badge prep">${opt.prep}</span>
-              <span class="badge clinical">${opt.clinical}</span>
+              <span class="badge clinical" data-tip="${escapeHtml(getBenefitTooltip(opt.clinical))}" onclick="toggleBenefitTip(event, this)">${escapeHtml(opt.clinical)}<span class="tip-q">?</span></span>
             </div>
           </div>
           <div class="option-macros">
@@ -3979,6 +4015,32 @@
       } catch (e) {
         console.warn("Error loading state");
       }
+    }
+
+    function getBenefitTooltip(label) {
+      const s = String(label || '').toLowerCase();
+      if (s.includes('selenium') || s.includes('zinc')) return 'One Brazil nut covers daily selenium and pumpkin seeds add zinc for immune and cellular health, while chia and berries feed good gut bacteria.';
+      if (s.includes('choline') || s.includes('whole eggs')) return 'Whole egg yolks are one of the best natural sources of choline for brain and cellular health, paired with cooked protein and veggies.';
+      if (s.includes('omega-3') && s.includes('greens')) return 'Oily fish like salmon delivers omega-3s that calm inflammation, paired with greens like broccoli and bok choy that support hormone balance.';
+      if (s.includes('omega-3')) return 'Oily fish delivers omega-3 healthy fats that help calm inflammation and support heart and brain health.';
+      if (s.includes('ginger') && s.includes('greens')) return 'Fresh ginger naturally calms inflammation, while greens like bok choy and broccoli help your body keep hormones in balance.';
+      if (s.includes('ginger')) return 'Fresh ginger and colourful purple cabbage pack natural antioxidants that help calm inflammation.';
+      if (s.includes('turmeric') && s.includes('yogurt')) return 'Turmeric helps calm inflammation while strained Greek yogurt adds gut-friendly probiotics without heavy cream.';
+      if (s.includes('turmeric')) return 'Turmeric is a natural anti-inflammatory spice, paired with lean protein and filling fibre.';
+      if (s.includes('pasta') && s.includes('yogurt')) return 'High-protein pasta keeps you full, cooked tomatoes in olive oil boost antioxidants, and strained Greek yogurt supports gut health.';
+      if (s.includes('pasta')) return 'High-protein, high-fibre pasta paired with extra virgin olive oil and colourful veg for steady energy and antioxidants.';
+      if (s.includes('iron') || s.includes('beef')) return 'Slow-braised lean beef provides easy-to-absorb iron and bone broth adds soothing protein and minerals.';
+      if (s.includes('prawn')) return 'Prawns are a lean, high-protein seafood rich in natural antioxidants, paired with crisp veg and healthy fats.';
+      if (s.includes('folate') || s.includes('turkey')) return 'Lean turkey keeps protein high and saturated fat low, paired with leafy greens and tomatoes for vitamins and antioxidants.';
+      if (s.includes('yogurt')) return 'Strained Greek yogurt adds gut-friendly probiotics and creamy protein, paired with berries and healthy fats.';
+      return 'Whole-food anti-inflammatory ingredients chosen for high protein, steady energy, and easy digestion.';
+    }
+
+    function toggleBenefitTip(event, el) {
+      if (event) event.stopPropagation();
+      const wasOpen = el.classList.contains('tip-open');
+      document.querySelectorAll('.badge.clinical.tip-open').forEach(b => b.classList.remove('tip-open'));
+      if (!wasOpen) el.classList.add('tip-open');
     }
 
     function escapeHtml(str) {
