@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28",
+  "generatedAt": "2026-12-30",
   "catalog": {
     "container_1": {
       "name": "Container 1: Mon\u2013Thu Batch Lunches",
@@ -321,38 +321,38 @@
         },
         {
           "id": "c1_opt2",
-          "title": "Japanese Yuzu-Pepper & Ginger Chicken, Edamame & Bok Choy Rice Bake",
-          "cuisine": "Japanese / RecipeTin Inspired",
+          "title": "Thai Sweet-Chili & Ginger Chicken, Edamame & Jasmine Rice Glass Bake",
+          "cuisine": "Thai / RecipeTin Inspired",
           "proteinCategory": "Poultry",
-          "protein": "55.6g Protein",
-          "carbs": "43.5g Carbs (5.4g Fiber)",
+          "protein": "55.7g Protein",
+          "carbs": "43.8g Carbs (5.5g Fiber)",
           "fat": "9.8g Fat",
-          "cals": "492 kcal",
+          "cals": "494 kcal",
           "special": "NEW \u2022 RecipeTin Eats Style",
           "prep": "Direct-in-Glass Oven Bake",
-          "clinical": "Soothing ginger & hormone-balancing greens",
+          "clinical": "Soothing ginger, plant protein & crisp greens",
           "flavorMultipliers": [
-            "Zesty citrus-pepper, GF tamari & grated ginger bone broth",
-            "Sweet diced red capsicum & high-protein shelled edamame",
-            "Steam-wilted baby bok choy tucked in final 5 minutes",
-            "Fresh lime squeeze off-heat"
+            "Punchy Thai ginger, garlic, mild red chili & GF tamari bone broth",
+            "High-protein shelled edamame & sweet diced red capsicum",
+            "Steam-wilted baby bok choy tucked in the final 5 minutes",
+            "Off-heat fresh lime juice, lime zest & coriander finish"
           ],
           "ingredients": [
             "700g Woolworths/Coles RSPCA Chicken Breast Fillets (4 x 175g portions)",
             "190g SunRice Jasmine Fragrant White Rice (raw, ~1 cup)",
             "240g frozen shelled edamame beans (thawed)",
+            "180g fresh red capsicum (diced)",
             "240g fresh baby bok choy (halved lengthwise)",
-            "160g fresh red capsicum (diced)",
             "500ml chicken bone broth",
             "14g Cobram Estate Extra Virgin Olive Oil (1 tbsp)",
-            "3 tbsp gluten-free tamari + 2 tbsp grated ginger + 4 cloves garlic (minced) + 2 fresh limes (juiced & zested) + cracked black pepper"
+            "3 tbsp gluten-free tamari + 2 tbsp grated ginger + 4 cloves garlic (minced) + 1 tsp mild red chili + 2 fresh limes (juiced & zested) + 1/3 cup fresh coriander + iodised salt"
           ],
           "method": [
-            "Line up 4 oven-safe glass meal prep containers. Divide 190g raw jasmine rice, 240g shelled edamame, and 160g diced red capsicum evenly across the base.",
-            "Bring 500ml chicken bone broth to a boil with 14g extra virgin olive oil, 3 tbsp gluten-free tamari, 2 tbsp grated ginger, 4 cloves minced garlic, and cracked black pepper.",
-            "Nestle 175g raw chicken breast into each container and pour 125ml hot ginger-tamari broth over each portion.",
+            "Line up 4 oven-safe glass meal prep containers. Divide 190g raw jasmine rice, 240g shelled edamame, and 180g diced red capsicum evenly across the base.",
+            "Bring 500ml chicken bone broth to a boil with 14g extra virgin olive oil, 3 tbsp gluten-free tamari, 2 tbsp grated ginger, 4 cloves minced garlic, 1 tsp mild red chili, and a pinch of iodised salt.",
+            "Nestle 175g raw chicken breast into each container and pour 125ml hot ginger-chili broth over each portion.",
             "Seal tightly with foil and bake at 180\u00b0C fan-forced for 30 minutes. Uncover, tuck 240g halved bok choy beside the chicken, re-cover, and bake 5 minutes until tender and chicken reaches 74\u00b0C.",
-            "Finish off-heat with fresh lime juice and lime zest before resting 10 minutes and sealing."
+            "Finish off-heat with fresh lime juice, lime zest, and chopped coriander before resting 10 minutes and sealing."
           ],
           "servings": 4,
           "auditBreakdown": [
@@ -387,6 +387,16 @@
               "source": "Woolworths NIP / FSANZ F008012"
             },
             {
+              "name": "Red Capsicum, raw",
+              "grams": 180,
+              "protein": 1.8,
+              "carbs": 8.1,
+              "fiber": 3.24,
+              "fat": 0.36,
+              "cals": 46.8,
+              "source": "FSANZ AFCD F001550"
+            },
+            {
               "name": "Bok Choy / Pak Choy, fresh raw",
               "grams": 240,
               "protein": 3.6,
@@ -395,16 +405,6 @@
               "fat": 0.48,
               "cals": 31.2,
               "source": "FSANZ AFCD F001103"
-            },
-            {
-              "name": "Red Capsicum, raw",
-              "grams": 160,
-              "protein": 1.6,
-              "carbs": 7.2,
-              "fiber": 2.88,
-              "fat": 0.32,
-              "cals": 41.6,
-              "source": "FSANZ AFCD F001550"
             },
             {
               "name": "Chicken Bone Broth (Woolworths/Tonrick)",
@@ -430,15 +430,15 @@
           "profiles": {
             "standard": {
               "label": "Athletic Target",
-              "protein": "55.6g Protein",
-              "carbs": "43.5g Carbs (5.4g Fiber)",
+              "protein": "55.7g Protein",
+              "carbs": "43.8g Carbs (5.5g Fiber)",
               "fat": "9.8g Fat",
-              "cals": "492 kcal",
-              "proteinNum": 55.6,
-              "carbsNum": 43.5,
-              "fiberNum": 5.4,
+              "cals": "494 kcal",
+              "proteinNum": 55.7,
+              "carbsNum": 43.8,
+              "fiberNum": 5.5,
               "fatNum": 9.8,
-              "calsNum": 492,
+              "calsNum": 494,
               "servings": 4,
               "portionTip": "Standard 4-serving prep.",
               "auditBreakdown": [
@@ -473,6 +473,16 @@
                   "source": "Woolworths NIP / FSANZ F008012"
                 },
                 {
+                  "name": "Red Capsicum, raw",
+                  "grams": 180,
+                  "protein": 1.8,
+                  "carbs": 8.1,
+                  "fiber": 3.24,
+                  "fat": 0.36,
+                  "cals": 46.8,
+                  "source": "FSANZ AFCD F001550"
+                },
+                {
                   "name": "Bok Choy / Pak Choy, fresh raw",
                   "grams": 240,
                   "protein": 3.6,
@@ -481,16 +491,6 @@
                   "fat": 0.48,
                   "cals": 31.2,
                   "source": "FSANZ AFCD F001103"
-                },
-                {
-                  "name": "Red Capsicum, raw",
-                  "grams": 160,
-                  "protein": 1.6,
-                  "carbs": 7.2,
-                  "fiber": 2.88,
-                  "fat": 0.32,
-                  "cals": 41.6,
-                  "source": "FSANZ AFCD F001550"
                 },
                 {
                   "name": "Chicken Bone Broth (Woolworths/Tonrick)",
@@ -517,16 +517,16 @@
             "deficit": {
               "label": "Mild Deficit (Balanced)",
               "protein": "48.0g Protein",
-              "carbs": "26.9g Carbs (6.0g Fiber)",
+              "carbs": "27.1g Carbs (6.1g Fiber)",
               "fat": "9.4g Fat",
-              "cals": "391 kcal",
+              "cals": "393 kcal",
               "proteinNum": 48.0,
-              "carbsNum": 26.9,
-              "fiberNum": 6.0,
+              "carbsNum": 27.1,
+              "fiberNum": 6.1,
               "fatNum": 9.4,
-              "calsNum": 391,
+              "calsNum": 393,
               "servings": 1,
-              "portionTip": "Assemble container with 140g raw chicken breast, 25g dry jasmine rice, 75g edamame, diced capsicum, bok choy, and 125ml citrus-ginger broth.",
+              "portionTip": "Assemble container with 140g raw chicken breast, 25g dry jasmine rice, 75g edamame, diced capsicum, baby bok choy, and 125ml ginger-chili broth.",
               "auditBreakdown": [
                 {
                   "name": "Chicken Breast, skinless, raw (Coles/Woolworths RSPCA)",
@@ -559,6 +559,16 @@
                   "source": "Woolworths NIP / FSANZ F008012"
                 },
                 {
+                  "name": "Red Capsicum, raw",
+                  "grams": 50,
+                  "protein": 0.5,
+                  "carbs": 2.25,
+                  "fiber": 0.9,
+                  "fat": 0.1,
+                  "cals": 13.0,
+                  "source": "FSANZ AFCD F001550"
+                },
+                {
                   "name": "Bok Choy / Pak Choy, fresh raw",
                   "grams": 70,
                   "protein": 1.05,
@@ -567,16 +577,6 @@
                   "fat": 0.14,
                   "cals": 9.1,
                   "source": "FSANZ AFCD F001103"
-                },
-                {
-                  "name": "Red Capsicum, raw",
-                  "grams": 45,
-                  "protein": 0.45,
-                  "carbs": 2.02,
-                  "fiber": 0.81,
-                  "fat": 0.09,
-                  "cals": 11.7,
-                  "source": "FSANZ AFCD F001550"
                 },
                 {
                   "name": "Chicken Bone Broth (Woolworths/Tonrick)",
@@ -604,99 +604,99 @@
         },
         {
           "id": "c1_opt3",
-          "title": "Tuscan Greek Yogurt Shredded Chicken & Vetta SMART Protein Pasta",
-          "cuisine": "Italian / Tuscan (Off-Work Special)",
+          "title": "Spanish Lemon-Garlic & Smoked Paprika Chicken, Butter Bean & Rice Bake",
+          "cuisine": "Spanish / RecipeTin Inspired",
           "proteinCategory": "Poultry",
-          "protein": "67.2g Protein",
-          "carbs": "53.1g Carbs (11.2g Fiber)",
-          "fat": "10.5g Fat",
-          "cals": "599 kcal",
-          "special": "NEW \u2022 Custom Off-Work Lunch (Vetta SMART)",
-          "prep": "20-Min Stovetop Skillet (4 Servings)",
-          "clinical": "High-protein pasta, cooked tomatoes & gut-friendly yogurt",
+          "protein": "52.5g Protein",
+          "carbs": "50.9g Carbs (5.8g Fiber)",
+          "fat": "7.2g Fat",
+          "cals": "492 kcal",
+          "special": "NEW \u2022 RecipeTin Eats Style",
+          "prep": "Direct-in-Glass Oven Bake",
+          "clinical": "Filling butter bean fibre & anti-inflammatory olive oil",
           "flavorMultipliers": [
-            "Juicy broth-poached & shredded RSPCA chicken breast",
-            "Blistered cherry tomatoes, roasted garlic & Tuscan oregano in EVOO",
-            "Silky off-heat Chobani Greek yogurt cream sauce (no splitting)",
-            "Wilted baby spinach & bright fresh lemon zest finish"
+            "Bloomed Spanish smoked paprika, dried oregano & garlic in EVOO",
+            "Creamy white butter beans & burst sweet cherry tomatoes",
+            "Rich chicken bone broth infused directly into jasmine rice",
+            "Bright off-heat lemon zest & flat-leaf parsley finish"
           ],
           "ingredients": [
-            "600g Woolworths/Coles RSPCA Chicken Breast Fillets (poached & shredded)",
-            "375g Vetta SMART High Protein Spirals Pasta (1 full 375g pack, dry)",
-            "240g Chobani Whole Milk Plain Greek Yogurt (room temperature for silky sauce)",
-            "300g fresh cherry tomatoes (halved)",
-            "160g fresh baby spinach leaves",
-            "300ml chicken bone broth",
+            "700g Woolworths/Coles RSPCA Chicken Breast Fillets (4 x 175g portions)",
+            "190g SunRice Jasmine Fragrant White Rice (raw, ~1 cup)",
+            "240g canned butter beans (rinsed & drained, 1 tin)",
+            "200g fresh red capsicum (diced)",
+            "250g fresh cherry tomatoes (halved)",
+            "500ml chicken bone broth",
             "14g Cobram Estate Extra Virgin Olive Oil (1 tbsp)",
-            "4 cloves garlic (minced) + 1.5 tsp dried oregano + 1 tsp smoked paprika + 1 fresh lemon (zested & juiced) + 1/3 cup fresh parsley + iodised salt"
+            "2 tsp smoked Spanish paprika + 1.5 tsp dried oregano + 4 cloves garlic (minced) + 1 fresh lemon (juiced & zested) + 1/3 cup fresh parsley + iodised salt"
           ],
           "method": [
-            "Simmer 600g chicken breast fillets in 300ml chicken bone broth with a pinch of iodised salt for 12 minutes until cooked through (74\u00b0C). Transfer chicken to a board, shred with two forks, and reserve the warm broth.",
-            "Meanwhile, boil 375g Vetta SMART High Protein Spirals pasta in salted water until al dente (reserve 1/2 cup starchy pasta water, then drain).",
-            "Heat 14g extra virgin olive oil in a wide skillet over medium-high heat. Blister 300g halved cherry tomatoes for 3 minutes until jammy, then add 4 cloves minced garlic, 1.5 tsp dried oregano, and 1 tsp smoked paprika for 30 seconds.",
-            "Pour in 150ml reserved chicken broth, add the shredded chicken and 160g baby spinach, and toss until spinach wilts.",
-            "Remove the skillet completely off the heat. Stir in 240g room-temperature Chobani Greek yogurt, the drained Vetta SMART pasta, and splashes of starchy pasta water until glossy and creamy (staying off-heat prevents the yogurt from splitting). Finish with fresh lemon zest, lemon juice, and chopped parsley."
+            "Line up 4 oven-safe glass meal prep containers. Evenly divide 190g raw jasmine rice, 240g drained butter beans, 200g diced red capsicum, and 250g halved cherry tomatoes across the containers.",
+            "In a small saucepan, warm 14g extra virgin olive oil and bloom 2 tsp smoked paprika, 1.5 tsp dried oregano, and 4 cloves minced garlic for 30 seconds. Whisk in 500ml chicken bone broth and iodised salt and bring to a boil.",
+            "Place 175g raw chicken breast fillet on top of each container and pour 125ml boiling paprika broth over each portion.",
+            "Seal tightly with foil and bake at 180\u00b0C fan-forced for 35 minutes until rice absorbs the broth and chicken reaches 74\u00b0C.",
+            "Uncover, finish with fresh lemon juice, lemon zest, and chopped parsley, rest 10 minutes, and seal."
           ],
           "servings": 4,
           "auditBreakdown": [
             {
               "name": "Chicken Breast, skinless, raw (Coles/Woolworths RSPCA)",
-              "grams": 600,
-              "protein": 135.0,
+              "grams": 700,
+              "protein": 157.5,
               "carbs": 0.0,
               "fiber": 0.0,
-              "fat": 9.0,
-              "cals": 630.0,
+              "fat": 10.5,
+              "cals": 735.0,
               "source": "FSANZ AFCD F002258 / Pack NIP"
             },
             {
-              "name": "Vetta SMART High Protein Spirals Pasta, dry (375g pack)",
-              "grams": 375,
-              "protein": 93.38,
-              "carbs": 189.38,
-              "fiber": 37.5,
-              "fat": 8.25,
-              "cals": 1286.2,
-              "source": "Vetta SMART Protein Spirals NIP (375g pack)"
+              "name": "Jasmine Fragrant White Rice, dry (SunRice)",
+              "grams": 190,
+              "protein": 14.25,
+              "carbs": 150.1,
+              "fiber": 3.42,
+              "fat": 1.52,
+              "cals": 674.5,
+              "source": "SunRice Pack NIP"
             },
             {
-              "name": "Chobani Whole Milk Plain Greek Yogurt",
+              "name": "Butter Beans, canned, rinsed & drained",
               "grams": 240,
-              "protein": 22.08,
-              "carbs": 9.12,
-              "fiber": 0.0,
-              "fat": 9.6,
-              "cals": 211.2,
-              "source": "Chobani 907g Tub NIP"
+              "protein": 15.6,
+              "carbs": 33.6,
+              "fiber": 13.2,
+              "fat": 1.44,
+              "cals": 244.8,
+              "source": "Woolies Brand NIP"
+            },
+            {
+              "name": "Red Capsicum, raw",
+              "grams": 200,
+              "protein": 2.0,
+              "carbs": 9.0,
+              "fiber": 3.6,
+              "fat": 0.4,
+              "cals": 52.0,
+              "source": "FSANZ AFCD F001550"
             },
             {
               "name": "Cherry Tomatoes, fresh",
-              "grams": 300,
-              "protein": 3.0,
-              "carbs": 10.5,
-              "fiber": 3.6,
-              "fat": 0.6,
-              "cals": 60.0,
+              "grams": 250,
+              "protein": 2.5,
+              "carbs": 8.75,
+              "fiber": 3.0,
+              "fat": 0.5,
+              "cals": 50.0,
               "source": "FSANZ AFCD F008681"
             },
             {
-              "name": "Baby Spinach, fresh raw",
-              "grams": 160,
-              "protein": 4.48,
-              "carbs": 2.24,
-              "fiber": 3.52,
-              "fat": 0.64,
-              "cals": 35.2,
-              "source": "FSANZ AFCD F008323"
-            },
-            {
               "name": "Chicken Bone Broth (Woolworths/Tonrick)",
-              "grams": 300,
-              "protein": 10.8,
-              "carbs": 1.2,
+              "grams": 500,
+              "protein": 18.0,
+              "carbs": 2.0,
               "fiber": 0.0,
-              "fat": 0.9,
-              "cals": 57.0,
+              "fat": 1.5,
+              "cals": 95.0,
               "source": "Macro Bone Broth NIP"
             },
             {
@@ -713,76 +713,76 @@
           "profiles": {
             "standard": {
               "label": "Athletic Target",
-              "protein": "67.2g Protein",
-              "carbs": "53.1g Carbs (11.2g Fiber)",
-              "fat": "10.5g Fat",
-              "cals": "599 kcal",
-              "proteinNum": 67.2,
-              "carbsNum": 53.1,
-              "fiberNum": 11.2,
-              "fatNum": 10.5,
-              "calsNum": 599,
+              "protein": "52.5g Protein",
+              "carbs": "50.9g Carbs (5.8g Fiber)",
+              "fat": "7.2g Fat",
+              "cals": "492 kcal",
+              "proteinNum": 52.5,
+              "carbsNum": 50.9,
+              "fiberNum": 5.8,
+              "fatNum": 7.2,
+              "calsNum": 492,
               "servings": 4,
               "portionTip": "Standard 4-serving prep.",
               "auditBreakdown": [
                 {
                   "name": "Chicken Breast, skinless, raw (Coles/Woolworths RSPCA)",
-                  "grams": 600,
-                  "protein": 135.0,
+                  "grams": 700,
+                  "protein": 157.5,
                   "carbs": 0.0,
                   "fiber": 0.0,
-                  "fat": 9.0,
-                  "cals": 630.0,
+                  "fat": 10.5,
+                  "cals": 735.0,
                   "source": "FSANZ AFCD F002258 / Pack NIP"
                 },
                 {
-                  "name": "Vetta SMART High Protein Spirals Pasta, dry (375g pack)",
-                  "grams": 375,
-                  "protein": 93.38,
-                  "carbs": 189.38,
-                  "fiber": 37.5,
-                  "fat": 8.25,
-                  "cals": 1286.2,
-                  "source": "Vetta SMART Protein Spirals NIP (375g pack)"
+                  "name": "Jasmine Fragrant White Rice, dry (SunRice)",
+                  "grams": 190,
+                  "protein": 14.25,
+                  "carbs": 150.1,
+                  "fiber": 3.42,
+                  "fat": 1.52,
+                  "cals": 674.5,
+                  "source": "SunRice Pack NIP"
                 },
                 {
-                  "name": "Chobani Whole Milk Plain Greek Yogurt",
+                  "name": "Butter Beans, canned, rinsed & drained",
                   "grams": 240,
-                  "protein": 22.08,
-                  "carbs": 9.12,
-                  "fiber": 0.0,
-                  "fat": 9.6,
-                  "cals": 211.2,
-                  "source": "Chobani 907g Tub NIP"
+                  "protein": 15.6,
+                  "carbs": 33.6,
+                  "fiber": 13.2,
+                  "fat": 1.44,
+                  "cals": 244.8,
+                  "source": "Woolies Brand NIP"
+                },
+                {
+                  "name": "Red Capsicum, raw",
+                  "grams": 200,
+                  "protein": 2.0,
+                  "carbs": 9.0,
+                  "fiber": 3.6,
+                  "fat": 0.4,
+                  "cals": 52.0,
+                  "source": "FSANZ AFCD F001550"
                 },
                 {
                   "name": "Cherry Tomatoes, fresh",
-                  "grams": 300,
-                  "protein": 3.0,
-                  "carbs": 10.5,
-                  "fiber": 3.6,
-                  "fat": 0.6,
-                  "cals": 60.0,
+                  "grams": 250,
+                  "protein": 2.5,
+                  "carbs": 8.75,
+                  "fiber": 3.0,
+                  "fat": 0.5,
+                  "cals": 50.0,
                   "source": "FSANZ AFCD F008681"
                 },
                 {
-                  "name": "Baby Spinach, fresh raw",
-                  "grams": 160,
-                  "protein": 4.48,
-                  "carbs": 2.24,
-                  "fiber": 3.52,
-                  "fat": 0.64,
-                  "cals": 35.2,
-                  "source": "FSANZ AFCD F008323"
-                },
-                {
                   "name": "Chicken Bone Broth (Woolworths/Tonrick)",
-                  "grams": 300,
-                  "protein": 10.8,
-                  "carbs": 1.2,
+                  "grams": 500,
+                  "protein": 18.0,
+                  "carbs": 2.0,
                   "fiber": 0.0,
-                  "fat": 0.9,
-                  "cals": 57.0,
+                  "fat": 1.5,
+                  "cals": 95.0,
                   "source": "Macro Bone Broth NIP"
                 },
                 {
@@ -799,76 +799,76 @@
             },
             "deficit": {
               "label": "Mild Deficit (Balanced)",
-              "protein": "49.0g Protein",
-              "carbs": "33.3g Carbs (7.5g Fiber)",
-              "fat": "8.3g Fat",
-              "cals": "418 kcal",
-              "proteinNum": 49.0,
-              "carbsNum": 33.3,
-              "fiberNum": 7.5,
-              "fatNum": 8.3,
-              "calsNum": 418,
+              "protein": "43.9g Protein",
+              "carbs": "35.5g Carbs (6.3g Fiber)",
+              "fat": "6.1g Fat",
+              "cals": "388 kcal",
+              "proteinNum": 43.9,
+              "carbsNum": 35.5,
+              "fiberNum": 6.3,
+              "fatNum": 6.1,
+              "calsNum": 388,
               "servings": 1,
-              "portionTip": "Toss 55g dry Vetta SMART Protein Spirals with 115g shredded poached chicken, blistered cherry tomatoes, wilted baby spinach, and 50g Tuscan Chobani sauce.",
+              "portionTip": "Assemble container with 140g raw chicken breast, 25g dry jasmine rice, 75g butter beans, diced capsicum, cherry tomatoes, and 125ml paprika broth.",
               "auditBreakdown": [
                 {
                   "name": "Chicken Breast, skinless, raw (Coles/Woolworths RSPCA)",
-                  "grams": 115,
-                  "protein": 25.87,
+                  "grams": 140,
+                  "protein": 31.5,
                   "carbs": 0.0,
                   "fiber": 0.0,
-                  "fat": 1.72,
-                  "cals": 120.7,
+                  "fat": 2.1,
+                  "cals": 147.0,
                   "source": "FSANZ AFCD F002258 / Pack NIP"
                 },
                 {
-                  "name": "Vetta SMART High Protein Spirals Pasta, dry (375g pack)",
-                  "grams": 55,
-                  "protein": 13.7,
-                  "carbs": 27.78,
-                  "fiber": 5.5,
-                  "fat": 1.21,
-                  "cals": 188.7,
-                  "source": "Vetta SMART Protein Spirals NIP (375g pack)"
+                  "name": "Jasmine Fragrant White Rice, dry (SunRice)",
+                  "grams": 25,
+                  "protein": 1.88,
+                  "carbs": 19.75,
+                  "fiber": 0.45,
+                  "fat": 0.2,
+                  "cals": 88.8,
+                  "source": "SunRice Pack NIP"
                 },
                 {
-                  "name": "Chobani Whole Milk Plain Greek Yogurt",
-                  "grams": 50,
-                  "protein": 4.6,
-                  "carbs": 1.9,
-                  "fiber": 0.0,
-                  "fat": 2.0,
-                  "cals": 44.0,
-                  "source": "Chobani 907g Tub NIP"
+                  "name": "Butter Beans, canned, rinsed & drained",
+                  "grams": 75,
+                  "protein": 4.88,
+                  "carbs": 10.5,
+                  "fiber": 4.12,
+                  "fat": 0.45,
+                  "cals": 76.5,
+                  "source": "Woolies Brand NIP"
+                },
+                {
+                  "name": "Red Capsicum, raw",
+                  "grams": 55,
+                  "protein": 0.55,
+                  "carbs": 2.48,
+                  "fiber": 0.99,
+                  "fat": 0.11,
+                  "cals": 14.3,
+                  "source": "FSANZ AFCD F001550"
                 },
                 {
                   "name": "Cherry Tomatoes, fresh",
-                  "grams": 75,
-                  "protein": 0.75,
-                  "carbs": 2.62,
-                  "fiber": 0.9,
-                  "fat": 0.15,
-                  "cals": 15.0,
+                  "grams": 65,
+                  "protein": 0.65,
+                  "carbs": 2.27,
+                  "fiber": 0.78,
+                  "fat": 0.13,
+                  "cals": 13.0,
                   "source": "FSANZ AFCD F008681"
                 },
                 {
-                  "name": "Baby Spinach, fresh raw",
-                  "grams": 50,
-                  "protein": 1.4,
-                  "carbs": 0.7,
-                  "fiber": 1.1,
-                  "fat": 0.2,
-                  "cals": 11.0,
-                  "source": "FSANZ AFCD F008323"
-                },
-                {
                   "name": "Chicken Bone Broth (Woolworths/Tonrick)",
-                  "grams": 75,
-                  "protein": 2.7,
-                  "carbs": 0.3,
+                  "grams": 125,
+                  "protein": 4.5,
+                  "carbs": 0.5,
                   "fiber": 0.0,
-                  "fat": 0.22,
-                  "cals": 14.2,
+                  "fat": 0.38,
+                  "cals": 23.8,
                   "source": "Macro Bone Broth NIP"
                 },
                 {
@@ -887,281 +887,281 @@
         },
         {
           "id": "c1_opt4",
-          "title": "Nagi-Style Italian Shredded Chicken & Vetta SMART Pasta Salad",
-          "cuisine": "Italian / RecipeTin Eats (Chilled Lunch)",
+          "title": "Indian Garlic-Garam Masala Chicken, Brown Lentil & Spinach Rice Bake",
+          "cuisine": "Indian / RecipeTin Inspired",
           "proteinCategory": "Poultry",
-          "protein": "58.9g Protein",
-          "carbs": "53.3g Carbs (12.0g Fiber)",
-          "fat": "13.1g Fat",
-          "cals": "592 kcal",
-          "special": "NEW \u2022 RecipeTin Eats Pasta Salad (Vetta SMART)",
-          "prep": "20-Min Stovetop & Chill (4 Servings)",
-          "clinical": "High-protein pasta, olive oil & crisp antioxidant veg",
+          "protein": "53.3g Protein",
+          "carbs": "49.2g Carbs (5.0g Fiber)",
+          "fat": "7.2g Fat",
+          "cals": "485 kcal",
+          "special": "NEW \u2022 RecipeTin Eats Style",
+          "prep": "Direct-in-Glass Oven Bake",
+          "clinical": "Anti-inflammatory turmeric, lentil fibre & iron-rich spinach",
           "flavorMultipliers": [
-            "Nagi's hot-pasta dressing absorption trick (2/3 dressing tossed while hot)",
-            "Zesty EVOO, apple cider vinegar, Dijon mustard, garlic & oregano vinaigrette",
-            "Crisp sliced Lebanese cucumber, sweet cherry tomatoes & diced red capsicum",
-            "Briny Kalamata olives & torn fresh basil/parsley finish"
+            "Fragrant bloomed cumin, turmeric, cinnamon & grated ginger in EVOO",
+            "Earthy brown lentils & jammy baked cherry tomatoes",
+            "Folded fresh baby spinach wilted in the residual steam",
+            "Bright lemon juice & fresh coriander finish"
           ],
           "ingredients": [
-            "600g Woolworths/Coles RSPCA Chicken Breast Fillets (poached & shredded)",
-            "375g Vetta SMART High Protein Spirals Pasta (1 full 375g pack, dry)",
-            "300g fresh cherry tomatoes (halved)",
-            "200g Lebanese cucumber (halved lengthwise & thinly sliced)",
-            "200g fresh red capsicum (diced)",
-            "50g pitted kalamata olives (roughly chopped)",
-            "28g Cobram Estate Extra Virgin Olive Oil (2 tbsp)",
-            "3 tbsp apple cider or red wine vinegar + 2 tsp Dijon mustard + 2 cloves garlic (minced) + 1.5 tsp dried oregano + 1/2 cup fresh parsley or basil + iodised salt + cracked black pepper"
+            "700g Woolworths/Coles RSPCA Chicken Breast Fillets (4 x 175g portions)",
+            "190g SunRice Jasmine Fragrant White Rice (raw, ~1 cup)",
+            "240g canned brown lentils (rinsed & drained, 1 tin)",
+            "160g fresh baby spinach leaves",
+            "200g fresh cherry tomatoes (halved)",
+            "500ml chicken bone broth",
+            "14g Cobram Estate Extra Virgin Olive Oil (1 tbsp)",
+            "2 tsp ground cumin + 1 tsp ground turmeric + 1/2 tsp ground cinnamon + 1 tbsp grated ginger + 4 cloves garlic (minced) + 1 fresh lemon (juiced) + 1/3 cup fresh coriander + iodised salt"
           ],
           "method": [
-            "Poach 600g chicken breast fillets in lightly salted water with iodised salt for 12 minutes until cooked through (74\u00b0C), then shred with two forks and cool.",
-            "Boil 375g Vetta SMART High Protein Spirals pasta 1 minute past al dente (so it stays tender when chilled), then drain well.",
-            "Shake 28g extra virgin olive oil, 3 tbsp apple cider vinegar, 2 tsp Dijon mustard, 2 cloves minced garlic, 1.5 tsp dried oregano, iodised salt, and cracked black pepper in a jar.",
-            "Toss two-thirds of the Italian dressing through the hot drained pasta so it absorbs the flavor as it cools to room temperature.",
-            "Fold in the shredded chicken, 300g halved cherry tomatoes, 200g thinly sliced cucumber, 200g diced red capsicum, 50g chopped kalamata olives, remaining dressing, and torn fresh parsley or basil before chilling."
+            "Line up 4 oven-safe glass meal prep containers. Divide 190g raw jasmine rice, 240g drained brown lentils, and 200g halved cherry tomatoes evenly across the containers.",
+            "In a small saucepan, warm 14g extra virgin olive oil and bloom 2 tsp ground cumin, 1 tsp turmeric, 1/2 tsp cinnamon, 1 tbsp grated ginger, and 4 cloves minced garlic for 30 seconds. Whisk in 500ml chicken bone broth and iodised salt and bring to a boil.",
+            "Nestle 175g raw chicken breast into each container and pour 125ml boiling spiced broth over each portion.",
+            "Seal tightly with foil and bake at 180\u00b0C fan-forced for 35 minutes until rice is tender and chicken reaches 74\u00b0C.",
+            "Uncover, tuck 160g fresh baby spinach into the hot rice to wilt, finish with fresh lemon juice and chopped coriander, rest 10 minutes, and seal."
           ],
           "servings": 4,
           "auditBreakdown": [
             {
               "name": "Chicken Breast, skinless, raw (Coles/Woolworths RSPCA)",
-              "grams": 600,
-              "protein": 135.0,
+              "grams": 700,
+              "protein": 157.5,
               "carbs": 0.0,
               "fiber": 0.0,
-              "fat": 9.0,
-              "cals": 630.0,
+              "fat": 10.5,
+              "cals": 735.0,
               "source": "FSANZ AFCD F002258 / Pack NIP"
             },
             {
-              "name": "Vetta SMART High Protein Spirals Pasta, dry (375g pack)",
-              "grams": 375,
-              "protein": 93.38,
-              "carbs": 189.38,
-              "fiber": 37.5,
-              "fat": 8.25,
-              "cals": 1286.2,
-              "source": "Vetta SMART Protein Spirals NIP (375g pack)"
+              "name": "Jasmine Fragrant White Rice, dry (SunRice)",
+              "grams": 190,
+              "protein": 14.25,
+              "carbs": 150.1,
+              "fiber": 3.42,
+              "fat": 1.52,
+              "cals": 674.5,
+              "source": "SunRice Pack NIP"
+            },
+            {
+              "name": "Brown Lentils, canned, rinsed & drained",
+              "grams": 240,
+              "protein": 16.8,
+              "carbs": 35.52,
+              "fiber": 10.8,
+              "fat": 1.2,
+              "cals": 244.8,
+              "source": "Woolies / FSANZ F004860"
+            },
+            {
+              "name": "Baby Spinach, fresh raw",
+              "grams": 160,
+              "protein": 4.48,
+              "carbs": 2.24,
+              "fiber": 3.52,
+              "fat": 0.64,
+              "cals": 35.2,
+              "source": "FSANZ AFCD F008323"
             },
             {
               "name": "Cherry Tomatoes, fresh",
-              "grams": 300,
-              "protein": 3.0,
-              "carbs": 10.5,
-              "fiber": 3.6,
-              "fat": 0.6,
-              "cals": 60.0,
+              "grams": 200,
+              "protein": 2.0,
+              "carbs": 7.0,
+              "fiber": 2.4,
+              "fat": 0.4,
+              "cals": 40.0,
               "source": "FSANZ AFCD F008681"
             },
             {
-              "name": "Lebanese Cucumber, fresh unpeeled",
-              "grams": 200,
-              "protein": 1.6,
-              "carbs": 3.6,
-              "fiber": 1.6,
-              "fat": 0.2,
-              "cals": 24.0,
-              "source": "FSANZ AFCD F003440"
-            },
-            {
-              "name": "Red Capsicum, raw",
-              "grams": 200,
-              "protein": 2.0,
-              "carbs": 9.0,
-              "fiber": 3.6,
-              "fat": 0.4,
-              "cals": 52.0,
-              "source": "FSANZ AFCD F001550"
-            },
-            {
-              "name": "Kalamata Olives, pitted",
-              "grams": 50,
-              "protein": 0.55,
-              "carbs": 0.6,
-              "fiber": 1.6,
-              "fat": 8.0,
-              "cals": 82.5,
-              "source": "Always Fresh / FSANZ"
+              "name": "Chicken Bone Broth (Woolworths/Tonrick)",
+              "grams": 500,
+              "protein": 18.0,
+              "carbs": 2.0,
+              "fiber": 0.0,
+              "fat": 1.5,
+              "cals": 95.0,
+              "source": "Macro Bone Broth NIP"
             },
             {
               "name": "Cobram Estate Extra Virgin Olive Oil",
-              "grams": 28,
+              "grams": 14,
               "protein": 0.0,
               "carbs": 0.0,
               "fiber": 0.0,
-              "fat": 25.76,
-              "cals": 231.8,
+              "fat": 12.88,
+              "cals": 115.9,
               "source": "Cobram Estate NIP (100ml = 92g fat)"
             }
           ],
           "profiles": {
             "standard": {
               "label": "Athletic Target",
-              "protein": "58.9g Protein",
-              "carbs": "53.3g Carbs (12.0g Fiber)",
-              "fat": "13.1g Fat",
-              "cals": "592 kcal",
-              "proteinNum": 58.9,
-              "carbsNum": 53.3,
-              "fiberNum": 12.0,
-              "fatNum": 13.1,
-              "calsNum": 592,
+              "protein": "53.3g Protein",
+              "carbs": "49.2g Carbs (5.0g Fiber)",
+              "fat": "7.2g Fat",
+              "cals": "485 kcal",
+              "proteinNum": 53.3,
+              "carbsNum": 49.2,
+              "fiberNum": 5.0,
+              "fatNum": 7.2,
+              "calsNum": 485,
               "servings": 4,
               "portionTip": "Standard 4-serving prep.",
               "auditBreakdown": [
                 {
                   "name": "Chicken Breast, skinless, raw (Coles/Woolworths RSPCA)",
-                  "grams": 600,
-                  "protein": 135.0,
+                  "grams": 700,
+                  "protein": 157.5,
                   "carbs": 0.0,
                   "fiber": 0.0,
-                  "fat": 9.0,
-                  "cals": 630.0,
+                  "fat": 10.5,
+                  "cals": 735.0,
                   "source": "FSANZ AFCD F002258 / Pack NIP"
                 },
                 {
-                  "name": "Vetta SMART High Protein Spirals Pasta, dry (375g pack)",
-                  "grams": 375,
-                  "protein": 93.38,
-                  "carbs": 189.38,
-                  "fiber": 37.5,
-                  "fat": 8.25,
-                  "cals": 1286.2,
-                  "source": "Vetta SMART Protein Spirals NIP (375g pack)"
+                  "name": "Jasmine Fragrant White Rice, dry (SunRice)",
+                  "grams": 190,
+                  "protein": 14.25,
+                  "carbs": 150.1,
+                  "fiber": 3.42,
+                  "fat": 1.52,
+                  "cals": 674.5,
+                  "source": "SunRice Pack NIP"
+                },
+                {
+                  "name": "Brown Lentils, canned, rinsed & drained",
+                  "grams": 240,
+                  "protein": 16.8,
+                  "carbs": 35.52,
+                  "fiber": 10.8,
+                  "fat": 1.2,
+                  "cals": 244.8,
+                  "source": "Woolies / FSANZ F004860"
+                },
+                {
+                  "name": "Baby Spinach, fresh raw",
+                  "grams": 160,
+                  "protein": 4.48,
+                  "carbs": 2.24,
+                  "fiber": 3.52,
+                  "fat": 0.64,
+                  "cals": 35.2,
+                  "source": "FSANZ AFCD F008323"
                 },
                 {
                   "name": "Cherry Tomatoes, fresh",
-                  "grams": 300,
-                  "protein": 3.0,
-                  "carbs": 10.5,
-                  "fiber": 3.6,
-                  "fat": 0.6,
-                  "cals": 60.0,
+                  "grams": 200,
+                  "protein": 2.0,
+                  "carbs": 7.0,
+                  "fiber": 2.4,
+                  "fat": 0.4,
+                  "cals": 40.0,
                   "source": "FSANZ AFCD F008681"
                 },
                 {
-                  "name": "Lebanese Cucumber, fresh unpeeled",
-                  "grams": 200,
-                  "protein": 1.6,
-                  "carbs": 3.6,
-                  "fiber": 1.6,
-                  "fat": 0.2,
-                  "cals": 24.0,
-                  "source": "FSANZ AFCD F003440"
-                },
-                {
-                  "name": "Red Capsicum, raw",
-                  "grams": 200,
-                  "protein": 2.0,
-                  "carbs": 9.0,
-                  "fiber": 3.6,
-                  "fat": 0.4,
-                  "cals": 52.0,
-                  "source": "FSANZ AFCD F001550"
-                },
-                {
-                  "name": "Kalamata Olives, pitted",
-                  "grams": 50,
-                  "protein": 0.55,
-                  "carbs": 0.6,
-                  "fiber": 1.6,
-                  "fat": 8.0,
-                  "cals": 82.5,
-                  "source": "Always Fresh / FSANZ"
+                  "name": "Chicken Bone Broth (Woolworths/Tonrick)",
+                  "grams": 500,
+                  "protein": 18.0,
+                  "carbs": 2.0,
+                  "fiber": 0.0,
+                  "fat": 1.5,
+                  "cals": 95.0,
+                  "source": "Macro Bone Broth NIP"
                 },
                 {
                   "name": "Cobram Estate Extra Virgin Olive Oil",
-                  "grams": 28,
+                  "grams": 14,
                   "protein": 0.0,
                   "carbs": 0.0,
                   "fiber": 0.0,
-                  "fat": 25.76,
-                  "cals": 231.8,
+                  "fat": 12.88,
+                  "cals": 115.9,
                   "source": "Cobram Estate NIP (100ml = 92g fat)"
                 }
               ]
             },
             "deficit": {
               "label": "Mild Deficit (Balanced)",
-              "protein": "41.5g Protein",
-              "carbs": "34.3g Carbs (8.3g Fiber)",
-              "fat": "9.5g Fat",
-              "cals": "405 kcal",
-              "proteinNum": 41.5,
-              "carbsNum": 34.3,
-              "fiberNum": 8.3,
-              "fatNum": 9.5,
-              "calsNum": 405,
+              "protein": "45.4g Protein",
+              "carbs": "34.5g Carbs (5.8g Fiber)",
+              "fat": "6.1g Fat",
+              "cals": "387 kcal",
+              "proteinNum": 45.4,
+              "carbsNum": 34.5,
+              "fiberNum": 5.8,
+              "fatNum": 6.1,
+              "calsNum": 387,
               "servings": 1,
-              "portionTip": "Toss 55g dry Vetta SMART Protein Spirals with 115g shredded chicken, cherry tomatoes, cucumber, red capsicum, 10g olives, and 1 tsp Italian EVOO-Dijon dressing.",
+              "portionTip": "Assemble container with 140g raw chicken breast, 25g dry jasmine rice, 80g brown lentils, cherry tomatoes, baby spinach, and 125ml spiced broth.",
               "auditBreakdown": [
                 {
                   "name": "Chicken Breast, skinless, raw (Coles/Woolworths RSPCA)",
-                  "grams": 115,
-                  "protein": 25.87,
+                  "grams": 140,
+                  "protein": 31.5,
                   "carbs": 0.0,
                   "fiber": 0.0,
-                  "fat": 1.72,
-                  "cals": 120.7,
+                  "fat": 2.1,
+                  "cals": 147.0,
                   "source": "FSANZ AFCD F002258 / Pack NIP"
                 },
                 {
-                  "name": "Vetta SMART High Protein Spirals Pasta, dry (375g pack)",
-                  "grams": 55,
-                  "protein": 13.7,
-                  "carbs": 27.78,
-                  "fiber": 5.5,
-                  "fat": 1.21,
-                  "cals": 188.7,
-                  "source": "Vetta SMART Protein Spirals NIP (375g pack)"
+                  "name": "Jasmine Fragrant White Rice, dry (SunRice)",
+                  "grams": 25,
+                  "protein": 1.88,
+                  "carbs": 19.75,
+                  "fiber": 0.45,
+                  "fat": 0.2,
+                  "cals": 88.8,
+                  "source": "SunRice Pack NIP"
+                },
+                {
+                  "name": "Brown Lentils, canned, rinsed & drained",
+                  "grams": 80,
+                  "protein": 5.6,
+                  "carbs": 11.84,
+                  "fiber": 3.6,
+                  "fat": 0.4,
+                  "cals": 81.6,
+                  "source": "Woolies / FSANZ F004860"
+                },
+                {
+                  "name": "Baby Spinach, fresh raw",
+                  "grams": 50,
+                  "protein": 1.4,
+                  "carbs": 0.7,
+                  "fiber": 1.1,
+                  "fat": 0.2,
+                  "cals": 11.0,
+                  "source": "FSANZ AFCD F008323"
                 },
                 {
                   "name": "Cherry Tomatoes, fresh",
-                  "grams": 75,
-                  "protein": 0.75,
-                  "carbs": 2.62,
-                  "fiber": 0.9,
-                  "fat": 0.15,
-                  "cals": 15.0,
+                  "grams": 50,
+                  "protein": 0.5,
+                  "carbs": 1.75,
+                  "fiber": 0.6,
+                  "fat": 0.1,
+                  "cals": 10.0,
                   "source": "FSANZ AFCD F008681"
                 },
                 {
-                  "name": "Lebanese Cucumber, fresh unpeeled",
-                  "grams": 60,
-                  "protein": 0.48,
-                  "carbs": 1.08,
-                  "fiber": 0.48,
-                  "fat": 0.06,
-                  "cals": 7.2,
-                  "source": "FSANZ AFCD F003440"
-                },
-                {
-                  "name": "Red Capsicum, raw",
-                  "grams": 60,
-                  "protein": 0.6,
-                  "carbs": 2.7,
-                  "fiber": 1.08,
-                  "fat": 0.12,
-                  "cals": 15.6,
-                  "source": "FSANZ AFCD F001550"
-                },
-                {
-                  "name": "Kalamata Olives, pitted",
-                  "grams": 10,
-                  "protein": 0.11,
-                  "carbs": 0.12,
-                  "fiber": 0.32,
-                  "fat": 1.6,
-                  "cals": 16.5,
-                  "source": "Always Fresh / FSANZ"
+                  "name": "Chicken Bone Broth (Woolworths/Tonrick)",
+                  "grams": 125,
+                  "protein": 4.5,
+                  "carbs": 0.5,
+                  "fiber": 0.0,
+                  "fat": 0.38,
+                  "cals": 23.8,
+                  "source": "Macro Bone Broth NIP"
                 },
                 {
                   "name": "Cobram Estate Extra Virgin Olive Oil",
-                  "grams": 5,
+                  "grams": 3,
                   "protein": 0.0,
                   "carbs": 0.0,
                   "fiber": 0.0,
-                  "fat": 4.6,
-                  "cals": 41.4,
+                  "fat": 2.76,
+                  "cals": 24.8,
                   "source": "Cobram Estate NIP (100ml = 92g fat)"
                 }
               ]
@@ -1461,59 +1461,58 @@
         },
         {
           "id": "c2_opt2",
-          "title": "Vietnamese Ginger-Star Anise Braised Beef, Butter Bean & Bok Choy Pot",
-          "cuisine": "Vietnamese / RecipeTin Inspired",
-          "proteinCategory": "Grass-Fed Beef",
-          "protein": "46.4g Protein",
-          "carbs": "13.0g Carbs (5.6g Fiber)",
-          "fat": "11.7g Fat",
-          "cals": "357 kcal",
+          "title": "Korean Ginger-Garlic Turkey, Cannellini & Bok Choy Skillet Braise",
+          "cuisine": "Korean / RecipeTin Inspired",
+          "proteinCategory": "Turkey / Game",
+          "protein": "53.9g Protein",
+          "carbs": "13.4g Carbs (6.2g Fiber)",
+          "fat": "9.1g Fat",
+          "cals": "364 kcal",
           "special": "NEW \u2022 RecipeTin Eats Style",
           "prep": "One-Pot Batch Braise (6 Servings)",
-          "clinical": "Soothing ginger & hormone-balancing greens",
+          "clinical": "Lean turkey protein, soothing ginger & leafy greens",
           "flavorMultipliers": [
-            "Fragrant pho-inspired ginger, cinnamon & GF tamari braise",
-            "Slow-braised grass-fed beef chuck & savory cup mushrooms",
-            "Creamy white butter beans soaking up aromatic broth",
-            "Crisp baby bok choy, lime & fresh coriander finish"
+            "Savory Nagi-style ginger, garlic, mild chili & GF tamari glaze",
+            "Deeply browned lean turkey mince & golden cup mushrooms",
+            "Creamy cannellini beans simmered in chicken bone broth",
+            "Crisp wilted baby bok choy & fresh lime squeeze"
           ],
           "ingredients": [
-            "1000g Grass-Fed Beef Chuck / Diced Steak (2 x 500g packs, cubed)",
-            "480g canned butter beans (rinsed & drained, 2 tins)",
+            "1200g Ingham's / Woolworths Lean Turkey Breast Mince (3 x 400g trays)",
+            "480g canned cannellini beans (rinsed & drained, 2 tins)",
             "300g fresh baby bok choy (halved)",
-            "250g white cup mushrooms (quartered)",
-            "600ml chicken bone broth",
+            "250g white cup mushrooms (sliced)",
+            "500ml chicken bone broth",
             "21g Cobram Estate Extra Virgin Olive Oil (1.5 tbsp)",
-            "1 brown onion (sliced) + 4 cloves garlic (minced) + 2 tbsp grated ginger + 1 tsp ground cinnamon + 3 tbsp gluten-free tamari + 2 fresh limes (juiced) + 1/2 cup fresh coriander"
+            "1 brown onion (diced) + 5 cloves garlic (minced) + 2 tbsp grated ginger + 3 tbsp gluten-free tamari + 1 tsp mild red chili + 2 fresh limes (juiced) + iodised salt"
           ],
           "method": [
-            "Heat 21g extra virgin olive oil in a Dutch oven over medium-high heat. Sear 1000g cubed beef chuck in batches until deeply browned, then set aside.",
-            "Saut\u00e9 1 sliced brown onion and 250g quartered mushrooms for 5 minutes until golden, then stir in 4 cloves minced garlic, 2 tbsp grated ginger, and 1 tsp cinnamon for 1 minute.",
-            "Return beef to the pot with 600ml chicken bone broth and 3 tbsp gluten-free tamari. Cover and simmer gently for 75 minutes until beef is fork-tender.",
-            "Stir in 480g drained butter beans and simmer uncovered 10 minutes to thicken slightly.",
-            "Fold in 300g halved bok choy for 3 minutes until bright green, then remove from heat and finish with fresh lime juice and chopped coriander."
+            "Heat 21g extra virgin olive oil in a wide braising pan over medium-high heat. Brown 1200g turkey mince in two batches with a pinch of iodised salt until caramelized, then set aside.",
+            "Saut\u00e9 1 diced brown onion and 250g sliced mushrooms for 5 minutes until golden. Stir in 5 cloves minced garlic, 2 tbsp grated ginger, and 1 tsp mild red chili for 45 seconds.",
+            "Return turkey to the pan with 500ml chicken bone broth, 3 tbsp gluten-free tamari, and 480g drained cannellini beans. Simmer uncovered for 12 minutes until glossy and slightly reduced.",
+            "Fold in 300g halved bok choy for 3 minutes until bright green and tender, then finish off-heat with fresh lime juice."
           ],
           "servings": 6,
           "auditBreakdown": [
             {
-              "name": "Grass-Fed Beef Chuck / Diced Steak, raw lean (Coles/Woolies)",
-              "grams": 1000,
-              "protein": 215.0,
+              "name": "Turkey Breast Mince, raw (Ingham's / Woolworths)",
+              "grams": 1200,
+              "protein": 261.6,
               "carbs": 0.0,
               "fiber": 0.0,
-              "fat": 45.0,
-              "cals": 1270.0,
-              "source": "FSANZ AFCD F000965"
+              "fat": 30.0,
+              "cals": 1320.0,
+              "source": "Ingham's NIP / FSANZ F008901"
             },
             {
-              "name": "Butter Beans, canned, rinsed & drained",
+              "name": "Cannellini Beans, canned, rinsed & drained",
               "grams": 480,
-              "protein": 31.2,
-              "carbs": 67.2,
-              "fiber": 26.4,
+              "protein": 33.12,
+              "carbs": 69.6,
+              "fiber": 29.76,
               "fat": 2.88,
-              "cals": 489.6,
-              "source": "Woolies Brand NIP"
+              "cals": 504.0,
+              "source": "Coles/Woolies Brand NIP"
             },
             {
               "name": "Bok Choy / Pak Choy, fresh raw",
@@ -1534,257 +1533,6 @@
               "fat": 0.5,
               "cals": 55.0,
               "source": "FSANZ AFCD F005705"
-            },
-            {
-              "name": "Chicken Bone Broth (Woolworths/Tonrick)",
-              "grams": 600,
-              "protein": 21.6,
-              "carbs": 2.4,
-              "fiber": 0.0,
-              "fat": 1.8,
-              "cals": 114.0,
-              "source": "Macro Bone Broth NIP"
-            },
-            {
-              "name": "Cobram Estate Extra Virgin Olive Oil",
-              "grams": 21,
-              "protein": 0.0,
-              "carbs": 0.0,
-              "fiber": 0.0,
-              "fat": 19.32,
-              "cals": 173.9,
-              "source": "Cobram Estate NIP (100ml = 92g fat)"
-            }
-          ],
-          "profiles": {
-            "standard": {
-              "label": "Athletic Target",
-              "protein": "46.4g Protein",
-              "carbs": "13.0g Carbs (5.6g Fiber)",
-              "fat": "11.7g Fat",
-              "cals": "357 kcal",
-              "proteinNum": 46.4,
-              "carbsNum": 13.0,
-              "fiberNum": 5.6,
-              "fatNum": 11.7,
-              "calsNum": 357,
-              "servings": 6,
-              "portionTip": "Standard 6-serving prep.",
-              "auditBreakdown": [
-                {
-                  "name": "Grass-Fed Beef Chuck / Diced Steak, raw lean (Coles/Woolies)",
-                  "grams": 1000,
-                  "protein": 215.0,
-                  "carbs": 0.0,
-                  "fiber": 0.0,
-                  "fat": 45.0,
-                  "cals": 1270.0,
-                  "source": "FSANZ AFCD F000965"
-                },
-                {
-                  "name": "Butter Beans, canned, rinsed & drained",
-                  "grams": 480,
-                  "protein": 31.2,
-                  "carbs": 67.2,
-                  "fiber": 26.4,
-                  "fat": 2.88,
-                  "cals": 489.6,
-                  "source": "Woolies Brand NIP"
-                },
-                {
-                  "name": "Bok Choy / Pak Choy, fresh raw",
-                  "grams": 300,
-                  "protein": 4.5,
-                  "carbs": 3.6,
-                  "fiber": 3.6,
-                  "fat": 0.6,
-                  "cals": 39.0,
-                  "source": "FSANZ AFCD F001103"
-                },
-                {
-                  "name": "White Button / Cup Mushrooms, raw",
-                  "grams": 250,
-                  "protein": 6.25,
-                  "carbs": 5.0,
-                  "fiber": 3.75,
-                  "fat": 0.5,
-                  "cals": 55.0,
-                  "source": "FSANZ AFCD F005705"
-                },
-                {
-                  "name": "Chicken Bone Broth (Woolworths/Tonrick)",
-                  "grams": 600,
-                  "protein": 21.6,
-                  "carbs": 2.4,
-                  "fiber": 0.0,
-                  "fat": 1.8,
-                  "cals": 114.0,
-                  "source": "Macro Bone Broth NIP"
-                },
-                {
-                  "name": "Cobram Estate Extra Virgin Olive Oil",
-                  "grams": 21,
-                  "protein": 0.0,
-                  "carbs": 0.0,
-                  "fiber": 0.0,
-                  "fat": 19.32,
-                  "cals": 173.9,
-                  "source": "Cobram Estate NIP (100ml = 92g fat)"
-                }
-              ]
-            },
-            "deficit": {
-              "label": "Mild Deficit (Balanced)",
-              "protein": "41.4g Protein",
-              "carbs": "14.0g Carbs (6.1g Fiber)",
-              "fat": "10.1g Fat",
-              "cals": "327 kcal",
-              "proteinNum": 41.4,
-              "carbsNum": 14.0,
-              "fiberNum": 6.1,
-              "fatNum": 10.1,
-              "calsNum": 327,
-              "servings": 1,
-              "portionTip": "Ladle 140g spiced Vietnamese beef with 85g butter beans, mushrooms, wilted bok choy, and fragrant ginger broth.",
-              "auditBreakdown": [
-                {
-                  "name": "Grass-Fed Beef Chuck / Diced Steak, raw lean (Coles/Woolies)",
-                  "grams": 140,
-                  "protein": 30.1,
-                  "carbs": 0.0,
-                  "fiber": 0.0,
-                  "fat": 6.3,
-                  "cals": 177.8,
-                  "source": "FSANZ AFCD F000965"
-                },
-                {
-                  "name": "Butter Beans, canned, rinsed & drained",
-                  "grams": 85,
-                  "protein": 5.52,
-                  "carbs": 11.9,
-                  "fiber": 4.67,
-                  "fat": 0.51,
-                  "cals": 86.7,
-                  "source": "Woolies Brand NIP"
-                },
-                {
-                  "name": "Bok Choy / Pak Choy, fresh raw",
-                  "grams": 60,
-                  "protein": 0.9,
-                  "carbs": 0.72,
-                  "fiber": 0.72,
-                  "fat": 0.12,
-                  "cals": 7.8,
-                  "source": "FSANZ AFCD F001103"
-                },
-                {
-                  "name": "White Button / Cup Mushrooms, raw",
-                  "grams": 50,
-                  "protein": 1.25,
-                  "carbs": 1.0,
-                  "fiber": 0.75,
-                  "fat": 0.1,
-                  "cals": 11.0,
-                  "source": "FSANZ AFCD F005705"
-                },
-                {
-                  "name": "Chicken Bone Broth (Woolworths/Tonrick)",
-                  "grams": 100,
-                  "protein": 3.6,
-                  "carbs": 0.4,
-                  "fiber": 0.0,
-                  "fat": 0.3,
-                  "cals": 19.0,
-                  "source": "Macro Bone Broth NIP"
-                },
-                {
-                  "name": "Cobram Estate Extra Virgin Olive Oil",
-                  "grams": 3,
-                  "protein": 0.0,
-                  "carbs": 0.0,
-                  "fiber": 0.0,
-                  "fat": 2.76,
-                  "cals": 24.8,
-                  "source": "Cobram Estate NIP (100ml = 92g fat)"
-                }
-              ]
-            }
-          }
-        },
-        {
-          "id": "c2_opt3",
-          "title": "French Bistro Mustard-Thyme Turkey, Lentil & Mushroom Skillet Braise",
-          "cuisine": "French / RecipeTin Inspired",
-          "proteinCategory": "Turkey / Game",
-          "protein": "54.3g Protein",
-          "carbs": "13.6g Carbs (5.0g Fiber)",
-          "fat": "9.1g Fat",
-          "cals": "364 kcal",
-          "special": "NEW \u2022 RecipeTin Eats Style",
-          "prep": "One-Pot Batch Braise (6 Servings)",
-          "clinical": "Lean turkey protein & leafy folate greens",
-          "flavorMultipliers": [
-            "Nagi-style Dijon mustard, fresh thyme & bone broth pan sauce",
-            "Deeply browned cup mushrooms & caramelized brown onion",
-            "Earthy brown lentils & wilted baby spinach",
-            "Fresh lemon & flat-leaf parsley brightness"
-          ],
-          "ingredients": [
-            "1200g Ingham's / Woolworths Lean Turkey Breast Mince (3 x 400g trays)",
-            "480g canned brown lentils (rinsed & drained, 2 tins)",
-            "300g white cup mushrooms (sliced)",
-            "180g fresh baby spinach leaves",
-            "500ml chicken bone broth",
-            "21g Cobram Estate Extra Virgin Olive Oil (1.5 tbsp)",
-            "1 brown onion (diced) + 4 cloves garlic (minced) + 1 tbsp fresh thyme + 1.5 tbsp Dijon mustard + 1 fresh lemon (juiced) + 1/3 cup fresh parsley"
-          ],
-          "method": [
-            "Heat 21g extra virgin olive oil in a wide braising pan over medium-high heat. Brown 1200g turkey mince in two batches until caramelized on the edges, then set aside.",
-            "Saut\u00e9 1 diced brown onion and 300g sliced mushrooms for 5 minutes until deeply golden. Add 4 cloves minced garlic and 1 tbsp fresh thyme for 45 seconds.",
-            "Return turkey to the pan with 500ml chicken bone broth, 1.5 tbsp Dijon mustard, and 480g drained brown lentils. Simmer uncovered for 12 minutes until glossy and reduced.",
-            "Fold in 180g baby spinach until just wilted, then finish off-heat with fresh lemon juice and chopped parsley."
-          ],
-          "servings": 6,
-          "auditBreakdown": [
-            {
-              "name": "Turkey Breast Mince, raw (Ingham's / Woolworths)",
-              "grams": 1200,
-              "protein": 261.6,
-              "carbs": 0.0,
-              "fiber": 0.0,
-              "fat": 30.0,
-              "cals": 1320.0,
-              "source": "Ingham's NIP / FSANZ F008901"
-            },
-            {
-              "name": "Brown Lentils, canned, rinsed & drained",
-              "grams": 480,
-              "protein": 33.6,
-              "carbs": 71.04,
-              "fiber": 21.6,
-              "fat": 2.4,
-              "cals": 489.6,
-              "source": "Woolies / FSANZ F004860"
-            },
-            {
-              "name": "White Button / Cup Mushrooms, raw",
-              "grams": 300,
-              "protein": 7.5,
-              "carbs": 6.0,
-              "fiber": 4.5,
-              "fat": 0.6,
-              "cals": 66.0,
-              "source": "FSANZ AFCD F005705"
-            },
-            {
-              "name": "Baby Spinach, fresh raw",
-              "grams": 180,
-              "protein": 5.04,
-              "carbs": 2.52,
-              "fiber": 3.96,
-              "fat": 0.72,
-              "cals": 39.6,
-              "source": "FSANZ AFCD F008323"
             },
             {
               "name": "Chicken Bone Broth (Woolworths/Tonrick)",
@@ -1810,13 +1558,13 @@
           "profiles": {
             "standard": {
               "label": "Athletic Target",
-              "protein": "54.3g Protein",
-              "carbs": "13.6g Carbs (5.0g Fiber)",
+              "protein": "53.9g Protein",
+              "carbs": "13.4g Carbs (6.2g Fiber)",
               "fat": "9.1g Fat",
               "cals": "364 kcal",
-              "proteinNum": 54.3,
-              "carbsNum": 13.6,
-              "fiberNum": 5.0,
+              "proteinNum": 53.9,
+              "carbsNum": 13.4,
+              "fiberNum": 6.2,
               "fatNum": 9.1,
               "calsNum": 364,
               "servings": 6,
@@ -1833,34 +1581,34 @@
                   "source": "Ingham's NIP / FSANZ F008901"
                 },
                 {
-                  "name": "Brown Lentils, canned, rinsed & drained",
+                  "name": "Cannellini Beans, canned, rinsed & drained",
                   "grams": 480,
-                  "protein": 33.6,
-                  "carbs": 71.04,
-                  "fiber": 21.6,
-                  "fat": 2.4,
-                  "cals": 489.6,
-                  "source": "Woolies / FSANZ F004860"
+                  "protein": 33.12,
+                  "carbs": 69.6,
+                  "fiber": 29.76,
+                  "fat": 2.88,
+                  "cals": 504.0,
+                  "source": "Coles/Woolies Brand NIP"
+                },
+                {
+                  "name": "Bok Choy / Pak Choy, fresh raw",
+                  "grams": 300,
+                  "protein": 4.5,
+                  "carbs": 3.6,
+                  "fiber": 3.6,
+                  "fat": 0.6,
+                  "cals": 39.0,
+                  "source": "FSANZ AFCD F001103"
                 },
                 {
                   "name": "White Button / Cup Mushrooms, raw",
-                  "grams": 300,
-                  "protein": 7.5,
-                  "carbs": 6.0,
-                  "fiber": 4.5,
-                  "fat": 0.6,
-                  "cals": 66.0,
+                  "grams": 250,
+                  "protein": 6.25,
+                  "carbs": 5.0,
+                  "fiber": 3.75,
+                  "fat": 0.5,
+                  "cals": 55.0,
                   "source": "FSANZ AFCD F005705"
-                },
-                {
-                  "name": "Baby Spinach, fresh raw",
-                  "grams": 180,
-                  "protein": 5.04,
-                  "carbs": 2.52,
-                  "fiber": 3.96,
-                  "fat": 0.72,
-                  "cals": 39.6,
-                  "source": "FSANZ AFCD F008323"
                 },
                 {
                   "name": "Chicken Bone Broth (Woolworths/Tonrick)",
@@ -1886,17 +1634,17 @@
             },
             "deficit": {
               "label": "Mild Deficit (Balanced)",
-              "protein": "42.0g Protein",
-              "carbs": "14.6g Carbs (5.5g Fiber)",
+              "protein": "41.6g Protein",
+              "carbs": "14.4g Carbs (6.7g Fiber)",
               "fat": "7.2g Fat",
               "cals": "303 kcal",
-              "proteinNum": 42.0,
-              "carbsNum": 14.6,
-              "fiberNum": 5.5,
+              "proteinNum": 41.6,
+              "carbsNum": 14.4,
+              "fiberNum": 6.7,
               "fatNum": 7.2,
               "calsNum": 303,
               "servings": 1,
-              "portionTip": "Portion 140g bistro turkey mince with 85g brown lentils, seared mushrooms, wilted baby spinach, and thyme-mustard jus.",
+              "portionTip": "Ladle 140g Korean-style ginger turkey with 85g cannellini beans, seared mushrooms, wilted bok choy, and savory broth.",
               "auditBreakdown": [
                 {
                   "name": "Turkey Breast Mince, raw (Ingham's / Woolworths)",
@@ -1909,34 +1657,34 @@
                   "source": "Ingham's NIP / FSANZ F008901"
                 },
                 {
-                  "name": "Brown Lentils, canned, rinsed & drained",
+                  "name": "Cannellini Beans, canned, rinsed & drained",
                   "grams": 85,
-                  "protein": 5.95,
-                  "carbs": 12.58,
-                  "fiber": 3.82,
-                  "fat": 0.42,
-                  "cals": 86.7,
-                  "source": "Woolies / FSANZ F004860"
+                  "protein": 5.87,
+                  "carbs": 12.32,
+                  "fiber": 5.27,
+                  "fat": 0.51,
+                  "cals": 89.2,
+                  "source": "Coles/Woolies Brand NIP"
+                },
+                {
+                  "name": "Bok Choy / Pak Choy, fresh raw",
+                  "grams": 60,
+                  "protein": 0.9,
+                  "carbs": 0.72,
+                  "fiber": 0.72,
+                  "fat": 0.12,
+                  "cals": 7.8,
+                  "source": "FSANZ AFCD F001103"
                 },
                 {
                   "name": "White Button / Cup Mushrooms, raw",
-                  "grams": 55,
-                  "protein": 1.38,
-                  "carbs": 1.1,
-                  "fiber": 0.83,
-                  "fat": 0.11,
-                  "cals": 12.1,
+                  "grams": 50,
+                  "protein": 1.25,
+                  "carbs": 1.0,
+                  "fiber": 0.75,
+                  "fat": 0.1,
+                  "cals": 11.0,
                   "source": "FSANZ AFCD F005705"
-                },
-                {
-                  "name": "Baby Spinach, fresh raw",
-                  "grams": 40,
-                  "protein": 1.12,
-                  "carbs": 0.56,
-                  "fiber": 0.88,
-                  "fat": 0.16,
-                  "cals": 8.8,
-                  "source": "FSANZ AFCD F008323"
                 },
                 {
                   "name": "Chicken Bone Broth (Woolworths/Tonrick)",
@@ -1963,37 +1711,37 @@
           }
         },
         {
-          "id": "c2_opt4",
-          "title": "Levantine Baharat-Spiced Lean Turkey, Chickpea & Capsicum Braise",
-          "cuisine": "Levantine / RecipeTin Inspired",
+          "id": "c2_opt3",
+          "title": "Italian Rosemary-Tomato Braised Turkey, Chickpea & Zucchini Skillet Stew",
+          "cuisine": "Italian / RecipeTin Inspired",
           "proteinCategory": "Turkey / Game",
-          "protein": "51.2g Protein",
-          "carbs": "17.4g Carbs (6.9g Fiber)",
-          "fat": "9.9g Fat",
-          "cals": "377 kcal",
-          "special": "NEW \u2022 High-Protein & Anti-Inflammatory",
+          "protein": "52.2g Protein",
+          "carbs": "18.8g Carbs (7.3g Fiber)",
+          "fat": "10.0g Fat",
+          "cals": "389 kcal",
+          "special": "NEW \u2022 RecipeTin Eats Style",
           "prep": "One-Pot Batch Braise (6 Servings)",
-          "clinical": "Lean turkey, filling fibre & cooked tomato antioxidants",
+          "clinical": "Cooked tomato antioxidants, lean turkey & filling fibre",
           "flavorMultipliers": [
-            "Warm toasted baharat spices (cumin, paprika, cinnamon)",
-            "Lean turkey mince in rich Italian tomato reduction",
-            "Sweet red capsicum strips & hearty chickpeas",
-            "Wilted baby spinach, lemon & parsley finish"
+            "Caramelized turkey mince in slow-simmered crushed Italian tomatoes",
+            "Aromatic thyme, oregano & roasted garlic soffritto in EVOO",
+            "Hearty chickpeas, tender zucchini half-moons & wilted spinach",
+            "Off-heat fresh lemon zest & chopped flat-leaf parsley"
           ],
           "ingredients": [
             "1200g Ingham's / Woolworths Lean Turkey Breast Mince (3 x 400g trays)",
             "480g canned chickpeas (rinsed & drained, 2 tins)",
-            "400g canned crushed Italian tomatoes (1 tin)",
-            "300g fresh red capsicum (sliced)",
-            "180g fresh baby spinach leaves",
+            "800g canned crushed Italian tomatoes (2 tins)",
+            "350g fresh zucchini (sliced into half-moons)",
+            "150g fresh baby spinach leaves",
             "21g Cobram Estate Extra Virgin Olive Oil (1.5 tbsp)",
-            "1 brown onion (diced) + 4 cloves garlic (minced) + 2 tsp ground cumin + 1.5 tsp smoked paprika + 1/2 tsp ground cinnamon + 1 fresh lemon (juiced) + 1/3 cup fresh parsley + iodised salt"
+            "1 brown onion (diced) + 5 cloves garlic (minced) + 1.5 tsp dried oregano + 1 tbsp fresh thyme + 1 fresh lemon (zested) + 1/3 cup fresh parsley + iodised salt"
           ],
           "method": [
-            "Heat 21g extra virgin olive oil in a Dutch oven over medium-high heat. Brown 1200g turkey mince in two batches until golden, breaking it up cleanly, then set aside.",
-            "Saut\u00e9 1 diced brown onion and 300g sliced red capsicum for 5 minutes. Stir in 4 cloves minced garlic, 2 tsp cumin, 1.5 tsp smoked paprika, 1/2 tsp cinnamon, and iodised salt for 1 minute.",
-            "Return turkey to the pot with 400g crushed Italian tomatoes and 480g drained chickpeas. Simmer uncovered for 15 minutes until rich and glossy.",
-            "Fold in 180g baby spinach to wilt, then remove from heat and finish with fresh lemon juice and chopped parsley."
+            "Heat 21g extra virgin olive oil in a heavy Dutch oven over medium-high heat. Brown 1200g turkey mince in two batches with iodised salt until golden, then transfer to a plate.",
+            "Saut\u00e9 1 diced brown onion for 4 minutes, then add 5 cloves minced garlic, 1.5 tsp dried oregano, and 1 tbsp fresh thyme for 45 seconds until fragrant.",
+            "Return turkey to the pot with 800g crushed Italian tomatoes and 480g drained chickpeas. Simmer uncovered for 15 minutes until rich and thickened.",
+            "Stir in 350g sliced zucchini and cook 6 minutes until tender, then fold in 150g baby spinach until wilted. Finish off-heat with fresh lemon zest and chopped parsley."
           ],
           "servings": 6,
           "auditBreakdown": [
@@ -2019,32 +1767,32 @@
             },
             {
               "name": "Canned Diced / Crushed Italian Tomatoes",
-              "grams": 400,
-              "protein": 4.8,
-              "carbs": 15.2,
-              "fiber": 4.4,
-              "fat": 0.8,
-              "cals": 96.0,
+              "grams": 800,
+              "protein": 9.6,
+              "carbs": 30.4,
+              "fiber": 8.8,
+              "fat": 1.6,
+              "cals": 192.0,
               "source": "Mutti / Woolies Italian NIP"
             },
             {
-              "name": "Red Capsicum, raw",
-              "grams": 300,
-              "protein": 3.0,
-              "carbs": 13.5,
-              "fiber": 5.4,
-              "fat": 0.6,
-              "cals": 78.0,
-              "source": "FSANZ AFCD F001550"
+              "name": "Zucchini, raw unpeeled",
+              "grams": 350,
+              "protein": 4.9,
+              "carbs": 7.35,
+              "fiber": 3.85,
+              "fat": 0.7,
+              "cals": 56.0,
+              "source": "FSANZ AFCD F009581"
             },
             {
               "name": "Baby Spinach, fresh raw",
-              "grams": 180,
-              "protein": 5.04,
-              "carbs": 2.52,
-              "fiber": 3.96,
-              "fat": 0.72,
-              "cals": 39.6,
+              "grams": 150,
+              "protein": 4.2,
+              "carbs": 2.1,
+              "fiber": 3.3,
+              "fat": 0.6,
+              "cals": 33.0,
               "source": "FSANZ AFCD F008323"
             },
             {
@@ -2061,15 +1809,15 @@
           "profiles": {
             "standard": {
               "label": "Athletic Target",
-              "protein": "51.2g Protein",
-              "carbs": "17.4g Carbs (6.9g Fiber)",
-              "fat": "9.9g Fat",
-              "cals": "377 kcal",
-              "proteinNum": 51.2,
-              "carbsNum": 17.4,
-              "fiberNum": 6.9,
-              "fatNum": 9.9,
-              "calsNum": 377,
+              "protein": "52.2g Protein",
+              "carbs": "18.8g Carbs (7.3g Fiber)",
+              "fat": "10.0g Fat",
+              "cals": "389 kcal",
+              "proteinNum": 52.2,
+              "carbsNum": 18.8,
+              "fiberNum": 7.3,
+              "fatNum": 10.0,
+              "calsNum": 389,
               "servings": 6,
               "portionTip": "Standard 6-serving prep.",
               "auditBreakdown": [
@@ -2095,32 +1843,32 @@
                 },
                 {
                   "name": "Canned Diced / Crushed Italian Tomatoes",
-                  "grams": 400,
-                  "protein": 4.8,
-                  "carbs": 15.2,
-                  "fiber": 4.4,
-                  "fat": 0.8,
-                  "cals": 96.0,
+                  "grams": 800,
+                  "protein": 9.6,
+                  "carbs": 30.4,
+                  "fiber": 8.8,
+                  "fat": 1.6,
+                  "cals": 192.0,
                   "source": "Mutti / Woolies Italian NIP"
                 },
                 {
-                  "name": "Red Capsicum, raw",
-                  "grams": 300,
-                  "protein": 3.0,
-                  "carbs": 13.5,
-                  "fiber": 5.4,
-                  "fat": 0.6,
-                  "cals": 78.0,
-                  "source": "FSANZ AFCD F001550"
+                  "name": "Zucchini, raw unpeeled",
+                  "grams": 350,
+                  "protein": 4.9,
+                  "carbs": 7.35,
+                  "fiber": 3.85,
+                  "fat": 0.7,
+                  "cals": 56.0,
+                  "source": "FSANZ AFCD F009581"
                 },
                 {
                   "name": "Baby Spinach, fresh raw",
-                  "grams": 180,
-                  "protein": 5.04,
-                  "carbs": 2.52,
-                  "fiber": 3.96,
-                  "fat": 0.72,
-                  "cals": 39.6,
+                  "grams": 150,
+                  "protein": 4.2,
+                  "carbs": 2.1,
+                  "fiber": 3.3,
+                  "fat": 0.6,
+                  "cals": 33.0,
                   "source": "FSANZ AFCD F008323"
                 },
                 {
@@ -2137,17 +1885,17 @@
             },
             "deficit": {
               "label": "Mild Deficit (Balanced)",
-              "protein": "38.8g Protein",
-              "carbs": "18.6g Carbs (7.6g Fiber)",
-              "fat": "8.0g Fat",
-              "cals": "317 kcal",
-              "proteinNum": 38.8,
-              "carbsNum": 18.6,
-              "fiberNum": 7.6,
-              "fatNum": 8.0,
-              "calsNum": 317,
+              "protein": "39.8g Protein",
+              "carbs": "19.4g Carbs (7.8g Fiber)",
+              "fat": "8.2g Fat",
+              "cals": "325 kcal",
+              "proteinNum": 39.8,
+              "carbsNum": 19.4,
+              "fiberNum": 7.8,
+              "fatNum": 8.2,
+              "calsNum": 325,
               "servings": 1,
-              "portionTip": "Ladle 140g baharat-spiced turkey with 85g chickpeas, sweet capsicum, wilted baby spinach, and rich tomato gravy.",
+              "portionTip": "Ladle 140g braised Italian turkey with 85g chickpeas, zucchini, wilted spinach, and rich tomato herb sauce.",
               "auditBreakdown": [
                 {
                   "name": "Turkey Breast Mince, raw (Ingham's / Woolworths)",
@@ -2171,23 +1919,23 @@
                 },
                 {
                   "name": "Canned Diced / Crushed Italian Tomatoes",
-                  "grams": 70,
-                  "protein": 0.84,
-                  "carbs": 2.66,
-                  "fiber": 0.77,
-                  "fat": 0.14,
-                  "cals": 16.8,
+                  "grams": 120,
+                  "protein": 1.44,
+                  "carbs": 4.56,
+                  "fiber": 1.32,
+                  "fat": 0.24,
+                  "cals": 28.8,
                   "source": "Mutti / Woolies Italian NIP"
                 },
                 {
-                  "name": "Red Capsicum, raw",
-                  "grams": 55,
-                  "protein": 0.55,
-                  "carbs": 2.48,
-                  "fiber": 0.99,
-                  "fat": 0.11,
-                  "cals": 14.3,
-                  "source": "FSANZ AFCD F001550"
+                  "name": "Zucchini, raw unpeeled",
+                  "grams": 65,
+                  "protein": 0.91,
+                  "carbs": 1.37,
+                  "fiber": 0.72,
+                  "fat": 0.13,
+                  "cals": 10.4,
+                  "source": "FSANZ AFCD F009581"
                 },
                 {
                   "name": "Baby Spinach, fresh raw",
@@ -2198,6 +1946,288 @@
                   "fat": 0.16,
                   "cals": 8.8,
                   "source": "FSANZ AFCD F008323"
+                },
+                {
+                  "name": "Cobram Estate Extra Virgin Olive Oil",
+                  "grams": 3,
+                  "protein": 0.0,
+                  "carbs": 0.0,
+                  "fiber": 0.0,
+                  "fat": 2.76,
+                  "cals": 24.8,
+                  "source": "Cobram Estate NIP (100ml = 92g fat)"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "c2_opt4",
+          "title": "Mexican Ancho-Paprika Braised Beef, Black Bean & Sweet Potato Stew",
+          "cuisine": "Mexican / RecipeTin Inspired",
+          "proteinCategory": "Grass-Fed Beef",
+          "protein": "46.2g Protein",
+          "carbs": "29.5g Carbs (8.7g Fiber)",
+          "fat": "11.8g Fat",
+          "cals": "429 kcal",
+          "special": "NEW \u2022 RecipeTin Eats Style",
+          "prep": "Dutch Oven Slow Braise (6 Servings)",
+          "clinical": "Iron-rich lean beef, slow-release carbs & black bean fibre",
+          "flavorMultipliers": [
+            "Deeply seared grass-fed beef chuck with smoky paprika & cumin",
+            "Velvety gold sweet potato chunks & hearty black beans",
+            "Rich crushed tomato & chicken bone broth reduction",
+            "Bright fresh lime juice & coriander finish"
+          ],
+          "ingredients": [
+            "1000g Grass-Fed Beef Chuck / Diced Steak (2 x 500g packs, cubed)",
+            "480g canned black beans (rinsed & drained, 2 tins)",
+            "400g canned crushed Italian tomatoes (1 tin)",
+            "400g gold sweet potato (peeled & diced into 2cm cubes)",
+            "250g fresh red capsicum (diced)",
+            "400ml chicken bone broth",
+            "21g Cobram Estate Extra Virgin Olive Oil (1.5 tbsp)",
+            "1 brown onion (diced) + 5 cloves garlic (minced) + 2 tsp smoked paprika + 2 tsp ground cumin + 1 tsp dried oregano + 2 fresh limes (juiced) + 1/2 cup fresh coriander + iodised salt"
+          ],
+          "method": [
+            "Pat 1000g cubed beef chuck dry and season with iodised salt. Heat 21g extra virgin olive oil in a Dutch oven over high heat and sear beef in two batches until deeply browned; set aside.",
+            "Saut\u00e9 1 diced brown onion and 250g diced red capsicum for 4 minutes. Stir in 5 cloves minced garlic, 2 tsp smoked paprika, 2 tsp ground cumin, and 1 tsp dried oregano for 45 seconds.",
+            "Return beef to the pot with 400ml chicken bone broth and 400g crushed Italian tomatoes. Cover and simmer gently for 60 minutes until beef is tender.",
+            "Add 400g diced sweet potato and 480g drained black beans; simmer uncovered 18 minutes until sweet potato is fork-tender and stew is thick. Finish off-heat with fresh lime juice and chopped coriander."
+          ],
+          "servings": 6,
+          "auditBreakdown": [
+            {
+              "name": "Grass-Fed Beef Chuck / Diced Steak, raw lean (Coles/Woolies)",
+              "grams": 1000,
+              "protein": 215.0,
+              "carbs": 0.0,
+              "fiber": 0.0,
+              "fat": 45.0,
+              "cals": 1270.0,
+              "source": "FSANZ AFCD F000965"
+            },
+            {
+              "name": "Black Beans, canned, rinsed & drained",
+              "grams": 480,
+              "protein": 34.56,
+              "carbs": 76.8,
+              "fiber": 31.2,
+              "fat": 3.84,
+              "cals": 547.2,
+              "source": "Edgell / Coles Brand NIP"
+            },
+            {
+              "name": "Canned Diced / Crushed Italian Tomatoes",
+              "grams": 400,
+              "protein": 4.8,
+              "carbs": 15.2,
+              "fiber": 4.4,
+              "fat": 0.8,
+              "cals": 96.0,
+              "source": "Mutti / Woolies Italian NIP"
+            },
+            {
+              "name": "Gold Sweet Potato, raw peeled",
+              "grams": 400,
+              "protein": 6.0,
+              "carbs": 72.0,
+              "fiber": 12.0,
+              "fat": 0.4,
+              "cals": 344.0,
+              "source": "FSANZ AFCD F008455"
+            },
+            {
+              "name": "Red Capsicum, raw",
+              "grams": 250,
+              "protein": 2.5,
+              "carbs": 11.25,
+              "fiber": 4.5,
+              "fat": 0.5,
+              "cals": 65.0,
+              "source": "FSANZ AFCD F001550"
+            },
+            {
+              "name": "Chicken Bone Broth (Woolworths/Tonrick)",
+              "grams": 400,
+              "protein": 14.4,
+              "carbs": 1.6,
+              "fiber": 0.0,
+              "fat": 1.2,
+              "cals": 76.0,
+              "source": "Macro Bone Broth NIP"
+            },
+            {
+              "name": "Cobram Estate Extra Virgin Olive Oil",
+              "grams": 21,
+              "protein": 0.0,
+              "carbs": 0.0,
+              "fiber": 0.0,
+              "fat": 19.32,
+              "cals": 173.9,
+              "source": "Cobram Estate NIP (100ml = 92g fat)"
+            }
+          ],
+          "profiles": {
+            "standard": {
+              "label": "Athletic Target",
+              "protein": "46.2g Protein",
+              "carbs": "29.5g Carbs (8.7g Fiber)",
+              "fat": "11.8g Fat",
+              "cals": "429 kcal",
+              "proteinNum": 46.2,
+              "carbsNum": 29.5,
+              "fiberNum": 8.7,
+              "fatNum": 11.8,
+              "calsNum": 429,
+              "servings": 6,
+              "portionTip": "Standard 6-serving prep.",
+              "auditBreakdown": [
+                {
+                  "name": "Grass-Fed Beef Chuck / Diced Steak, raw lean (Coles/Woolies)",
+                  "grams": 1000,
+                  "protein": 215.0,
+                  "carbs": 0.0,
+                  "fiber": 0.0,
+                  "fat": 45.0,
+                  "cals": 1270.0,
+                  "source": "FSANZ AFCD F000965"
+                },
+                {
+                  "name": "Black Beans, canned, rinsed & drained",
+                  "grams": 480,
+                  "protein": 34.56,
+                  "carbs": 76.8,
+                  "fiber": 31.2,
+                  "fat": 3.84,
+                  "cals": 547.2,
+                  "source": "Edgell / Coles Brand NIP"
+                },
+                {
+                  "name": "Canned Diced / Crushed Italian Tomatoes",
+                  "grams": 400,
+                  "protein": 4.8,
+                  "carbs": 15.2,
+                  "fiber": 4.4,
+                  "fat": 0.8,
+                  "cals": 96.0,
+                  "source": "Mutti / Woolies Italian NIP"
+                },
+                {
+                  "name": "Gold Sweet Potato, raw peeled",
+                  "grams": 400,
+                  "protein": 6.0,
+                  "carbs": 72.0,
+                  "fiber": 12.0,
+                  "fat": 0.4,
+                  "cals": 344.0,
+                  "source": "FSANZ AFCD F008455"
+                },
+                {
+                  "name": "Red Capsicum, raw",
+                  "grams": 250,
+                  "protein": 2.5,
+                  "carbs": 11.25,
+                  "fiber": 4.5,
+                  "fat": 0.5,
+                  "cals": 65.0,
+                  "source": "FSANZ AFCD F001550"
+                },
+                {
+                  "name": "Chicken Bone Broth (Woolworths/Tonrick)",
+                  "grams": 400,
+                  "protein": 14.4,
+                  "carbs": 1.6,
+                  "fiber": 0.0,
+                  "fat": 1.2,
+                  "cals": 76.0,
+                  "source": "Macro Bone Broth NIP"
+                },
+                {
+                  "name": "Cobram Estate Extra Virgin Olive Oil",
+                  "grams": 21,
+                  "protein": 0.0,
+                  "carbs": 0.0,
+                  "fiber": 0.0,
+                  "fat": 19.32,
+                  "cals": 173.9,
+                  "source": "Cobram Estate NIP (100ml = 92g fat)"
+                }
+              ]
+            },
+            "deficit": {
+              "label": "Mild Deficit (Balanced)",
+              "protein": "39.9g Protein",
+              "carbs": "29.6g Carbs (9.0g Fiber)",
+              "fat": "10.0g Fat",
+              "cals": "388 kcal",
+              "proteinNum": 39.9,
+              "carbsNum": 29.6,
+              "fiberNum": 9.0,
+              "fatNum": 10.0,
+              "calsNum": 388,
+              "servings": 1,
+              "portionTip": "Ladle 135g smoky braised beef with 85g black beans, 60g tender sweet potato, capsicum, and rich spiced broth.",
+              "auditBreakdown": [
+                {
+                  "name": "Grass-Fed Beef Chuck / Diced Steak, raw lean (Coles/Woolies)",
+                  "grams": 135,
+                  "protein": 29.03,
+                  "carbs": 0.0,
+                  "fiber": 0.0,
+                  "fat": 6.08,
+                  "cals": 171.5,
+                  "source": "FSANZ AFCD F000965"
+                },
+                {
+                  "name": "Black Beans, canned, rinsed & drained",
+                  "grams": 85,
+                  "protein": 6.12,
+                  "carbs": 13.6,
+                  "fiber": 5.52,
+                  "fat": 0.68,
+                  "cals": 96.9,
+                  "source": "Edgell / Coles Brand NIP"
+                },
+                {
+                  "name": "Canned Diced / Crushed Italian Tomatoes",
+                  "grams": 70,
+                  "protein": 0.84,
+                  "carbs": 2.66,
+                  "fiber": 0.77,
+                  "fat": 0.14,
+                  "cals": 16.8,
+                  "source": "Mutti / Woolies Italian NIP"
+                },
+                {
+                  "name": "Gold Sweet Potato, raw peeled",
+                  "grams": 60,
+                  "protein": 0.9,
+                  "carbs": 10.8,
+                  "fiber": 1.8,
+                  "fat": 0.06,
+                  "cals": 51.6,
+                  "source": "FSANZ AFCD F008455"
+                },
+                {
+                  "name": "Red Capsicum, raw",
+                  "grams": 50,
+                  "protein": 0.5,
+                  "carbs": 2.25,
+                  "fiber": 0.9,
+                  "fat": 0.1,
+                  "cals": 13.0,
+                  "source": "FSANZ AFCD F001550"
+                },
+                {
+                  "name": "Chicken Bone Broth (Woolworths/Tonrick)",
+                  "grams": 70,
+                  "protein": 2.52,
+                  "carbs": 0.28,
+                  "fiber": 0.0,
+                  "fat": 0.21,
+                  "cals": 13.3,
+                  "source": "Macro Bone Broth NIP"
                 },
                 {
                   "name": "Cobram Estate Extra Virgin Olive Oil",
@@ -2442,47 +2472,47 @@
         },
         {
           "id": "c3_opt2",
-          "title": "Nagi's Miso-Marinated Baked Salmon with Edamame & Charred Bok Choy",
-          "cuisine": "Japanese / RecipeTin Eats",
-          "proteinCategory": "Tasmanian Salmon",
-          "protein": "41.2g Protein",
-          "carbs": "31.5g Carbs (4.7g Fiber)",
-          "fat": "26.1g Fat",
-          "cals": "535 kcal",
-          "special": "NEW \u2022 RecipeTin Eats Miso Salmon",
-          "prep": "15-Min Oven Bake (24h Marinate, 4 Servings)",
-          "clinical": "Omega-3 salmon, probiotic white miso & hormone-balancing greens",
+          "title": "Vietnamese Caramel-Ginger Pan-Seared Barramundi with Edamame & Bok Choy",
+          "cuisine": "Vietnamese / RecipeTin Inspired",
+          "proteinCategory": "Australian Barramundi",
+          "protein": "42.2g Protein",
+          "carbs": "12.8g Carbs (6.7g Fiber)",
+          "fat": "11.8g Fat",
+          "cals": "337 kcal",
+          "special": "NEW \u2022 RecipeTin Eats Style",
+          "prep": "15-Min Pan-Sear (4 Servings)",
+          "clinical": "Lean Australian fish, soothing ginger & hormone-balancing greens",
           "flavorMultipliers": [
-            "Nagi's 4-ingredient white miso, mirin, sake & honey marinade (24-48h)",
-            "Scrape-off caramelization technique (180\u00b0C bake + 2-min grill finish)",
-            "Steamed jasmine rice studded with high-protein shelled edamame",
-            "Blistered baby bok choy & toasted sesame-shallot garnish"
+            "Crispy-skinned Australian barramundi glazed in ginger-tamari",
+            "Garlic-chili blistered baby bok choy",
+            "High-protein shelled edamame & earthy brown lentils",
+            "Fresh lime squeeze & fragrant coriander finish"
           ],
           "ingredients": [
-            "600g Tasmanian Atlantic Salmon (4 x 150g skin-on fillets or 1 side of salmon)",
+            "600g Australian Barramundi Fillets (4 x 150g skin-on fillets)",
             "240g frozen shelled edamame beans (thawed)",
-            "140g SunRice Jasmine Fragrant White Rice (dry, steamed)",
+            "240g canned brown lentils (rinsed & drained, 1 tin)",
             "300g fresh baby bok choy (halved lengthwise)",
-            "14g Cobram Estate Extra Virgin Olive Oil (1 tbsp)",
-            "3 tbsp white miso paste (Hikari) + 1.5 tbsp mirin + 1.5 tbsp sake (or rice vinegar) + 1 tbsp sugar or honey + 1 tsp toasted sesame seeds + sliced shallots + pinch iodised salt"
+            "20g Cobram Estate Extra Virgin Olive Oil (1.5 tbsp)",
+            "2 tbsp gluten-free tamari + 1.5 tbsp grated ginger + 3 cloves garlic (minced) + 1/2 tsp mild red chili + 2 fresh limes (juiced) + 1/3 cup fresh coriander + iodised salt"
           ],
           "method": [
-            "Whisk 3 tbsp white miso paste, 1.5 tbsp mirin, 1.5 tbsp sake (or rice vinegar), and 1 tbsp sugar or honey until smooth. Coat 600g salmon evenly, wrap tightly, and refrigerate 24 to 48 hours.",
-            "Preheat oven to 180\u00b0C. Scrape excess marinade off the salmon (do not rinse) so it caramelizes without burning, place skin-side down on a lined tray, and bake 15 minutes until cooked through (>74\u00b0C), finishing under the grill for 1 to 2 minutes until golden.",
-            "Meanwhile, steam 140g jasmine rice with a pinch of iodised salt and fold 240g shelled edamame through the hot rice.",
-            "Quickly sear 300g halved bok choy in 14g extra virgin olive oil for 2 minutes until lightly charred. Plate the caramelized miso salmon over edamame rice alongside bok choy and garnish with toasted sesame seeds and shallots."
+            "Pat 600g barramundi fillets dry and season with iodised salt. Heat half the 20g extra virgin olive oil in a large skillet over medium-high heat and sear fillets skin-side down 4 minutes, flip, and cook 2 minutes until cooked through (>74\u00b0C); set aside.",
+            "Add remaining olive oil to the pan and sear 300g halved bok choy for 2 minutes until lightly charred; transfer to plates.",
+            "In the same pan, toss 3 cloves minced garlic, 1.5 tbsp grated ginger, 1/2 tsp mild red chili, 240g shelled edamame, 240g drained brown lentils, and 2 tbsp gluten-free tamari for 2 minutes until glossy and aromatic.",
+            "Plate crispy barramundi atop the edamame lentils and bok choy, finishing with fresh lime juice and chopped coriander."
           ],
           "servings": 4,
           "auditBreakdown": [
             {
-              "name": "Atlantic Salmon, raw skin-on fillet (Woolworths/Tassal)",
+              "name": "Barramundi Fillet, raw skin-on (Coles/Woolworths)",
               "grams": 600,
-              "protein": 122.4,
+              "protein": 120.0,
               "carbs": 0.0,
               "fiber": 0.0,
-              "fat": 78.0,
-              "cals": 1212.0,
-              "source": "FSANZ AFCD F007551 / Tassal NIP"
+              "fat": 15.0,
+              "cals": 624.0,
+              "source": "FSANZ AFCD F000492"
             },
             {
               "name": "Edamame, shelled soybeans (Coles/Woolworths Frozen)",
@@ -2495,14 +2525,14 @@
               "source": "Woolworths NIP / FSANZ F008012"
             },
             {
-              "name": "Jasmine Fragrant White Rice, dry (SunRice)",
-              "grams": 140,
-              "protein": 10.5,
-              "carbs": 110.6,
-              "fiber": 2.52,
-              "fat": 1.12,
-              "cals": 497.0,
-              "source": "SunRice Pack NIP"
+              "name": "Brown Lentils, canned, rinsed & drained",
+              "grams": 240,
+              "protein": 16.8,
+              "carbs": 35.52,
+              "fiber": 10.8,
+              "fat": 1.2,
+              "cals": 244.8,
+              "source": "Woolies / FSANZ F004860"
             },
             {
               "name": "Bok Choy / Pak Choy, fresh raw",
@@ -2516,39 +2546,39 @@
             },
             {
               "name": "Cobram Estate Extra Virgin Olive Oil",
-              "grams": 14,
+              "grams": 20,
               "protein": 0.0,
               "carbs": 0.0,
               "fiber": 0.0,
-              "fat": 12.88,
-              "cals": 115.9,
+              "fat": 18.4,
+              "cals": 165.6,
               "source": "Cobram Estate NIP (100ml = 92g fat)"
             }
           ],
           "profiles": {
             "standard": {
               "label": "Athletic Target",
-              "protein": "41.2g Protein",
-              "carbs": "31.5g Carbs (4.7g Fiber)",
-              "fat": "26.1g Fat",
-              "cals": "535 kcal",
-              "proteinNum": 41.2,
-              "carbsNum": 31.5,
-              "fiberNum": 4.7,
-              "fatNum": 26.1,
-              "calsNum": 535,
+              "protein": "42.2g Protein",
+              "carbs": "12.8g Carbs (6.7g Fiber)",
+              "fat": "11.8g Fat",
+              "cals": "337 kcal",
+              "proteinNum": 42.2,
+              "carbsNum": 12.8,
+              "fiberNum": 6.7,
+              "fatNum": 11.8,
+              "calsNum": 337,
               "servings": 4,
               "portionTip": "Standard 4-serving prep.",
               "auditBreakdown": [
                 {
-                  "name": "Atlantic Salmon, raw skin-on fillet (Woolworths/Tassal)",
+                  "name": "Barramundi Fillet, raw skin-on (Coles/Woolworths)",
                   "grams": 600,
-                  "protein": 122.4,
+                  "protein": 120.0,
                   "carbs": 0.0,
                   "fiber": 0.0,
-                  "fat": 78.0,
-                  "cals": 1212.0,
-                  "source": "FSANZ AFCD F007551 / Tassal NIP"
+                  "fat": 15.0,
+                  "cals": 624.0,
+                  "source": "FSANZ AFCD F000492"
                 },
                 {
                   "name": "Edamame, shelled soybeans (Coles/Woolworths Frozen)",
@@ -2561,14 +2591,14 @@
                   "source": "Woolworths NIP / FSANZ F008012"
                 },
                 {
-                  "name": "Jasmine Fragrant White Rice, dry (SunRice)",
-                  "grams": 140,
-                  "protein": 10.5,
-                  "carbs": 110.6,
-                  "fiber": 2.52,
-                  "fat": 1.12,
-                  "cals": 497.0,
-                  "source": "SunRice Pack NIP"
+                  "name": "Brown Lentils, canned, rinsed & drained",
+                  "grams": 240,
+                  "protein": 16.8,
+                  "carbs": 35.52,
+                  "fiber": 10.8,
+                  "fat": 1.2,
+                  "cals": 244.8,
+                  "source": "Woolies / FSANZ F004860"
                 },
                 {
                   "name": "Bok Choy / Pak Choy, fresh raw",
@@ -2582,39 +2612,39 @@
                 },
                 {
                   "name": "Cobram Estate Extra Virgin Olive Oil",
-                  "grams": 14,
+                  "grams": 20,
                   "protein": 0.0,
                   "carbs": 0.0,
                   "fiber": 0.0,
-                  "fat": 12.88,
-                  "cals": 115.9,
+                  "fat": 18.4,
+                  "cals": 165.6,
                   "source": "Cobram Estate NIP (100ml = 92g fat)"
                 }
               ]
             },
             "deficit": {
               "label": "Mild Deficit (Balanced)",
-              "protein": "37.4g Protein",
-              "carbs": "24.6g Carbs (5.4g Fiber)",
-              "fat": "23.1g Fat",
-              "cals": "464 kcal",
-              "proteinNum": 37.4,
-              "carbsNum": 24.6,
-              "fiberNum": 5.4,
-              "fatNum": 23.1,
-              "calsNum": 464,
+              "protein": "40.1g Protein",
+              "carbs": "15.9g Carbs (8.3g Fiber)",
+              "fat": "11.1g Fat",
+              "cals": "337 kcal",
+              "proteinNum": 40.1,
+              "carbsNum": 15.9,
+              "fiberNum": 8.3,
+              "fatNum": 11.1,
+              "calsNum": 337,
               "servings": 1,
-              "portionTip": "Bake 125g miso-marinated salmon fillet and serve with 25g dry jasmine rice, 75g shelled edamame, and 90g charred baby bok choy.",
+              "portionTip": "Serve 125g crispy ginger-tamari barramundi over 75g edamame, 75g brown lentils, and 85g blistered bok choy.",
               "auditBreakdown": [
                 {
-                  "name": "Atlantic Salmon, raw skin-on fillet (Woolworths/Tassal)",
+                  "name": "Barramundi Fillet, raw skin-on (Coles/Woolworths)",
                   "grams": 125,
-                  "protein": 25.5,
+                  "protein": 25.0,
                   "carbs": 0.0,
                   "fiber": 0.0,
-                  "fat": 16.25,
-                  "cals": 252.5,
-                  "source": "FSANZ AFCD F007551 / Tassal NIP"
+                  "fat": 3.12,
+                  "cals": 130.0,
+                  "source": "FSANZ AFCD F000492"
                 },
                 {
                   "name": "Edamame, shelled soybeans (Coles/Woolworths Frozen)",
@@ -2627,33 +2657,33 @@
                   "source": "Woolworths NIP / FSANZ F008012"
                 },
                 {
-                  "name": "Jasmine Fragrant White Rice, dry (SunRice)",
-                  "grams": 25,
-                  "protein": 1.88,
-                  "carbs": 19.75,
-                  "fiber": 0.45,
-                  "fat": 0.2,
-                  "cals": 88.8,
-                  "source": "SunRice Pack NIP"
+                  "name": "Brown Lentils, canned, rinsed & drained",
+                  "grams": 75,
+                  "protein": 5.25,
+                  "carbs": 11.1,
+                  "fiber": 3.38,
+                  "fat": 0.38,
+                  "cals": 76.5,
+                  "source": "Woolies / FSANZ F004860"
                 },
                 {
                   "name": "Bok Choy / Pak Choy, fresh raw",
-                  "grams": 90,
-                  "protein": 1.35,
-                  "carbs": 1.08,
-                  "fiber": 1.08,
-                  "fat": 0.18,
-                  "cals": 11.7,
+                  "grams": 85,
+                  "protein": 1.27,
+                  "carbs": 1.02,
+                  "fiber": 1.02,
+                  "fat": 0.17,
+                  "cals": 11.0,
                   "source": "FSANZ AFCD F001103"
                 },
                 {
                   "name": "Cobram Estate Extra Virgin Olive Oil",
-                  "grams": 3,
+                  "grams": 4,
                   "protein": 0.0,
                   "carbs": 0.0,
                   "fiber": 0.0,
-                  "fat": 2.76,
-                  "cals": 24.8,
+                  "fat": 3.68,
+                  "cals": 33.1,
                   "source": "Cobram Estate NIP (100ml = 92g fat)"
                 }
               ]
@@ -2662,36 +2692,35 @@
         },
         {
           "id": "c3_opt3",
-          "title": "Italian Salsa Verde Crispy Salmon with Cannellini, Cherry Tomatoes & Broccolini",
-          "cuisine": "Italian / RecipeTin Inspired",
+          "title": "French Lemon-Thyme Pan-Seared Salmon with Butter Beans & Charred Broccolini",
+          "cuisine": "French / RecipeTin Inspired",
           "proteinCategory": "Tasmanian Salmon",
-          "protein": "41.8g Protein",
-          "carbs": "20.8g Carbs (10.3g Fiber)",
+          "protein": "41.3g Protein",
+          "carbs": "20.2g Carbs (9.4g Fiber)",
           "fat": "23.8g Fat",
-          "cals": "489 kcal",
+          "cals": "485 kcal",
           "special": "NEW \u2022 RecipeTin Eats Style",
           "prep": "15-Min Pan-Sear (4 Servings)",
-          "clinical": "Omega-3 salmon & hormone-balancing greens",
+          "clinical": "Omega-3 salmon, creamy butter beans & crisp broccolini",
           "flavorMultipliers": [
-            "Vibrant Nagi-style parsley, mint, lemon & garlic salsa verde",
-            "Crispy-skinned Tasmanian salmon fillets",
-            "Blistered sweet cherry tomatoes & charred broccolini",
-            "Warm garlic-infused cannellini beans"
+            "Ultra-crisp pan-seared Tasmanian salmon fillets",
+            "Fragrant fresh thyme, garlic & blistered cherry tomatoes in EVOO",
+            "Velvety pan-warmed white butter beans",
+            "Charred broccolini with bright lemon zest & parsley"
           ],
           "ingredients": [
             "600g Tasmanian Atlantic Salmon Fillets (4 x 150g skin-on fillets)",
-            "480g canned cannellini beans (rinsed & drained, 2 tins)",
-            "300g fresh broccolini (trimmed)",
+            "480g canned butter beans (rinsed & drained, 2 tins)",
+            "300g fresh broccolini (trimmed, 2 bunches)",
             "200g fresh cherry tomatoes (halved)",
             "14g Cobram Estate Extra Virgin Olive Oil (1 tbsp)",
-            "1 fresh lemon (juiced & zested) + 3 cloves garlic (minced) + 1/2 cup fresh parsley + 1/4 cup fresh mint"
+            "1 tbsp fresh thyme + 3 cloves garlic (minced) + 1 fresh lemon (juiced & zested) + 1/3 cup fresh parsley + iodised salt"
           ],
           "method": [
-            "Stir half the 14g extra virgin olive oil with fresh lemon juice, lemon zest, 1 clove minced garlic, chopped parsley, and fresh mint to make a punchy Italian salsa verde.",
-            "Heat remaining olive oil in a large skillet over medium-high heat. Sear 600g salmon fillets skin-side down 4 minutes, flip, and cook 2 minutes; set aside.",
-            "In the same pan, blister 300g trimmed broccolini and 200g halved cherry tomatoes for 3 minutes.",
-            "Add remaining 2 cloves garlic and 480g drained cannellini beans; toss 2 minutes until warmed through.",
-            "Plate salmon over the cannellini, tomatoes, and broccolini, spooning salsa verde generously over the fish."
+            "Pat 600g salmon fillets dry and season with iodised salt. Heat half the 14g extra virgin olive oil in a heavy skillet over medium-high heat and sear salmon skin-side down 4 minutes, flip, and cook 2 minutes until cooked through (>74\u00b0C); set aside.",
+            "Add remaining olive oil to the pan and sear 300g trimmed broccolini and 200g halved cherry tomatoes for 3 minutes until lightly charred and jammy.",
+            "Stir in 3 cloves minced garlic, 1 tbsp fresh thyme, and 480g drained butter beans; warm 2 minutes until coated in pan juices.",
+            "Plate salmon over the thyme butter beans, cherry tomatoes, and broccolini, finishing with fresh lemon juice, lemon zest, and chopped parsley."
           ],
           "servings": 4,
           "auditBreakdown": [
@@ -2706,14 +2735,14 @@
               "source": "FSANZ AFCD F007551 / Tassal NIP"
             },
             {
-              "name": "Cannellini Beans, canned, rinsed & drained",
+              "name": "Butter Beans, canned, rinsed & drained",
               "grams": 480,
-              "protein": 33.12,
-              "carbs": 69.6,
-              "fiber": 29.76,
+              "protein": 31.2,
+              "carbs": 67.2,
+              "fiber": 26.4,
               "fat": 2.88,
-              "cals": 504.0,
-              "source": "Coles/Woolies Brand NIP"
+              "cals": 489.6,
+              "source": "Woolies Brand NIP"
             },
             {
               "name": "Broccoli / Broccolini, raw",
@@ -2749,15 +2778,15 @@
           "profiles": {
             "standard": {
               "label": "Athletic Target",
-              "protein": "41.8g Protein",
-              "carbs": "20.8g Carbs (10.3g Fiber)",
+              "protein": "41.3g Protein",
+              "carbs": "20.2g Carbs (9.4g Fiber)",
               "fat": "23.8g Fat",
-              "cals": "489 kcal",
-              "proteinNum": 41.8,
-              "carbsNum": 20.8,
-              "fiberNum": 10.3,
+              "cals": "485 kcal",
+              "proteinNum": 41.3,
+              "carbsNum": 20.2,
+              "fiberNum": 9.4,
               "fatNum": 23.8,
-              "calsNum": 489,
+              "calsNum": 485,
               "servings": 4,
               "portionTip": "Standard 4-serving prep.",
               "auditBreakdown": [
@@ -2772,14 +2801,14 @@
                   "source": "FSANZ AFCD F007551 / Tassal NIP"
                 },
                 {
-                  "name": "Cannellini Beans, canned, rinsed & drained",
+                  "name": "Butter Beans, canned, rinsed & drained",
                   "grams": 480,
-                  "protein": 33.12,
-                  "carbs": 69.6,
-                  "fiber": 29.76,
+                  "protein": 31.2,
+                  "carbs": 67.2,
+                  "fiber": 26.4,
                   "fat": 2.88,
-                  "cals": 504.0,
-                  "source": "Coles/Woolies Brand NIP"
+                  "cals": 489.6,
+                  "source": "Woolies Brand NIP"
                 },
                 {
                   "name": "Broccoli / Broccolini, raw",
@@ -2815,17 +2844,17 @@
             },
             "deficit": {
               "label": "Mild Deficit (Balanced)",
-              "protein": "35.6g Protein",
-              "carbs": "18.1g Carbs (9.3g Fiber)",
+              "protein": "35.2g Protein",
+              "carbs": "17.6g Carbs (8.7g Fiber)",
               "fat": "20.1g Fat",
-              "cals": "416 kcal",
-              "proteinNum": 35.6,
-              "carbsNum": 18.1,
-              "fiberNum": 9.3,
+              "cals": "413 kcal",
+              "proteinNum": 35.2,
+              "carbsNum": 17.6,
+              "fiberNum": 8.7,
               "fatNum": 20.1,
-              "calsNum": 416,
+              "calsNum": 413,
               "servings": 1,
-              "portionTip": "Plate 125g crispy salmon over 100g cannellini beans, charred broccolini, burst cherry tomatoes, and salsa verde.",
+              "portionTip": "Plate 125g crispy salmon fillet over 100g garlic-thyme butter beans, blistered cherry tomatoes, and 85g charred broccolini.",
               "auditBreakdown": [
                 {
                   "name": "Atlantic Salmon, raw skin-on fillet (Woolworths/Tassal)",
@@ -2838,14 +2867,14 @@
                   "source": "FSANZ AFCD F007551 / Tassal NIP"
                 },
                 {
-                  "name": "Cannellini Beans, canned, rinsed & drained",
+                  "name": "Butter Beans, canned, rinsed & drained",
                   "grams": 100,
-                  "protein": 6.9,
-                  "carbs": 14.5,
-                  "fiber": 6.2,
+                  "protein": 6.5,
+                  "carbs": 14.0,
+                  "fiber": 5.5,
                   "fat": 0.6,
-                  "cals": 105.0,
-                  "source": "Coles/Woolies Brand NIP"
+                  "cals": 102.0,
+                  "source": "Woolies Brand NIP"
                 },
                 {
                   "name": "Broccoli / Broccolini, raw",
@@ -2883,36 +2912,35 @@
         },
         {
           "id": "c3_opt4",
-          "title": "Levantine Chermoula-Spiced Barramundi with Chickpeas, Capsicum & Broccoli",
-          "cuisine": "Levantine / RecipeTin Inspired",
+          "title": "Persian Turmeric-Tahini Crispy Barramundi with Chickpeas & Broccoli",
+          "cuisine": "Persian / RecipeTin Inspired",
           "proteinCategory": "Australian Barramundi",
-          "protein": "40.7g Protein",
-          "carbs": "21.9g Carbs (9.8g Fiber)",
-          "fat": "10.6g Fat",
-          "cals": "368 kcal",
+          "protein": "42.8g Protein",
+          "carbs": "20.5g Carbs (10.1g Fiber)",
+          "fat": "15.1g Fat",
+          "cals": "411 kcal",
           "special": "NEW \u2022 RecipeTin Eats Style",
           "prep": "15-Min Pan-Sear (4 Servings)",
-          "clinical": "Lean fish, turmeric & filling chickpea fibre",
+          "clinical": "Anti-inflammatory turmeric, sesame tahini & crisp broccoli",
           "flavorMultipliers": [
-            "Zesty North African/Levantine chermoula (coriander, parsley, cumin, lemon)",
-            "Smoky paprika-turmeric crusted barramundi",
-            "Charred broccoli florets & sweet red capsicum",
-            "Warm spiced chickpeas"
+            "Golden turmeric & cumin crusted Australian barramundi",
+            "Silky lemon-garlic unhulled tahini drizzle",
+            "Charred broccoli florets & warm spiced chickpeas",
+            "Bright fresh flat-leaf parsley finish"
           ],
           "ingredients": [
             "600g Australian Barramundi Fillets (4 x 150g skin-on fillets)",
             "480g canned chickpeas (rinsed & drained, 2 tins)",
-            "260g fresh broccoli florets (cut small)",
-            "200g fresh red capsicum (sliced)",
-            "20g Cobram Estate Extra Virgin Olive Oil (1.5 tbsp)",
-            "1.5 tsp ground cumin + 1 tsp smoked paprika + 1/2 tsp turmeric + 3 cloves garlic (minced) + 1 fresh lemon (juiced) + 1/3 cup fresh coriander + 1/3 cup fresh parsley"
+            "300g fresh broccoli florets (cut small)",
+            "40g Macro Organic Unhulled Tahini",
+            "16g Cobram Estate Extra Virgin Olive Oil (1 tbsp + 1/2 tsp)",
+            "1 tsp ground turmeric + 1.5 tsp ground cumin + 3 cloves garlic (minced) + 1 fresh lemon (juiced) + 1/3 cup fresh parsley + iodised salt"
           ],
           "method": [
-            "Rub 600g barramundi fillets with half of the 1.5 tsp cumin, 1 tsp smoked paprika, 1/2 tsp turmeric, and iodised salt. Heat half the 20g extra virgin olive oil in a skillet and sear barramundi skin-side down 4 minutes, flip, and cook 2 minutes; set aside.",
-            "In the same pan, char 260g broccoli florets and 200g sliced red capsicum for 3 minutes.",
-            "Add 3 cloves minced garlic, remaining spices, and 480g drained chickpeas; toss 2 minutes until aromatic and golden.",
-            "Whisk remaining olive oil with fresh lemon juice, chopped coriander, and fresh parsley for a quick chermoula drizzle.",
-            "Serve barramundi over the warm chickpeas, capsicum, and broccoli topped with chermoula."
+            "Whisk 40g unhulled tahini with half the fresh lemon juice, 1 clove minced garlic, a pinch of iodised salt, and 2 to 3 tbsp warm water until silky and pourable.",
+            "Rub 600g barramundi fillets with half of the 1 tsp turmeric, 1.5 tsp cumin, and iodised salt. Heat half the 16g extra virgin olive oil in a skillet and sear barramundi skin-side down 4 minutes, flip, and cook 2 minutes (>74\u00b0C); set aside.",
+            "In the same pan, add remaining olive oil and char 300g broccoli florets for 3 minutes, then toss in remaining 2 cloves garlic, remaining spices, and 480g drained chickpeas for 2 minutes.",
+            "Plate crispy barramundi over the golden chickpeas and broccoli, spoon over the lemon-tahini drizzle, and scatter chopped parsley."
           ],
           "servings": 4,
           "auditBreakdown": [
@@ -2938,47 +2966,47 @@
             },
             {
               "name": "Broccoli / Broccolini, raw",
-              "grams": 260,
-              "protein": 8.32,
-              "carbs": 5.72,
-              "fiber": 7.8,
-              "fat": 1.04,
-              "cals": 72.8,
+              "grams": 300,
+              "protein": 9.6,
+              "carbs": 6.6,
+              "fiber": 9.0,
+              "fat": 1.2,
+              "cals": 84.0,
               "source": "FSANZ AFCD F001155"
             },
             {
-              "name": "Red Capsicum, raw",
-              "grams": 200,
-              "protein": 2.0,
-              "carbs": 9.0,
+              "name": "Macro Organic Unhulled Tahini",
+              "grams": 40,
+              "protein": 8.8,
+              "carbs": 2.6,
               "fiber": 3.6,
-              "fat": 0.4,
-              "cals": 52.0,
-              "source": "FSANZ AFCD F001550"
+              "fat": 21.6,
+              "cals": 248.0,
+              "source": "Macro Tahini NIP"
             },
             {
               "name": "Cobram Estate Extra Virgin Olive Oil",
-              "grams": 20,
+              "grams": 16,
               "protein": 0.0,
               "carbs": 0.0,
               "fiber": 0.0,
-              "fat": 18.4,
-              "cals": 165.6,
+              "fat": 14.72,
+              "cals": 132.5,
               "source": "Cobram Estate NIP (100ml = 92g fat)"
             }
           ],
           "profiles": {
             "standard": {
               "label": "Athletic Target",
-              "protein": "40.7g Protein",
-              "carbs": "21.9g Carbs (9.8g Fiber)",
-              "fat": "10.6g Fat",
-              "cals": "368 kcal",
-              "proteinNum": 40.7,
-              "carbsNum": 21.9,
-              "fiberNum": 9.8,
-              "fatNum": 10.6,
-              "calsNum": 368,
+              "protein": "42.8g Protein",
+              "carbs": "20.5g Carbs (10.1g Fiber)",
+              "fat": "15.1g Fat",
+              "cals": "411 kcal",
+              "proteinNum": 42.8,
+              "carbsNum": 20.5,
+              "fiberNum": 10.1,
+              "fatNum": 15.1,
+              "calsNum": 411,
               "servings": 4,
               "portionTip": "Standard 4-serving prep.",
               "auditBreakdown": [
@@ -3004,49 +3032,49 @@
                 },
                 {
                   "name": "Broccoli / Broccolini, raw",
-                  "grams": 260,
-                  "protein": 8.32,
-                  "carbs": 5.72,
-                  "fiber": 7.8,
-                  "fat": 1.04,
-                  "cals": 72.8,
+                  "grams": 300,
+                  "protein": 9.6,
+                  "carbs": 6.6,
+                  "fiber": 9.0,
+                  "fat": 1.2,
+                  "cals": 84.0,
                   "source": "FSANZ AFCD F001155"
                 },
                 {
-                  "name": "Red Capsicum, raw",
-                  "grams": 200,
-                  "protein": 2.0,
-                  "carbs": 9.0,
+                  "name": "Macro Organic Unhulled Tahini",
+                  "grams": 40,
+                  "protein": 8.8,
+                  "carbs": 2.6,
                   "fiber": 3.6,
-                  "fat": 0.4,
-                  "cals": 52.0,
-                  "source": "FSANZ AFCD F001550"
+                  "fat": 21.6,
+                  "cals": 248.0,
+                  "source": "Macro Tahini NIP"
                 },
                 {
                   "name": "Cobram Estate Extra Virgin Olive Oil",
-                  "grams": 20,
+                  "grams": 16,
                   "protein": 0.0,
                   "carbs": 0.0,
                   "fiber": 0.0,
-                  "fat": 18.4,
-                  "cals": 165.6,
+                  "fat": 14.72,
+                  "cals": 132.5,
                   "source": "Cobram Estate NIP (100ml = 92g fat)"
                 }
               ]
             },
             "deficit": {
               "label": "Mild Deficit (Balanced)",
-              "protein": "34.8g Protein",
-              "carbs": "19.3g Carbs (9.0g Fiber)",
-              "fat": "8.8g Fat",
-              "cals": "314 kcal",
-              "proteinNum": 34.8,
-              "carbsNum": 19.3,
-              "fiberNum": 9.0,
-              "fatNum": 8.8,
-              "calsNum": 314,
+              "protein": "36.7g Protein",
+              "carbs": "17.7g Carbs (9.2g Fiber)",
+              "fat": "13.2g Fat",
+              "cals": "357 kcal",
+              "proteinNum": 36.7,
+              "carbsNum": 17.7,
+              "fiberNum": 9.2,
+              "fatNum": 13.2,
+              "calsNum": 357,
               "servings": 1,
-              "portionTip": "Plate 125g chermoula barramundi with 100g spiced chickpeas, charred broccoli, and blistered red capsicum.",
+              "portionTip": "Plate 125g turmeric barramundi over 100g spiced chickpeas and 85g charred broccoli with 10g lemon-tahini drizzle.",
               "auditBreakdown": [
                 {
                   "name": "Barramundi Fillet, raw skin-on (Coles/Woolworths)",
@@ -3070,32 +3098,32 @@
                 },
                 {
                   "name": "Broccoli / Broccolini, raw",
-                  "grams": 75,
-                  "protein": 2.4,
-                  "carbs": 1.65,
-                  "fiber": 2.25,
-                  "fat": 0.3,
-                  "cals": 21.0,
+                  "grams": 85,
+                  "protein": 2.72,
+                  "carbs": 1.87,
+                  "fiber": 2.55,
+                  "fat": 0.34,
+                  "cals": 23.8,
                   "source": "FSANZ AFCD F001155"
                 },
                 {
-                  "name": "Red Capsicum, raw",
-                  "grams": 55,
-                  "protein": 0.55,
-                  "carbs": 2.48,
-                  "fiber": 0.99,
-                  "fat": 0.11,
-                  "cals": 14.3,
-                  "source": "FSANZ AFCD F001550"
+                  "name": "Macro Organic Unhulled Tahini",
+                  "grams": 10,
+                  "protein": 2.2,
+                  "carbs": 0.65,
+                  "fiber": 0.9,
+                  "fat": 5.4,
+                  "cals": 62.0,
+                  "source": "Macro Tahini NIP"
                 },
                 {
                   "name": "Cobram Estate Extra Virgin Olive Oil",
-                  "grams": 4,
+                  "grams": 3,
                   "protein": 0.0,
                   "carbs": 0.0,
                   "fiber": 0.0,
-                  "fat": 3.68,
-                  "cals": 33.1,
+                  "fat": 2.76,
+                  "cals": 24.8,
                   "source": "Cobram Estate NIP (100ml = 92g fat)"
                 }
               ]
@@ -3393,37 +3421,37 @@
         },
         {
           "id": "c4_opt2",
-          "title": "Nagi's Vietnamese Shredded Chicken Salad with Nuoc Cham Dressing",
-          "cuisine": "Vietnamese / RecipeTin Eats (2 Dinners)",
+          "title": "Thai Basil-Chili Chicken Wraps with Crunchy Lime Cabbage & Cucumber Slaw",
+          "cuisine": "Thai / RecipeTin Inspired",
           "proteinCategory": "Poultry",
-          "protein": "48.6g Protein",
-          "carbs": "9.3g Carbs (6.1g Fiber)",
-          "fat": "16.8g Fat",
-          "cals": "390 kcal",
-          "special": "NEW \u2022 RecipeTin Eats 2-Dinner Salad",
-          "prep": "15-Min Poach & Toss (4 Servings)",
-          "clinical": "Crunchy antioxidant cabbage, fresh herbs & anti-inflammatory olive oil",
+          "protein": "43.3g Protein",
+          "carbs": "29.3g Carbs (5.9g Fiber)",
+          "fat": "13.2g Fat",
+          "cals": "422 kcal",
+          "special": "NEW \u2022 RecipeTin Eats Style",
+          "prep": "12-Min Skillet Wraps (4 Servings)",
+          "clinical": "Antioxidant purple cabbage, healthy avocado & soothing ginger",
           "flavorMultipliers": [
-            "Authentic Nagi Nuoc Cham dressing (fish sauce, lime, rice vinegar, garlic & mild chili)",
-            "Cold-pressed EVOO swap for anti-inflammatory dressing base",
-            "Generous fresh mint, coriander & crunchy shredded cabbage",
-            "Toasted crushed walnuts/peanuts & shelled edamame for extra crunch & fibre"
+            "High-heat Thai ginger, garlic, mild chili & GF tamari chicken strips",
+            "Zesty lime-tossed purple cabbage, cucumber & red capsicum slaw",
+            "Creamy diced Hass avocado & fragrant fresh coriander",
+            "Warm high-fibre wraps"
           ],
           "ingredients": [
-            "700g Woolworths/Coles RSPCA Chicken Breast Fillets (poached & shredded \u2014 or freshly roasted)",
-            "200g frozen shelled edamame beans (thawed for extra fibre & plant protein)",
-            "320g finely shredded wombok / purple cabbage",
-            "200g Lebanese cucumber (halved & thinly sliced)",
-            "160g fresh red capsicum (thinly julienned)",
-            "40g toasted crushed walnuts or unsalted roasted peanuts",
-            "21g Cobram Estate Extra Virgin Olive Oil (1.5 tbsp)",
-            "3 tbsp fish sauce + 2 tbsp fresh lime juice + 2 tbsp rice vinegar + 1 tsp honey + 2 cloves garlic (minced) + 1/2 tsp mild red chili + 1/2 cup fresh mint + 1/2 cup fresh coriander + pinch iodised salt"
+            "700g Woolworths/Coles RSPCA Chicken Breast Fillets (thinly sliced)",
+            "200g High-Fibre / Gluten-Free Wraps (4 wraps x 50g)",
+            "200g fresh purple cabbage (finely shredded)",
+            "180g Lebanese cucumber (julienned)",
+            "160g fresh red capsicum (thinly sliced)",
+            "100g fresh Hass avocado (diced)",
+            "14g Cobram Estate Extra Virgin Olive Oil (1 tbsp)",
+            "2 tbsp gluten-free tamari + 1 tbsp grated ginger + 3 cloves garlic (minced) + 1/2 tsp mild red chili + 2 fresh limes (juiced) + 1/2 cup fresh coriander + iodised salt"
           ],
           "method": [
-            "Poach 700g chicken breast fillets in lightly salted water with a pinch of iodised salt for 12 minutes until cooked through (74\u00b0C), then shred finely with two forks and cool.",
-            "Whisk 21g extra virgin olive oil, 3 tbsp fish sauce, 2 tbsp fresh lime juice, 2 tbsp rice vinegar, 1 tsp honey, 2 cloves minced garlic, and 1/2 tsp mild red chili in a jar to make Nagi's Nuoc Cham dressing.",
-            "In a large bowl, combine 320g finely shredded cabbage, 200g sliced cucumber, 160g julienned red capsicum, 200g shelled edamame, chopped fresh mint, and fresh coriander.",
-            "Keep the salad, shredded chicken, and Nuoc Cham dressing chilled separately for night 2 so it stays crisp; toss each dinner's portion with dressing and scatter 40g crushed walnuts or peanuts right before serving."
+            "Toss 200g shredded purple cabbage, 180g julienned cucumber, and 160g sliced red capsicum with half the fresh lime juice, a pinch of iodised salt, and half the chopped coriander.",
+            "Heat 14g extra virgin olive oil in a wide skillet over high heat. Sear 700g sliced chicken breast for 4 minutes until golden, then add 3 cloves minced garlic, 1 tbsp grated ginger, 1/2 tsp mild red chili, and 2 tbsp gluten-free tamari for 90 seconds until glazed and cooked through (74\u00b0C).",
+            "Remove chicken from heat and squeeze over remaining lime juice.",
+            "Warm 4 wraps briefly in a dry pan, load with crunchy lime cabbage slaw, glazed Thai chicken, 100g diced avocado, and remaining coriander."
           ],
           "servings": 4,
           "auditBreakdown": [
@@ -3438,33 +3466,33 @@
               "source": "FSANZ AFCD F002258 / Pack NIP"
             },
             {
-              "name": "Edamame, shelled soybeans (Coles/Woolworths Frozen)",
+              "name": "High-Fibre / Wholegrain Wrap (Simson's / Helga's, per 100g ~ 2 wraps)",
               "grams": 200,
-              "protein": 23.0,
-              "carbs": 10.0,
+              "protein": 8.4,
+              "carbs": 96.0,
               "fiber": 10.4,
-              "fat": 10.0,
-              "cals": 230.0,
-              "source": "Woolworths NIP / FSANZ F008012"
+              "fat": 13.6,
+              "cals": 560.0,
+              "source": "Simson's / Helga's NIP"
             },
             {
               "name": "Red / Purple Cabbage, raw shredded",
-              "grams": 320,
-              "protein": 4.48,
-              "carbs": 14.4,
-              "fiber": 6.72,
-              "fat": 0.64,
-              "cals": 86.4,
+              "grams": 200,
+              "protein": 2.8,
+              "carbs": 9.0,
+              "fiber": 4.2,
+              "fat": 0.4,
+              "cals": 54.0,
               "source": "FSANZ AFCD F001222"
             },
             {
               "name": "Lebanese Cucumber, fresh unpeeled",
-              "grams": 200,
-              "protein": 1.6,
-              "carbs": 3.6,
-              "fiber": 1.6,
-              "fat": 0.2,
-              "cals": 24.0,
+              "grams": 180,
+              "protein": 1.44,
+              "carbs": 3.24,
+              "fiber": 1.44,
+              "fat": 0.18,
+              "cals": 21.6,
               "source": "FSANZ AFCD F003440"
             },
             {
@@ -3478,38 +3506,38 @@
               "source": "FSANZ AFCD F001550"
             },
             {
-              "name": "Raw Walnuts, shelled halves (Macro Organic)",
-              "grams": 40,
-              "protein": 6.08,
-              "carbs": 2.0,
-              "fiber": 2.68,
-              "fat": 26.08,
-              "cals": 268.0,
-              "source": "FSANZ AFCD F009405 / Pack NIP"
+              "name": "Hass Avocado, fresh flesh",
+              "grams": 100,
+              "protein": 1.6,
+              "carbs": 1.8,
+              "fiber": 4.8,
+              "fat": 15.0,
+              "cals": 160.0,
+              "source": "FSANZ AFCD F000216"
             },
             {
               "name": "Cobram Estate Extra Virgin Olive Oil",
-              "grams": 21,
+              "grams": 14,
               "protein": 0.0,
               "carbs": 0.0,
               "fiber": 0.0,
-              "fat": 19.32,
-              "cals": 173.9,
+              "fat": 12.88,
+              "cals": 115.9,
               "source": "Cobram Estate NIP (100ml = 92g fat)"
             }
           ],
           "profiles": {
             "standard": {
               "label": "Athletic Target",
-              "protein": "48.6g Protein",
-              "carbs": "9.3g Carbs (6.1g Fiber)",
-              "fat": "16.8g Fat",
-              "cals": "390 kcal",
-              "proteinNum": 48.6,
-              "carbsNum": 9.3,
-              "fiberNum": 6.1,
-              "fatNum": 16.8,
-              "calsNum": 390,
+              "protein": "43.3g Protein",
+              "carbs": "29.3g Carbs (5.9g Fiber)",
+              "fat": "13.2g Fat",
+              "cals": "422 kcal",
+              "proteinNum": 43.3,
+              "carbsNum": 29.3,
+              "fiberNum": 5.9,
+              "fatNum": 13.2,
+              "calsNum": 422,
               "servings": 4,
               "portionTip": "Standard 4-serving prep.",
               "auditBreakdown": [
@@ -3524,33 +3552,33 @@
                   "source": "FSANZ AFCD F002258 / Pack NIP"
                 },
                 {
-                  "name": "Edamame, shelled soybeans (Coles/Woolworths Frozen)",
+                  "name": "High-Fibre / Wholegrain Wrap (Simson's / Helga's, per 100g ~ 2 wraps)",
                   "grams": 200,
-                  "protein": 23.0,
-                  "carbs": 10.0,
+                  "protein": 8.4,
+                  "carbs": 96.0,
                   "fiber": 10.4,
-                  "fat": 10.0,
-                  "cals": 230.0,
-                  "source": "Woolworths NIP / FSANZ F008012"
+                  "fat": 13.6,
+                  "cals": 560.0,
+                  "source": "Simson's / Helga's NIP"
                 },
                 {
                   "name": "Red / Purple Cabbage, raw shredded",
-                  "grams": 320,
-                  "protein": 4.48,
-                  "carbs": 14.4,
-                  "fiber": 6.72,
-                  "fat": 0.64,
-                  "cals": 86.4,
+                  "grams": 200,
+                  "protein": 2.8,
+                  "carbs": 9.0,
+                  "fiber": 4.2,
+                  "fat": 0.4,
+                  "cals": 54.0,
                   "source": "FSANZ AFCD F001222"
                 },
                 {
                   "name": "Lebanese Cucumber, fresh unpeeled",
-                  "grams": 200,
-                  "protein": 1.6,
-                  "carbs": 3.6,
-                  "fiber": 1.6,
-                  "fat": 0.2,
-                  "cals": 24.0,
+                  "grams": 180,
+                  "protein": 1.44,
+                  "carbs": 3.24,
+                  "fiber": 1.44,
+                  "fat": 0.18,
+                  "cals": 21.6,
                   "source": "FSANZ AFCD F003440"
                 },
                 {
@@ -3564,40 +3592,40 @@
                   "source": "FSANZ AFCD F001550"
                 },
                 {
-                  "name": "Raw Walnuts, shelled halves (Macro Organic)",
-                  "grams": 40,
-                  "protein": 6.08,
-                  "carbs": 2.0,
-                  "fiber": 2.68,
-                  "fat": 26.08,
-                  "cals": 268.0,
-                  "source": "FSANZ AFCD F009405 / Pack NIP"
+                  "name": "Hass Avocado, fresh flesh",
+                  "grams": 100,
+                  "protein": 1.6,
+                  "carbs": 1.8,
+                  "fiber": 4.8,
+                  "fat": 15.0,
+                  "cals": 160.0,
+                  "source": "FSANZ AFCD F000216"
                 },
                 {
                   "name": "Cobram Estate Extra Virgin Olive Oil",
-                  "grams": 21,
+                  "grams": 14,
                   "protein": 0.0,
                   "carbs": 0.0,
                   "fiber": 0.0,
-                  "fat": 19.32,
-                  "cals": 173.9,
+                  "fat": 12.88,
+                  "cals": 115.9,
                   "source": "Cobram Estate NIP (100ml = 92g fat)"
                 }
               ]
             },
             "deficit": {
               "label": "Mild Deficit (Balanced)",
-              "protein": "41.8g Protein",
-              "carbs": "10.6g Carbs (6.8g Fiber)",
-              "fat": "14.3g Fat",
-              "cals": "346 kcal",
-              "proteinNum": 41.8,
-              "carbsNum": 10.6,
-              "fiberNum": 6.8,
-              "fatNum": 14.3,
-              "calsNum": 346,
+              "protein": "35.8g Protein",
+              "carbs": "30.3g Carbs (6.4g Fiber)",
+              "fat": "12.3g Fat",
+              "cals": "387 kcal",
+              "proteinNum": 35.8,
+              "carbsNum": 30.3,
+              "fiberNum": 6.4,
+              "fatNum": 12.3,
+              "calsNum": 387,
               "servings": 1,
-              "portionTip": "Toss 140g shredded poached chicken with 60g edamame, 90g shredded cabbage, cucumber, capsicum, fresh mint & coriander, 8g crushed nuts, and 1 tsp Nuoc Cham dressing.",
+              "portionTip": "Build 1 wrap with 140g Thai chili-ginger chicken, 65g lime purple cabbage slaw, cucumber, capsicum, and 25g avocado.",
               "auditBreakdown": [
                 {
                   "name": "Chicken Breast, skinless, raw (Coles/Woolworths RSPCA)",
@@ -3610,33 +3638,33 @@
                   "source": "FSANZ AFCD F002258 / Pack NIP"
                 },
                 {
-                  "name": "Edamame, shelled soybeans (Coles/Woolworths Frozen)",
-                  "grams": 60,
-                  "protein": 6.9,
-                  "carbs": 3.0,
-                  "fiber": 3.12,
-                  "fat": 3.0,
-                  "cals": 69.0,
-                  "source": "Woolworths NIP / FSANZ F008012"
+                  "name": "High-Fibre / Wholegrain Wrap (Simson's / Helga's, per 100g ~ 2 wraps)",
+                  "grams": 50,
+                  "protein": 2.1,
+                  "carbs": 24.0,
+                  "fiber": 2.6,
+                  "fat": 3.4,
+                  "cals": 140.0,
+                  "source": "Simson's / Helga's NIP"
                 },
                 {
                   "name": "Red / Purple Cabbage, raw shredded",
-                  "grams": 90,
-                  "protein": 1.26,
-                  "carbs": 4.05,
-                  "fiber": 1.89,
-                  "fat": 0.18,
-                  "cals": 24.3,
+                  "grams": 65,
+                  "protein": 0.91,
+                  "carbs": 2.93,
+                  "fiber": 1.37,
+                  "fat": 0.13,
+                  "cals": 17.6,
                   "source": "FSANZ AFCD F001222"
                 },
                 {
                   "name": "Lebanese Cucumber, fresh unpeeled",
-                  "grams": 60,
-                  "protein": 0.48,
-                  "carbs": 1.08,
-                  "fiber": 0.48,
-                  "fat": 0.06,
-                  "cals": 7.2,
+                  "grams": 50,
+                  "protein": 0.4,
+                  "carbs": 0.9,
+                  "fiber": 0.4,
+                  "fat": 0.05,
+                  "cals": 6.0,
                   "source": "FSANZ AFCD F003440"
                 },
                 {
@@ -3650,23 +3678,23 @@
                   "source": "FSANZ AFCD F001550"
                 },
                 {
-                  "name": "Raw Walnuts, shelled halves (Macro Organic)",
-                  "grams": 8,
-                  "protein": 1.22,
-                  "carbs": 0.4,
-                  "fiber": 0.54,
-                  "fat": 5.22,
-                  "cals": 53.6,
-                  "source": "FSANZ AFCD F009405 / Pack NIP"
+                  "name": "Hass Avocado, fresh flesh",
+                  "grams": 25,
+                  "protein": 0.4,
+                  "carbs": 0.45,
+                  "fiber": 1.2,
+                  "fat": 3.75,
+                  "cals": 40.0,
+                  "source": "FSANZ AFCD F000216"
                 },
                 {
                   "name": "Cobram Estate Extra Virgin Olive Oil",
-                  "grams": 4,
+                  "grams": 3,
                   "protein": 0.0,
                   "carbs": 0.0,
                   "fiber": 0.0,
-                  "fat": 3.68,
-                  "cals": 33.1,
+                  "fat": 2.76,
+                  "cals": 24.8,
                   "source": "Cobram Estate NIP (100ml = 92g fat)"
                 }
               ]
@@ -3675,37 +3703,37 @@
         },
         {
           "id": "c4_opt3",
-          "title": "Greek Oregano-Lemon Tiger Prawn Wraps with Chobani Tzatziki & Cucumber",
-          "cuisine": "Greek / RecipeTin Inspired",
+          "title": "Spanish Smoked-Paprika Prawn Wraps with Garlic Chobani & Crisp Greens",
+          "cuisine": "Spanish / RecipeTin Inspired",
           "proteinCategory": "Australian Tiger Prawns",
-          "protein": "45.9g Protein",
+          "protein": "46.0g Protein",
           "carbs": "28.9g Carbs (4.2g Fiber)",
           "fat": "10.0g Fat",
           "cals": "395 kcal",
           "special": "NEW \u2022 RecipeTin Eats Style",
           "prep": "10-Min Skillet Wraps (4 Servings)",
-          "clinical": "Antioxidant prawns & gut-friendly Greek yogurt",
+          "clinical": "Antioxidant prawns, gut-friendly yogurt & leafy greens",
           "flavorMultipliers": [
-            "Sizzling oregano, garlic & lemon tiger prawns",
-            "Cool Chobani Greek yogurt mint-cucumber tzatziki",
-            "Juicy halved cherry tomatoes & crisp baby spinach",
-            "Fresh lemon zest finish"
+            "Gambas-style sizzling smoked paprika & garlic Australian tiger prawns",
+            "Cool lemon-garlic Chobani Greek yogurt spread",
+            "Crisp baby spinach, juicy cherry tomatoes & diced cucumber",
+            "Fresh lemon zest & chopped flat-leaf parsley"
           ],
           "ingredients": [
             "750g Australian Tiger Prawns (raw peeled & deveined)",
-            "200g Simson's / Helga's Gluten-Free Wraps (4 wraps x 50g)",
-            "180g Lebanese cucumber (half grated for tzatziki, half diced)",
+            "200g High-Fibre / Gluten-Free Wraps (4 wraps x 50g)",
+            "140g fresh baby spinach leaves",
             "180g fresh cherry tomatoes (halved)",
-            "120g fresh baby spinach leaves",
+            "160g Lebanese cucumber (diced)",
             "120g Chobani Whole Milk Plain Greek Yogurt",
             "14g Cobram Estate Extra Virgin Olive Oil (1 tbsp)",
-            "1.5 tsp dried oregano + 3 cloves garlic (minced) + 1 fresh lemon (juiced & zested) + 1/4 cup fresh mint"
+            "2 tsp smoked Spanish paprika + 4 cloves garlic (minced) + 1 fresh lemon (juiced & zested) + 1/3 cup fresh parsley + iodised salt"
           ],
           "method": [
-            "Stir 120g Chobani Greek yogurt with grated cucumber, chopped mint, a pinch of minced garlic, and half the lemon juice to make a quick tzatziki.",
-            "Heat 14g extra virgin olive oil in a smoking-hot skillet. Flash-sear 750g tiger prawns with 1.5 tsp dried oregano and remaining garlic for 2 to 3 minutes until pink and caramelized.",
-            "Finish prawns off-heat with lemon zest and remaining lemon juice.",
-            "Warm 4 gluten-free wraps, spread generously with yogurt tzatziki, and layer with baby spinach, diced cucumber, halved cherry tomatoes, and sizzling Greek prawns."
+            "Stir 120g Chobani Greek yogurt with 1 clove minced garlic, half the fresh lemon juice, and a pinch of iodised salt to make a cool Spanish garlic sauce.",
+            "Heat 14g extra virgin olive oil in a smoking-hot skillet. Flash-sear 750g tiger prawns with 2 tsp smoked paprika and remaining 3 cloves garlic for 2 to 3 minutes until pink and cooked through.",
+            "Finish prawns off-heat with lemon zest, remaining lemon juice, and chopped parsley.",
+            "Warm 4 wraps, spread with garlic yogurt sauce, and layer with 140g baby spinach, 160g diced cucumber, 180g halved cherry tomatoes, and sizzling paprika prawns."
           ],
           "servings": 4,
           "auditBreakdown": [
@@ -3730,14 +3758,14 @@
               "source": "Simson's / Helga's NIP"
             },
             {
-              "name": "Lebanese Cucumber, fresh unpeeled",
-              "grams": 180,
-              "protein": 1.44,
-              "carbs": 3.24,
-              "fiber": 1.44,
-              "fat": 0.18,
-              "cals": 21.6,
-              "source": "FSANZ AFCD F003440"
+              "name": "Baby Spinach, fresh raw",
+              "grams": 140,
+              "protein": 3.92,
+              "carbs": 1.96,
+              "fiber": 3.08,
+              "fat": 0.56,
+              "cals": 30.8,
+              "source": "FSANZ AFCD F008323"
             },
             {
               "name": "Cherry Tomatoes, fresh",
@@ -3750,14 +3778,14 @@
               "source": "FSANZ AFCD F008681"
             },
             {
-              "name": "Baby Spinach, fresh raw",
-              "grams": 120,
-              "protein": 3.36,
-              "carbs": 1.68,
-              "fiber": 2.64,
-              "fat": 0.48,
-              "cals": 26.4,
-              "source": "FSANZ AFCD F008323"
+              "name": "Lebanese Cucumber, fresh unpeeled",
+              "grams": 160,
+              "protein": 1.28,
+              "carbs": 2.88,
+              "fiber": 1.28,
+              "fat": 0.16,
+              "cals": 19.2,
+              "source": "FSANZ AFCD F003440"
             },
             {
               "name": "Chobani Whole Milk Plain Greek Yogurt",
@@ -3783,11 +3811,11 @@
           "profiles": {
             "standard": {
               "label": "Athletic Target",
-              "protein": "45.9g Protein",
+              "protein": "46.0g Protein",
               "carbs": "28.9g Carbs (4.2g Fiber)",
               "fat": "10.0g Fat",
               "cals": "395 kcal",
-              "proteinNum": 45.9,
+              "proteinNum": 46.0,
               "carbsNum": 28.9,
               "fiberNum": 4.2,
               "fatNum": 10.0,
@@ -3816,14 +3844,14 @@
                   "source": "Simson's / Helga's NIP"
                 },
                 {
-                  "name": "Lebanese Cucumber, fresh unpeeled",
-                  "grams": 180,
-                  "protein": 1.44,
-                  "carbs": 3.24,
-                  "fiber": 1.44,
-                  "fat": 0.18,
-                  "cals": 21.6,
-                  "source": "FSANZ AFCD F003440"
+                  "name": "Baby Spinach, fresh raw",
+                  "grams": 140,
+                  "protein": 3.92,
+                  "carbs": 1.96,
+                  "fiber": 3.08,
+                  "fat": 0.56,
+                  "cals": 30.8,
+                  "source": "FSANZ AFCD F008323"
                 },
                 {
                   "name": "Cherry Tomatoes, fresh",
@@ -3836,14 +3864,14 @@
                   "source": "FSANZ AFCD F008681"
                 },
                 {
-                  "name": "Baby Spinach, fresh raw",
-                  "grams": 120,
-                  "protein": 3.36,
-                  "carbs": 1.68,
-                  "fiber": 2.64,
-                  "fat": 0.48,
-                  "cals": 26.4,
-                  "source": "FSANZ AFCD F008323"
+                  "name": "Lebanese Cucumber, fresh unpeeled",
+                  "grams": 160,
+                  "protein": 1.28,
+                  "carbs": 2.88,
+                  "fiber": 1.28,
+                  "fat": 0.16,
+                  "cals": 19.2,
+                  "source": "FSANZ AFCD F003440"
                 },
                 {
                   "name": "Chobani Whole Milk Plain Greek Yogurt",
@@ -3869,17 +3897,17 @@
             },
             "deficit": {
               "label": "Mild Deficit (Balanced)",
-              "protein": "38.4g Protein",
-              "carbs": "29.2g Carbs (4.5g Fiber)",
+              "protein": "38.5g Protein",
+              "carbs": "29.2g Carbs (4.6g Fiber)",
               "fat": "9.2g Fat",
-              "cals": "359 kcal",
-              "proteinNum": 38.4,
+              "cals": "360 kcal",
+              "proteinNum": 38.5,
               "carbsNum": 29.2,
-              "fiberNum": 4.5,
+              "fiberNum": 4.6,
               "fatNum": 9.2,
-              "calsNum": 359,
+              "calsNum": 360,
               "servings": 1,
-              "portionTip": "Build 1 gluten-free wrap with 150g Greek lemon prawns, baby spinach, cucumber, cherry tomatoes, and 30g Chobani tzatziki.",
+              "portionTip": "Build 1 wrap with 150g Spanish paprika prawns, baby spinach, cherry tomatoes, diced cucumber, and 30g garlic Chobani.",
               "auditBreakdown": [
                 {
                   "name": "Australian Tiger Prawns, raw peeled & deveined",
@@ -3902,14 +3930,14 @@
                   "source": "Simson's / Helga's NIP"
                 },
                 {
-                  "name": "Lebanese Cucumber, fresh unpeeled",
-                  "grams": 55,
-                  "protein": 0.44,
-                  "carbs": 0.99,
-                  "fiber": 0.44,
-                  "fat": 0.06,
-                  "cals": 6.6,
-                  "source": "FSANZ AFCD F003440"
+                  "name": "Baby Spinach, fresh raw",
+                  "grams": 45,
+                  "protein": 1.26,
+                  "carbs": 0.63,
+                  "fiber": 0.99,
+                  "fat": 0.18,
+                  "cals": 9.9,
+                  "source": "FSANZ AFCD F008323"
                 },
                 {
                   "name": "Cherry Tomatoes, fresh",
@@ -3922,14 +3950,14 @@
                   "source": "FSANZ AFCD F008681"
                 },
                 {
-                  "name": "Baby Spinach, fresh raw",
-                  "grams": 40,
-                  "protein": 1.12,
-                  "carbs": 0.56,
-                  "fiber": 0.88,
-                  "fat": 0.16,
-                  "cals": 8.8,
-                  "source": "FSANZ AFCD F008323"
+                  "name": "Lebanese Cucumber, fresh unpeeled",
+                  "grams": 50,
+                  "protein": 0.4,
+                  "carbs": 0.9,
+                  "fiber": 0.4,
+                  "fat": 0.05,
+                  "cals": 6.0,
+                  "source": "FSANZ AFCD F003440"
                 },
                 {
                   "name": "Chobani Whole Milk Plain Greek Yogurt",
@@ -3957,36 +3985,37 @@
         },
         {
           "id": "c4_opt4",
-          "title": "Persian Sumac-Cumin Turkey Wraps with Minted Chobani & Crisp Cabbage Slaw",
-          "cuisine": "Persian / RecipeTin Inspired",
+          "title": "Lebanese Garlic-Oregano Turkey Wraps with Tahini Chobani & Purple Slaw",
+          "cuisine": "Levantine / RecipeTin Inspired",
           "proteinCategory": "Turkey / Game",
-          "protein": "49.5g Protein",
-          "carbs": "28.1g Carbs (4.0g Fiber)",
-          "fat": "13.0g Fat",
-          "cals": "434 kcal",
+          "protein": "51.1g Protein",
+          "carbs": "28.6g Carbs (4.6g Fiber)",
+          "fat": "17.0g Fat",
+          "cals": "480 kcal",
           "special": "NEW \u2022 RecipeTin Eats Style",
           "prep": "12-Min Skillet Wraps (4 Servings)",
-          "clinical": "Anti-inflammatory turmeric & gut-friendly yogurt",
+          "clinical": "Lean turkey, calcium-rich tahini & gut-friendly yogurt",
           "flavorMultipliers": [
-            "Fragrant Persian cumin, turmeric & citrusy sumac spice rub",
-            "Cooling minted Chobani Greek yogurt garlic sauce",
-            "Crunchy purple cabbage & Lebanese cucumber slaw",
-            "Fresh lemon & flat-leaf parsley brightness"
+            "Warm Lebanese cumin, oregano & cinnamon spiced turkey mince",
+            "Creamy lemon-garlic Chobani & unhulled tahini drizzle",
+            "Crunchy shredded purple cabbage & crisp Lebanese cucumber",
+            "Fragrant fresh mint finish"
           ],
           "ingredients": [
             "800g Ingham's / Woolworths Lean Turkey Breast Mince (2 x 400g trays)",
-            "200g Simson's / Helga's Gluten-Free Wraps (4 wraps x 50g)",
-            "200g fresh red / purple cabbage (finely shredded)",
+            "200g High-Fibre / Gluten-Free Wraps (4 wraps x 50g)",
+            "200g fresh purple cabbage (finely shredded)",
             "160g Lebanese cucumber (diced)",
             "120g Chobani Whole Milk Plain Greek Yogurt",
+            "30g Macro Organic Unhulled Tahini",
             "14g Cobram Estate Extra Virgin Olive Oil (1 tbsp)",
-            "2 tsp ground cumin + 1 tsp turmeric + 1 tsp ground sumac + 3 cloves garlic (minced) + 1 fresh lemon (juiced) + 1/4 cup fresh mint + 1/4 cup fresh parsley"
+            "2 tsp ground cumin + 1.5 tsp dried oregano + 1/2 tsp ground cinnamon + 3 cloves garlic (minced) + 1 fresh lemon (juiced) + 1/3 cup fresh mint + iodised salt"
           ],
           "method": [
-            "Stir 120g Chobani Greek yogurt with chopped mint, a pinch of minced garlic, and half the lemon juice to make a cooling sauce.",
-            "Heat 14g extra virgin olive oil in a wide skillet over medium-high heat. Brown 800g turkey mince with remaining garlic, 2 tsp cumin, 1 tsp turmeric, and 1 tsp sumac for 6 minutes until golden and fragrant.",
-            "Remove from heat and fold through chopped parsley and remaining fresh lemon juice.",
-            "Warm 4 gluten-free wraps, spread with minted yogurt sauce, and load with shredded purple cabbage, diced cucumber, and spiced Persian turkey."
+            "Whisk 120g Chobani Greek yogurt with 30g unhulled tahini, 1 clove minced garlic, half the fresh lemon juice, and a pinch of iodised salt until smooth.",
+            "Heat 14g extra virgin olive oil in a wide skillet over medium-high heat. Brown 800g turkey mince with remaining 2 cloves garlic, 2 tsp cumin, 1.5 tsp dried oregano, 1/2 tsp cinnamon, and iodised salt for 6 minutes until deeply golden.",
+            "Remove from heat and stir through chopped fresh mint and remaining lemon juice.",
+            "Warm 4 wraps, spread with creamy tahini yogurt sauce, and load with 200g shredded purple cabbage, 160g diced cucumber, and spiced Lebanese turkey."
           ],
           "servings": 4,
           "auditBreakdown": [
@@ -4041,6 +4070,16 @@
               "source": "Chobani 907g Tub NIP"
             },
             {
+              "name": "Macro Organic Unhulled Tahini",
+              "grams": 30,
+              "protein": 6.6,
+              "carbs": 1.95,
+              "fiber": 2.7,
+              "fat": 16.2,
+              "cals": 186.0,
+              "source": "Macro Tahini NIP"
+            },
+            {
               "name": "Cobram Estate Extra Virgin Olive Oil",
               "grams": 14,
               "protein": 0.0,
@@ -4054,15 +4093,15 @@
           "profiles": {
             "standard": {
               "label": "Athletic Target",
-              "protein": "49.5g Protein",
-              "carbs": "28.1g Carbs (4.0g Fiber)",
-              "fat": "13.0g Fat",
-              "cals": "434 kcal",
-              "proteinNum": 49.5,
-              "carbsNum": 28.1,
-              "fiberNum": 4.0,
-              "fatNum": 13.0,
-              "calsNum": 434,
+              "protein": "51.1g Protein",
+              "carbs": "28.6g Carbs (4.6g Fiber)",
+              "fat": "17.0g Fat",
+              "cals": "480 kcal",
+              "proteinNum": 51.1,
+              "carbsNum": 28.6,
+              "fiberNum": 4.6,
+              "fatNum": 17.0,
+              "calsNum": 480,
               "servings": 4,
               "portionTip": "Standard 4-serving prep.",
               "auditBreakdown": [
@@ -4117,6 +4156,16 @@
                   "source": "Chobani 907g Tub NIP"
                 },
                 {
+                  "name": "Macro Organic Unhulled Tahini",
+                  "grams": 30,
+                  "protein": 6.6,
+                  "carbs": 1.95,
+                  "fiber": 2.7,
+                  "fat": 16.2,
+                  "cals": 186.0,
+                  "source": "Macro Tahini NIP"
+                },
+                {
                   "name": "Cobram Estate Extra Virgin Olive Oil",
                   "grams": 14,
                   "protein": 0.0,
@@ -4130,17 +4179,17 @@
             },
             "deficit": {
               "label": "Mild Deficit (Balanced)",
-              "protein": "36.7g Protein",
-              "carbs": "29.0g Carbs (4.4g Fiber)",
-              "fat": "11.0g Fat",
-              "cals": "369 kcal",
-              "proteinNum": 36.7,
-              "carbsNum": 29.0,
-              "fiberNum": 4.4,
-              "fatNum": 11.0,
-              "calsNum": 369,
+              "protein": "38.4g Protein",
+              "carbs": "29.5g Carbs (5.1g Fiber)",
+              "fat": "15.4g Fat",
+              "cals": "418 kcal",
+              "proteinNum": 38.4,
+              "carbsNum": 29.5,
+              "fiberNum": 5.1,
+              "fatNum": 15.4,
+              "calsNum": 418,
               "servings": 1,
-              "portionTip": "Build 1 gluten-free wrap with 140g Persian spiced turkey, shredded purple cabbage, crisp cucumber, and 30g minted Chobani.",
+              "portionTip": "Build 1 wrap with 140g Lebanese spiced turkey, 65g shredded purple cabbage, crisp cucumber, and 38g tahini-Chobani sauce.",
               "auditBreakdown": [
                 {
                   "name": "Turkey Breast Mince, raw (Ingham's / Woolworths)",
@@ -4191,6 +4240,16 @@
                   "fat": 1.2,
                   "cals": 26.4,
                   "source": "Chobani 907g Tub NIP"
+                },
+                {
+                  "name": "Macro Organic Unhulled Tahini",
+                  "grams": 8,
+                  "protein": 1.76,
+                  "carbs": 0.52,
+                  "fiber": 0.72,
+                  "fat": 4.32,
+                  "cals": 49.6,
+                  "source": "Macro Tahini NIP"
                 },
                 {
                   "name": "Cobram Estate Extra Virgin Olive Oil",
@@ -4403,35 +4462,35 @@
       },
       {
         "id": "b_opt2",
-        "title": "Thai Ginger-Lime Egg-White & Bok Choy Skillet Scramble with Avocado",
-        "cuisine": "Thai / RecipeTin Inspired",
+        "title": "Japanese Ginger-Tamari Firm Egg Scramble with Edamame, Spinach & Avocado",
+        "cuisine": "Japanese / RecipeTin Inspired",
         "proteinCategory": "Eggs & Greens",
-        "protein": "31.5g Protein",
-        "carbs": "6.2g Carbs (4.0g Fiber)",
-        "fat": "21.2g Fat",
-        "cals": "349 kcal",
+        "protein": "38.3g Protein",
+        "carbs": "6.4g Carbs (6.4g Fiber)",
+        "fat": "24.1g Fat",
+        "cals": "405 kcal",
         "special": "NEW \u2022 RecipeTin Eats Style",
         "prep": "4-Min Skillet (1 Serving)",
-        "clinical": "Brain-boosting whole eggs (choline) & crisp greens",
+        "clinical": "Brain-boosting whole eggs (choline), plant protein & leafy greens",
         "flavorMultipliers": [
-          "Aromatic grated ginger & garlic egg-white fold",
-          "Crisp baby bok choy & sweet diced red capsicum",
-          "Creamy sliced Hass avocado",
-          "Fresh lime & coriander brightness"
+          "Savory grated ginger, garlic & GF tamari egg fold",
+          "2 whole free-range eggs (~290mg choline) + pure egg whites cooked firm",
+          "High-protein shelled edamame & wilted baby spinach",
+          "Creamy sliced Hass avocado & fresh lime squeeze"
         ],
         "ingredients": [
-          "100g Free Range Whole Eggs (2 large eggs)",
+          "100g Free Range Whole Eggs (2 large eggs, cooked firm)",
           "150g Puregg Liquid Egg Whites",
-          "80g fresh baby bok choy (chopped)",
-          "60g fresh red capsicum (diced)",
+          "60g frozen shelled edamame beans (thawed)",
+          "60g fresh baby spinach leaves",
           "40g Hass avocado (sliced)",
           "5g Cobram Estate Extra Virgin Olive Oil (1 tsp)",
-          "1/2 tsp grated ginger + 1 clove garlic (minced) + 1/2 fresh lime (juiced) + 2 tbsp fresh coriander"
+          "1 tsp gluten-free tamari + 1/2 tsp grated ginger + 1 clove garlic (minced) + 1/2 fresh lime (juiced) + pinch iodised salt"
         ],
         "method": [
-          "Heat 5g extra virgin olive oil in a small non-stick skillet over medium heat. Saut\u00e9 80g chopped bok choy, 60g diced capsicum, 1 clove minced garlic, and 1/2 tsp grated ginger for 2 minutes until bright.",
-          "Whisk 2 whole eggs and 150g egg whites together and pour into the skillet; fold gently for 90 seconds until softly set.",
-          "Slide onto a warm plate, top with 40g sliced avocado, and finish with fresh lime juice and chopped coriander."
+          "Heat 5g extra virgin olive oil in a small non-stick skillet over medium heat. Saut\u00e9 60g shelled edamame, 1 clove minced garlic, and 1/2 tsp grated ginger for 90 seconds, then wilt in 60g baby spinach.",
+          "Whisk 2 whole eggs, 150g egg whites, 1 tsp gluten-free tamari, and a pinch of iodised salt together. Pour into the skillet and fold gently until eggs are completely firm and set.",
+          "Slide onto a warm plate, top with 40g sliced avocado, and finish with a squeeze of fresh lime juice."
         ],
         "servings": 1,
         "auditBreakdown": [
@@ -4456,24 +4515,24 @@
             "source": "Puregg Pack NIP / FSANZ F003926"
           },
           {
-            "name": "Bok Choy / Pak Choy, fresh raw",
-            "grams": 80,
-            "protein": 1.2,
-            "carbs": 0.96,
-            "fiber": 0.96,
-            "fat": 0.16,
-            "cals": 10.4,
-            "source": "FSANZ AFCD F001103"
+            "name": "Edamame, shelled soybeans (Coles/Woolworths Frozen)",
+            "grams": 60,
+            "protein": 6.9,
+            "carbs": 3.0,
+            "fiber": 3.12,
+            "fat": 3.0,
+            "cals": 69.0,
+            "source": "Woolworths NIP / FSANZ F008012"
           },
           {
-            "name": "Red Capsicum, raw",
+            "name": "Baby Spinach, fresh raw",
             "grams": 60,
-            "protein": 0.6,
-            "carbs": 2.7,
-            "fiber": 1.08,
-            "fat": 0.12,
-            "cals": 15.6,
-            "source": "FSANZ AFCD F001550"
+            "protein": 1.68,
+            "carbs": 0.84,
+            "fiber": 1.32,
+            "fat": 0.24,
+            "cals": 13.2,
+            "source": "FSANZ AFCD F008323"
           },
           {
             "name": "Hass Avocado, fresh flesh",
@@ -4499,15 +4558,15 @@
         "profiles": {
           "standard": {
             "label": "Athletic Target",
-            "protein": "31.5g Protein",
-            "carbs": "6.2g Carbs (4.0g Fiber)",
-            "fat": "21.2g Fat",
-            "cals": "349 kcal",
-            "proteinNum": 31.5,
-            "carbsNum": 6.2,
-            "fiberNum": 4.0,
-            "fatNum": 21.2,
-            "calsNum": 349,
+            "protein": "38.3g Protein",
+            "carbs": "6.4g Carbs (6.4g Fiber)",
+            "fat": "24.1g Fat",
+            "cals": "405 kcal",
+            "proteinNum": 38.3,
+            "carbsNum": 6.4,
+            "fiberNum": 6.4,
+            "fatNum": 24.1,
+            "calsNum": 405,
             "servings": 1,
             "portionTip": "Standard 1-serving prep.",
             "auditBreakdown": [
@@ -4532,24 +4591,24 @@
                 "source": "Puregg Pack NIP / FSANZ F003926"
               },
               {
-                "name": "Bok Choy / Pak Choy, fresh raw",
-                "grams": 80,
-                "protein": 1.2,
-                "carbs": 0.96,
-                "fiber": 0.96,
-                "fat": 0.16,
-                "cals": 10.4,
-                "source": "FSANZ AFCD F001103"
+                "name": "Edamame, shelled soybeans (Coles/Woolworths Frozen)",
+                "grams": 60,
+                "protein": 6.9,
+                "carbs": 3.0,
+                "fiber": 3.12,
+                "fat": 3.0,
+                "cals": 69.0,
+                "source": "Woolworths NIP / FSANZ F008012"
               },
               {
-                "name": "Red Capsicum, raw",
+                "name": "Baby Spinach, fresh raw",
                 "grams": 60,
-                "protein": 0.6,
-                "carbs": 2.7,
-                "fiber": 1.08,
-                "fat": 0.12,
-                "cals": 15.6,
-                "source": "FSANZ AFCD F001550"
+                "protein": 1.68,
+                "carbs": 0.84,
+                "fiber": 1.32,
+                "fat": 0.24,
+                "cals": 13.2,
+                "source": "FSANZ AFCD F008323"
               },
               {
                 "name": "Hass Avocado, fresh flesh",
@@ -4575,17 +4634,17 @@
           },
           "deficit": {
             "label": "Mild Deficit (Balanced)",
-            "protein": "25.8g Protein",
-            "carbs": "5.6g Carbs (3.2g Fiber)",
-            "fat": "17.0g Fat",
-            "cals": "284 kcal",
-            "proteinNum": 25.8,
-            "carbsNum": 5.6,
-            "fiberNum": 3.2,
-            "fatNum": 17.0,
-            "calsNum": 284,
+            "protein": "31.4g Protein",
+            "carbs": "5.3g Carbs (5.1g Fiber)",
+            "fat": "19.4g Fat",
+            "cals": "329 kcal",
+            "proteinNum": 31.4,
+            "carbsNum": 5.3,
+            "fiberNum": 5.1,
+            "fatNum": 19.4,
+            "calsNum": 329,
             "servings": 1,
-            "portionTip": "Scramble 2 whole eggs (100g \u2014 ~290mg choline) + 100g egg whites until fully set with bok choy, capsicum, and 25g avocado.",
+            "portionTip": "Scramble 2 whole eggs (100g \u2014 ~290mg choline) + 100g egg whites until fully set with 50g edamame, baby spinach, and 25g avocado.",
             "auditBreakdown": [
               {
                 "name": "Free Range Whole Egg, raw (Pace Farm / Woolworths)",
@@ -4608,24 +4667,24 @@
                 "source": "Puregg Pack NIP / FSANZ F003926"
               },
               {
-                "name": "Bok Choy / Pak Choy, fresh raw",
-                "grams": 80,
-                "protein": 1.2,
-                "carbs": 0.96,
-                "fiber": 0.96,
-                "fat": 0.16,
-                "cals": 10.4,
-                "source": "FSANZ AFCD F001103"
+                "name": "Edamame, shelled soybeans (Coles/Woolworths Frozen)",
+                "grams": 50,
+                "protein": 5.75,
+                "carbs": 2.5,
+                "fiber": 2.6,
+                "fat": 2.5,
+                "cals": 57.5,
+                "source": "Woolworths NIP / FSANZ F008012"
               },
               {
-                "name": "Red Capsicum, raw",
+                "name": "Baby Spinach, fresh raw",
                 "grams": 60,
-                "protein": 0.6,
-                "carbs": 2.7,
-                "fiber": 1.08,
-                "fat": 0.12,
-                "cals": 15.6,
-                "source": "FSANZ AFCD F001550"
+                "protein": 1.68,
+                "carbs": 0.84,
+                "fiber": 1.32,
+                "fat": 0.24,
+                "cals": 13.2,
+                "source": "FSANZ AFCD F008323"
               },
               {
                 "name": "Hass Avocado, fresh flesh",
@@ -4653,35 +4712,35 @@
       },
       {
         "id": "b_opt3",
-        "title": "Italian Oregano-Tomato Pan-Seared Salmon, Spinach & Egg Plate",
-        "cuisine": "Italian / RecipeTin Inspired",
+        "title": "Greek Lemon-Oregano Pan-Seared Salmon, Cucumber & Firm Egg Plate",
+        "cuisine": "Greek / RecipeTin Inspired",
         "proteinCategory": "Cooked Morning Salmon",
-        "protein": "45.9g Protein",
-        "carbs": "4.7g Carbs (2.9g Fiber)",
-        "fat": "37.7g Fat",
-        "cals": "551 kcal",
-        "special": "NEW \u2022 Listeria-Safe & Choline-Rich",
+        "protein": "44.9g Protein",
+        "carbs": "5.3g Carbs (2.2g Fiber)",
+        "fat": "37.5g Fat",
+        "cals": "547 kcal",
+        "special": "NEW \u2022 Cooked Fish & Choline-Rich",
         "prep": "6-Min Skillet (1 Serving)",
         "clinical": "Cooked omega-3 salmon & brain-boosting eggs (choline)",
         "flavorMultipliers": [
-          "Fully cooked pan-seared Tasmanian salmon fillet (zero Listeria risk)",
-          "2 whole free-range eggs (~290mg choline)",
-          "Blistered oregano cherry tomatoes & kalamata olives",
-          "Wilted baby spinach & fresh lemon squeeze"
+          "Fully cooked oregano-rubbed Tasmanian salmon fillet (>74\u00b0C)",
+          "2 whole free-range eggs cooked firm (~290mg choline)",
+          "Crisp Lebanese cucumber, sweet cherry tomatoes & kalamata olives",
+          "Fresh lemon squeeze & torn mint leaves"
         ],
         "ingredients": [
           "150g Tasmanian Atlantic Salmon Fillet (1 x 150g fillet, cooked through)",
           "100g Free Range Whole Eggs (2 large eggs, cooked firm)",
+          "80g Lebanese cucumber (sliced)",
           "80g fresh cherry tomatoes (halved)",
-          "60g fresh baby spinach leaves",
           "20g pitted kalamata olives (halved)",
           "5g Cobram Estate Extra Virgin Olive Oil (1 tsp)",
-          "1/2 tsp dried oregano + 1/2 fresh lemon (juiced) + pinch iodised salt"
+          "1/2 tsp dried oregano + 1/2 fresh lemon (juiced) + 2 tbsp fresh mint + pinch iodised salt"
         ],
         "method": [
-          "Heat 5g extra virgin olive oil in a small skillet over medium-high heat. Sear 150g salmon fillet seasoned with iodised salt for 3 minutes per side until cooked through (>74\u00b0C); transfer to a warm plate.",
-          "In the same pan, blister 80g halved cherry tomatoes with 1/2 tsp dried oregano and 20g halved kalamata olives for 2 minutes, then wilt in 60g baby spinach.",
-          "Push vegetables aside and cook 2 whole eggs until yolks are fully set. Plate alongside the hot salmon and finish with fresh lemon juice."
+          "Heat 5g extra virgin olive oil in a small skillet over medium-high heat. Season 150g salmon fillet with 1/2 tsp dried oregano and iodised salt, then sear 3 minutes per side until cooked through (>74\u00b0C); transfer to a warm plate.",
+          "In the same pan, cook 2 whole eggs until whites and yolks are fully firm and set.",
+          "Plate alongside 80g sliced cucumber, 80g halved cherry tomatoes, and 20g halved kalamata olives; finish with fresh lemon juice and torn mint."
         ],
         "servings": 1,
         "auditBreakdown": [
@@ -4706,6 +4765,16 @@
             "source": "FSANZ AFCD F003920"
           },
           {
+            "name": "Lebanese Cucumber, fresh unpeeled",
+            "grams": 80,
+            "protein": 0.64,
+            "carbs": 1.44,
+            "fiber": 0.64,
+            "fat": 0.08,
+            "cals": 9.6,
+            "source": "FSANZ AFCD F003440"
+          },
+          {
             "name": "Cherry Tomatoes, fresh",
             "grams": 80,
             "protein": 0.8,
@@ -4714,16 +4783,6 @@
             "fat": 0.16,
             "cals": 16.0,
             "source": "FSANZ AFCD F008681"
-          },
-          {
-            "name": "Baby Spinach, fresh raw",
-            "grams": 60,
-            "protein": 1.68,
-            "carbs": 0.84,
-            "fiber": 1.32,
-            "fat": 0.24,
-            "cals": 13.2,
-            "source": "FSANZ AFCD F008323"
           },
           {
             "name": "Kalamata Olives, pitted",
@@ -4749,15 +4808,15 @@
         "profiles": {
           "standard": {
             "label": "Athletic Target",
-            "protein": "45.9g Protein",
-            "carbs": "4.7g Carbs (2.9g Fiber)",
-            "fat": "37.7g Fat",
-            "cals": "551 kcal",
-            "proteinNum": 45.9,
-            "carbsNum": 4.7,
-            "fiberNum": 2.9,
-            "fatNum": 37.7,
-            "calsNum": 551,
+            "protein": "44.9g Protein",
+            "carbs": "5.3g Carbs (2.2g Fiber)",
+            "fat": "37.5g Fat",
+            "cals": "547 kcal",
+            "proteinNum": 44.9,
+            "carbsNum": 5.3,
+            "fiberNum": 2.2,
+            "fatNum": 37.5,
+            "calsNum": 547,
             "servings": 1,
             "portionTip": "Standard 1-serving prep.",
             "auditBreakdown": [
@@ -4782,6 +4841,16 @@
                 "source": "FSANZ AFCD F003920"
               },
               {
+                "name": "Lebanese Cucumber, fresh unpeeled",
+                "grams": 80,
+                "protein": 0.64,
+                "carbs": 1.44,
+                "fiber": 0.64,
+                "fat": 0.08,
+                "cals": 9.6,
+                "source": "FSANZ AFCD F003440"
+              },
+              {
                 "name": "Cherry Tomatoes, fresh",
                 "grams": 80,
                 "protein": 0.8,
@@ -4790,16 +4859,6 @@
                 "fat": 0.16,
                 "cals": 16.0,
                 "source": "FSANZ AFCD F008681"
-              },
-              {
-                "name": "Baby Spinach, fresh raw",
-                "grams": 60,
-                "protein": 1.68,
-                "carbs": 0.84,
-                "fiber": 1.32,
-                "fat": 0.24,
-                "cals": 13.2,
-                "source": "FSANZ AFCD F008323"
               },
               {
                 "name": "Kalamata Olives, pitted",
@@ -4825,17 +4884,17 @@
           },
           "deficit": {
             "label": "Mild Deficit (Balanced)",
-            "protein": "35.6g Protein",
-            "carbs": "4.6g Carbs (2.6g Fiber)",
-            "fat": "27.8g Fat",
-            "cals": "417 kcal",
-            "proteinNum": 35.6,
-            "carbsNum": 4.6,
-            "fiberNum": 2.6,
-            "fatNum": 27.8,
-            "calsNum": 417,
+            "protein": "34.5g Protein",
+            "carbs": "5.2g Carbs (1.9g Fiber)",
+            "fat": "27.6g Fat",
+            "cals": "413 kcal",
+            "proteinNum": 34.5,
+            "carbsNum": 5.2,
+            "fiberNum": 1.9,
+            "fatNum": 27.6,
+            "calsNum": 413,
             "servings": 1,
-            "portionTip": "Pan-sear 100g Tasmanian salmon fillet cooked through (>74\u00b0C) with 2 whole eggs (100g \u2014 ~290mg choline), blistered cherry tomatoes, and baby spinach.",
+            "portionTip": "Pan-sear 100g Tasmanian salmon fillet cooked through (>74\u00b0C) with 2 whole eggs (100g \u2014 ~290mg choline), crisp cucumber, cherry tomatoes, and 10g olives.",
             "auditBreakdown": [
               {
                 "name": "Atlantic Salmon, raw skin-on fillet (Woolworths/Tassal)",
@@ -4858,6 +4917,16 @@
                 "source": "FSANZ AFCD F003920"
               },
               {
+                "name": "Lebanese Cucumber, fresh unpeeled",
+                "grams": 80,
+                "protein": 0.64,
+                "carbs": 1.44,
+                "fiber": 0.64,
+                "fat": 0.08,
+                "cals": 9.6,
+                "source": "FSANZ AFCD F003440"
+              },
+              {
                 "name": "Cherry Tomatoes, fresh",
                 "grams": 80,
                 "protein": 0.8,
@@ -4866,16 +4935,6 @@
                 "fat": 0.16,
                 "cals": 16.0,
                 "source": "FSANZ AFCD F008681"
-              },
-              {
-                "name": "Baby Spinach, fresh raw",
-                "grams": 60,
-                "protein": 1.68,
-                "carbs": 0.84,
-                "fiber": 1.32,
-                "fat": 0.24,
-                "cals": 13.2,
-                "source": "FSANZ AFCD F008323"
               },
               {
                 "name": "Kalamata Olives, pitted",
@@ -4903,8 +4962,8 @@
       },
       {
         "id": "b_opt4",
-        "title": "Indian Golden Turmeric-Cinnamon Chia, Hemp & Walnut Chobani Bowl",
-        "cuisine": "Indian / RecipeTin Inspired",
+        "title": "Middle Eastern Spiced Cinnamon Chobani, Brazil Nut, Pepita & Blueberry Bowl",
+        "cuisine": "Levantine / RecipeTin Inspired",
         "proteinCategory": "Fermented Dairy & Seeds",
         "protein": "36.9g Protein",
         "carbs": "22.0g Carbs (9.6g Fiber)",
@@ -4914,10 +4973,10 @@
         "prep": "Instant Assembly (3 mins)",
         "clinical": "Daily selenium (Brazil nut), zinc (pepitas) & gut fibre",
         "flavorMultipliers": [
-          "Warm golden-milk turmeric & Ceylon cinnamon Chobani swirl",
-          "Toasted walnut crunch & sweet Australian blueberries",
-          "High-protein shelled hemp hearts & gelled black chia",
-          "Pinch of cracked black pepper for curcumin absorption"
+          "Aromatic Ceylon cinnamon & creamy Chobani Greek yogurt base",
+          "Daily 1 Brazil nut (selenium) & raw pepitas (zinc)",
+          "High-protein shelled hemp hearts & gelled black chia seeds",
+          "Toasted walnut crunch & sweet Australian blueberries"
         ],
         "ingredients": [
           "250g Chobani Whole Milk Plain Greek Yogurt",
@@ -4927,11 +4986,11 @@
           "10g raw pumpkin seeds / pepitas (zinc boost)",
           "15g black chia seeds",
           "15g shelled hemp seeds (hemp hearts)",
-          "1/4 tsp ground turmeric + 1/2 tsp ground Ceylon cinnamon + pinch cracked black pepper"
+          "1/2 tsp ground Ceylon cinnamon"
         ],
         "method": [
-          "Spoon 250g Chobani Greek yogurt into a chilled bowl and swirl in 1/4 tsp ground turmeric, 1/2 tsp Ceylon cinnamon, and a tiny pinch of cracked black pepper.",
-          "Scatter 15g black chia seeds, 15g shelled hemp seeds, and 10g raw pumpkin seeds evenly across the golden yogurt.",
+          "Spoon 250g Chobani Greek yogurt into a chilled bowl and swirl through 1/2 tsp ground Ceylon cinnamon.",
+          "Scatter 15g black chia seeds, 15g shelled hemp seeds, and 10g raw pumpkin seeds evenly over the yogurt.",
           "Top with 80g fresh blueberries, 15g toasted chopped walnuts, and 1 finely chopped Brazil nut for daily selenium and zinc."
         ],
         "servings": 1,
@@ -5106,7 +5165,7 @@
             "fatNum": 30.9,
             "calsNum": 475,
             "servings": 1,
-            "portionTip": "Swirl 200g Chobani with turmeric & cinnamon; top with 70g blueberries, 10g walnuts, 10g chia, and 15g hemp seeds.",
+            "portionTip": "Swirl 200g Chobani with cinnamon; top with 70g blueberries, 10g walnuts, 1 Brazil nut (5g), 10g pepitas, 10g chia, and 10g hemp seeds.",
             "auditBreakdown": [
               {
                 "name": "Chobani Whole Milk Plain Greek Yogurt",

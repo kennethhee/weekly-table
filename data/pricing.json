@@ -1,6 +1,6 @@
 {
   "pricingMeta": {
-    "updatedAt": "2026-12-28",
+    "updatedAt": "2026-12-30",
     "woolworthsAvailable": false,
     "primaryStoreOverride": "Coles",
     "receiptsScanned": 92
@@ -360,65 +360,75 @@
     }
   },
   "liveSpecialsMap": {
-    "evoo": {
-      "store": "Coles",
-      "product": "La Espanola Extra Virgin Olive Oil 1L",
-      "price": "$13.00",
-      "was": "$26.00",
-      "discount": "50% off",
-      "discountVal": 50,
-      "unitPrice": "$1.30/100mL"
-    },
     "atlantic_salmon": {
       "store": "Coles",
-      "product": "Tassal Frozen Salmon Portions 500g",
-      "price": "$16.00",
-      "was": "$22.00",
-      "discount": "27% off",
-      "discountVal": 27,
-      "unitPrice": "$32.00/1kg"
+      "product": "John West Salmon Springwater 95g",
+      "price": "$1.75",
+      "was": "$3.50",
+      "discount": "50% off",
+      "discountVal": 50,
+      "unitPrice": "$18.42/1kg"
+    },
+    "barramundi": {
+      "store": "Coles",
+      "product": "Birds Eye Air Baked Barramundi 250g",
+      "price": "$7.70",
+      "was": "$11.00",
+      "discount": "30% off",
+      "discountVal": 30,
+      "unitPrice": "$30.80/1kg"
     }
   },
   "specialsStockpiles": [
     {
       "store": "Coles",
-      "name": "La Espanola Extra Virgin Olive Oil 1L ($13.00, was $26.00)",
-      "deal": "50% off \u2022 $1.30/100mL"
+      "name": "John West Salmon Springwater 95g ($1.75, was $3.50)",
+      "deal": "50% off \u2022 $18.42/1kg"
     },
     {
       "store": "Coles",
-      "name": "Cobram Estate Ultra Premium Coratina Extra Virgin Olive Oil 500mL ($15.00, was $30.00)",
-      "deal": "50% off \u2022 $3.00/100mL"
+      "name": "John West Salmon Chilli 95g ($1.75, was $3.50)",
+      "deal": "50% off \u2022 $18.42/1kg"
     },
     {
       "store": "Coles",
-      "name": "Cobram Ultra Premium Picual Extra Virgin Olive Oil 500mL ($15.00, was $30.00)",
-      "deal": "50% off \u2022 $3.00/100mL"
+      "name": "John West Salmon Naturally Smoked 95g ($1.75, was $3.50)",
+      "deal": "50% off \u2022 $18.42/1kg"
     },
     {
       "store": "Coles",
-      "name": "Moro Primero Extra Virgin Olive Oil 4L ($45.00, was $65.00)",
-      "deal": "31% off \u2022 $1.13/100mL"
+      "name": "John West Salmon Olive Oil Blend 95g ($1.75, was $3.50)",
+      "deal": "50% off \u2022 $18.42/1kg"
     },
     {
       "store": "Coles",
-      "name": "Tassal Frozen Salmon Portions 500g ($16.00, was $22.00)",
-      "deal": "27% off \u2022 $32.00/1kg"
+      "name": "John West Salmon Tempters Onion Tomato 95g ($1.75, was $3.50)",
+      "deal": "50% off \u2022 $18.42/1kg"
     },
     {
       "store": "Coles",
-      "name": "Coles Tasmanian Salmon Portion Skin On 200g ($10.00)",
-      "deal": "Special \u2022 $50.00/1kg"
+      "name": "Coles Tasmanian Salmon Portions Skin Off 4 Pack 460g ($16.50, was $24.00)",
+      "deal": "31% off \u2022 $35.87/1kg"
     },
     {
       "store": "Coles",
-      "name": "20x Flybuys Points \u2014 Apple Gift Cards (In-Store, limit 5/day)",
+      "name": "Birds Eye Air Baked Barramundi 250g ($7.70, was $11.00)",
+      "deal": "30% off \u2022 $30.80/1kg"
+    },
+    {
+      "store": "Coles",
+      "name": "20x Flybuys Points \u2014 Apple Gift Cards (In-Store, all denominations incl. variable load, limit 5/day)",
+      "deal": "30 Dec \u2013 5 Jan"
+    },
+    {
+      "store": "Woolworths",
+      "name": "20x Everyday Rewards Points \u2014 Selected Ultimate Gift Cards (In-Store, excl. $30 Students & variable load, limit 5/day)",
       "deal": "30 Dec \u2013 5 Jan"
     },
     {
       "store": "Woolworths",
       "name": "Live Specials Unavailable (0 returned) \u2014 Check In-Store",
-      "deal": "2026-12-28 Note"
+      "deal": "2026-12-30 Note"
     },
     {
       "store": "Coles",
