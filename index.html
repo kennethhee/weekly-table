@@ -2877,13 +2877,15 @@
       document.getElementById('modal-macro-cals').innerText = prof.cals || '-';
 
       // Badges
+      const modalCost = estimateMealCostPerServe(meal, profileKey);
       const badgesContainer = document.getElementById('modal-badges');
       badgesContainer.innerHTML = `
-        ${meal.special ? `<span class="badge special">${meal.special}</span>` : ''}
-        <span class="badge prep">${meal.prep}</span>
-        <span class="badge clinical">${meal.clinical}</span>
-        <span class="badge" style="background:var(--surface-subtle); color:var(--text-muted);">${meal.cuisine || 'Clean Food'}</span>
-        ${profileKey === 'deficit' && prof.savings ? `<span class="badge" style="background:#EBF3EA; color:#2E6038; border:1px solid #CDE2CC; font-weight:700;">${prof.savings} Deficit</span>` : ''}
+        ${meal.special ? `<span class="badge special">${escapeHtml(meal.special)}</span>` : ''}
+        <span class="badge prep">${escapeHtml(meal.prep)}</span>
+        <span class="badge clinical">${escapeHtml(meal.clinical)}</span>
+        <span class="badge" style="background:var(--surface-subtle); color:var(--text-muted);">${escapeHtml(meal.cuisine || 'Clean Food')}</span>
+        ${modalCost ? `<span class="badge" style="background:#F3F0E8; color:#4A463B; border:1px solid #DFD8C8; font-weight:600;">Est. ~${modalCost}/serve</span>` : ''}
+        ${profileKey === 'deficit' && prof.savings ? `<span class="badge" style="background:#EBF3EA; color:#2E6038; border:1px solid #CDE2CC; font-weight:700;">${escapeHtml(prof.savings)} Deficit</span>` : ''}
       `;
 
       // Batch Split & Plate Instruction Box
@@ -3068,7 +3070,7 @@
             </div>
             <div class="option-macros">
               <div>
-                <strong>${prof.protein}</strong> • <span>${prof.cals}</span>${deficitTag}
+                <strong>${prof.protein}</strong> • <span>${prof.cals}</span>${(() => { const c = estimateMealCostPerServe(opt, profileKey); return c ? ` • <span style="color:var(--olive-dark); font-weight:600;">~${c}/serve</span>` : ''; })()}${deficitTag}
               </div>
               <button type="button" class="btn-card-details" onclick="openMealModal(event, '${cKey}', ${idx})" title="View Ingredients & Macros">
                 <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: -1px; margin-right: 3px;"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
@@ -3118,7 +3120,7 @@
           </div>
           <div class="option-macros">
             <div>
-              <strong>${prof.protein}</strong> • <span>${prof.cals}</span>${deficitTag}
+              <strong>${prof.protein}</strong> • <span>${prof.cals}</span>${(() => { const c = estimateMealCostPerServe(opt, profileKey); return c ? ` • <span style="color:var(--olive-dark); font-weight:600;">~${c}/serve</span>` : ''; })()}${deficitTag}
             </div>
             <button type="button" class="btn-card-details" onclick="openMealModal(event, 'breakfast', ${idx})" title="View Ingredients & Macros">
               <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: -1px; margin-right: 3px;"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
@@ -3486,6 +3488,67 @@
       { match: "hemp seeds", key: "hemp_seeds", aisle: "pantry", label: "Shelled Hemp Seeds / Hearts", packG: 200, packUnit: "200g bag", fallbackUnit: "$6.00/bag", note: "Complete plant protein", hv: false, fallbackCost: 6.0 },
       { match: "almond milk", key: "almond_milk", aisle: "pantry", label: "Unsweetened Almond Milk", packG: 1000, packUnit: "1L carton", fallbackUnit: "$3.00/ea", note: "Zero-sugar dairy-free base", hv: false, fallbackCost: 3.0 }
     ];
+
+    // Reference pack weight (g) for receipt /ea prices where retail pack differs from single portion
+    const PRICE_REF_WEIGHT_G = {
+      chicken_breast: 1300,
+      atlantic_salmon: 500,
+      barramundi: 400,
+      tiger_prawns: 300,
+      purple_cabbage: 1000,
+      broccoli: 350,
+      broccolini: 150,
+      bok_choy: 200,
+      cherry_tomatoes: 250,
+      blueberries: 125,
+      avocado: 140
+    };
+
+    function estimateIngredientDollars(rowName, grams) {
+      if (!grams || grams <= 0) return 0;
+      const low = String(rowName || '').toLowerCase();
+      const spec = FSANZ_SHOPPING_MAP.find(s => low.includes(s.match));
+      if (!spec) return 0;
+
+      const primaryStore = getPrimaryStore();
+      const live = LIVE_SPECIALS_MAP[spec.key];
+      const base = RECEIPT_BASELINES[spec.key];
+
+      let priceStr = spec.fallbackUnit;
+      if (live && (live.unitPrice || live.price)) {
+        priceStr = live.unitPrice || live.price;
+      } else if (base) {
+        const pref = base[primaryStore] || base['Coles'] || base['Woolies'];
+        if (pref && pref.display) priceStr = pref.display;
+      }
+
+      const val = parseDollarAmount(priceStr);
+      if (val === null) return 0;
+      const pLow = String(priceStr).toLowerCase();
+
+      let perKg = null;
+      if (pLow.includes('/kg') || pLow.includes('/1kg')) {
+        perKg = val;
+      } else if (pLow.includes('/100ml') || pLow.includes('/100g')) {
+        perKg = val * 10;
+      } else {
+        const refG = PRICE_REF_WEIGHT_G[spec.key] || (spec.packG > 0 ? spec.packG : 500);
+        perKg = val / (refG / 1000);
+      }
+      return perKg * (grams / 1000);
+    }
+
+    function estimateMealCostPerServe(opt, profileKey) {
+      if (!opt) return null;
+      const prof = (opt.profiles && opt.profiles[profileKey]) ? opt.profiles[profileKey] : opt;
+      const breakdown = prof.auditBreakdown || opt.auditBreakdown || [];
+      if (!breakdown.length) return null;
+      const servings = prof.servings || opt.servings || 1;
+      const rawTotal = breakdown.reduce((acc, row) => acc + estimateIngredientDollars(row.name, row.grams), 0);
+      const seasoningAllowance = (opt.id && opt.id.startsWith('b_')) ? 0.15 : 0.35;
+      const perServe = (rawTotal / servings) + seasoningAllowance;
+      return `$${perServe.toFixed(2)}`;
+    }
 
     function formatQuantityLabel(spec, totalGrams) {
       if (spec.packG && spec.packG > 0) {

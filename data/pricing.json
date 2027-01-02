@@ -1,6 +1,6 @@
 {
   "pricingMeta": {
-    "updatedAt": "2026-12-30",
+    "updatedAt": "2027-01-02",
     "woolworthsAvailable": false,
     "primaryStoreOverride": "Coles",
     "receiptsScanned": 92
@@ -428,7 +428,7 @@
     {
       "store": "Woolworths",
       "name": "Live Specials Unavailable (0 returned) \u2014 Check In-Store",
-      "deal": "2026-12-30 Note"
+      "deal": "2027-01-02 Note"
     },
     {
       "store": "Coles",
